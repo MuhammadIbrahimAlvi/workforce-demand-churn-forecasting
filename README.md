@@ -4,7 +4,7 @@
 
 This README is the project report. It is updated as the work progresses: methodology, process, results and challenges.
 
-> **Status:** data collection, cleaning, EDA and modelling are done. Phases 1-7 (panels, baselines, learned models, walk-forward validation, 2026 stress test, joint targets incl. Target B and the churn proxy, optional revenue test) are done; the dashboard (Phase 8) and final write-up (Phase 9) are next. Sections marked *(to be filled)* are completed as results arrive.
+> **Status:** data collection, cleaning, EDA and modelling are done. Phases 1-8 (panels, baselines, learned models, walk-forward validation, 2026 stress test, joint targets incl. Target B and the churn proxy, optional revenue test, stakeholder dashboard) are done; the final write-up (Phase 9) is next. Sections marked *(to be filled)* are completed as results arrive.
 
 ---
 
@@ -105,6 +105,8 @@ Joint targets (Phase 6, `notebooks/05_joint_targets.ipynb`, 3 origins, so only *
 - **Churn proxy** (client with 10+ positions drops to half or less next year; 18-32% of clients per year): AUC 0.68-0.74 and top-10% precision 52-59% (base rate 22-32%), against AUC 0.38-0.49 for simple baselines. Name changes count as churn (limit).
 - **Hire / hold / reskill** is a rule table on the Target B call, not a validated prediction.
 
+Dashboard (Phase 8, `dashboard/app.py`): five pages (overview, company forecast with the 2026 range, stack calls with the hire/hold/reskill rule, client risk list, how to read this). It only reads the saved results, so it opens in seconds; run `streamlit run dashboard/app.py`. Charts in `results/phase8/`.
+
 Revenue (Phase 7, optional, `notebooks/06_revenue.ipynb`, 8 companies with public revenue): adding parent-company annual revenue to Ridge does **not** help (next month MAE 221 to 226, p = 0.21; yearly planning 238 to 284, p = 0.018 worse). Revenue is not used in the final model.
 
 ## 5. Challenges and how we handled them
@@ -131,7 +133,7 @@ combiner/            Java combiner, how-to, synthetic tests
 data/processed/h1b/  clean tables + combine_report.txt (audit trail)
 data/processed/panels/ market_panel.csv, company_panel.csv (Phase 1)
 config.yaml          settings for the whole pipeline (top 10, folds, features)
-src/                 panels.py, evaluate.py, models.py + run_models.py, stress.py + run_stress.py, targetb.py + split.py + churn.py + run_phase6.py, revenue.py
+src/                 panels.py, evaluate.py, models.py + run_models.py, stress.py + run_stress.py, targetb.py + split.py + churn.py + run_phase6.py, revenue.py; dashboard/ (app.py, data.py)
 tests/               integrity and leakage tests
 notebooks/           00_eda ... 03_models_walkforward, 04_stress_test, 05_joint_targets, 06_revenue (.ipynb)
 results/             EDA_FINDINGS.md, raw_feature_profile.csv, eda/, phase1/ ... phase3/, phase5/ (stress test), phase6/ (Target B, split, churn), phase7/ (revenue)
@@ -144,6 +146,8 @@ requirements.txt     Python dependencies
 1. Download all quarterly files FY2020 - latest from the DOL link above (steps in `combiner/README_H1B.md`).
 2. `java -Xmx8g combiner/H1BCombiner.java <raw_folder> <output_folder>` (about 5-6 minutes for 25 files).
 3. `pip install -r requirements.txt`, then open `notebooks/00_eda.ipynb`.
+4. Models and results (about 2 minutes): `python -m src.run_models`, `python -m src.run_stress`, `python -m src.run_phase6`; tests: `python -m pytest tests`.
+5. Dashboard: `streamlit run dashboard/app.py`.
 
 ## 8. Limitations
 - Counts are H-1B certified worker positions, a proxy for hiring demand and not total hiring.
