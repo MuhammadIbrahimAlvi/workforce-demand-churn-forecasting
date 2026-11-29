@@ -1,0 +1,11 @@
+Company,best baseline,baseline sMAPE,Ridge,Lasso,Gradient Boosting,ETS,SARIMA,Average of 4
+Infosys,Naive,56.316,47.847,46.34,54.979,100.919,60.836,51.181
+Cognizant,Seasonal naive,24.41,24.379,25.18,24.518,27.094,27.93,22.739
+Tata Consultancy Services,Seasonal naive,31.829,27.424,27.886,29.097,38.545,33.84,26.92
+Wipro,Naive,44.801,38.569,37.895,44.268,52.259,40.022,36.198
+Mastech Digital,Naive,27.418,30.205,27.994,28.81,37.455,33.288,29.586
+HCL America,Seasonal naive,27.857,29.603,28.224,29.345,34.278,39.965,30.325
+Capgemini America,Seasonal naive,38.562,30.597,31.17,29.394,28.568,35.678,27.964
+Accenture,Seasonal naive,33.218,28.723,26.505,27.293,27.809,35.729,25.505
+Compunnel Software,Naive,13.032,15.413,16.171,17.413,11.571,11.982,12.182
+Tech Mahindra,Seasonal naive,30.096,35.21,34.295,40.817,26.018,32.753,30.729

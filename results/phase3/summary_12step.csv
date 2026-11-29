@@ -1,0 +1,10 @@
+model,MAE,sMAPE,"yearly total error per company, mean % (abs)",median %,"top-10 total, mean % (abs)"
+Naive,305.04,45.8,35.28,23.11,26.38
+Seasonal naive,408.18,38.07,27.97,15.04,45.68
+3-month average,279.06,42.33,26.02,17.37,20.65
+Ridge,229.89,34.44,19.08,15.67,8.34
+Lasso,307.61,38.42,23.77,16.23,30.55
+Gradient Boosting,313.57,36.53,22.37,14.94,23.14
+ETS,566.89,39.2,35.72,16.02,69.39
+SARIMA,292.89,43.27,24.61,13.93,19.37
+Average of 4,241.45,33.73,19.12,12.54,17.72

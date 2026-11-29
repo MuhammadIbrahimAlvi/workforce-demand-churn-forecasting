@@ -1,0 +1,55 @@
+fold,model,feature,value
+fold3,Ridge,lag0,0.21319
+fold3,Ridge,lag1,-0.01326
+fold3,Ridge,lag2,0.02517
+fold3,Ridge,mean3,0.18014
+fold3,Ridge,mean12,0.30315
+fold3,Ridge,same_month_last_year,0.19899
+fold3,Ridge,month_sin,0.11476
+fold3,Ridge,month_cos,-0.1282
+fold3,Ridge,company:Infosys,0.07876
+fold3,Ridge,company:Cognizant,0.05346
+fold3,Ridge,company:Tata Consultancy Services,0.04123
+fold3,Ridge,company:Wipro,-0.00988
+fold3,Ridge,company:Mastech Digital,-0.00338
+fold3,Ridge,company:HCL America,-0.01667
+fold3,Ridge,company:Capgemini America,-0.0296
+fold3,Ridge,company:Accenture,-0.02321
+fold3,Ridge,company:Compunnel Software,-0.01657
+fold3,Ridge,company:Tech Mahindra,-0.07415
+fold3,Lasso,lag0,0.21519
+fold3,Lasso,lag1,-0.08181
+fold3,Lasso,lag2,-0.0105
+fold3,Lasso,mean3,0.09646
+fold3,Lasso,mean12,0.57001
+fold3,Lasso,same_month_last_year,0.16161
+fold3,Lasso,month_sin,0.09618
+fold3,Lasso,month_cos,-0.1891
+fold3,Lasso,company:Infosys,0.0
+fold3,Lasso,company:Cognizant,0.02965
+fold3,Lasso,company:Tata Consultancy Services,0.0
+fold3,Lasso,company:Wipro,-0.0
+fold3,Lasso,company:Mastech Digital,0.0
+fold3,Lasso,company:HCL America,-0.0
+fold3,Lasso,company:Capgemini America,-0.0
+fold3,Lasso,company:Accenture,-0.0
+fold3,Lasso,company:Compunnel Software,0.0
+fold3,Lasso,company:Tech Mahindra,-0.03233
+fold3,Gradient Boosting,lag0,0.21836
+fold3,Gradient Boosting,lag1,0.03112
+fold3,Gradient Boosting,lag2,0.02166
+fold3,Gradient Boosting,mean3,0.06735
+fold3,Gradient Boosting,mean12,0.22109
+fold3,Gradient Boosting,same_month_last_year,0.37969
+fold3,Gradient Boosting,month_sin,0.02075
+fold3,Gradient Boosting,month_cos,0.02656
+fold3,Gradient Boosting,company:Infosys,0.00712
+fold3,Gradient Boosting,company:Cognizant,0.0
+fold3,Gradient Boosting,company:Tata Consultancy Services,0.0
+fold3,Gradient Boosting,company:Wipro,0.00085
+fold3,Gradient Boosting,company:Mastech Digital,0.0
+fold3,Gradient Boosting,company:HCL America,0.0007
+fold3,Gradient Boosting,company:Capgemini America,0.0
+fold3,Gradient Boosting,company:Accenture,0.0
+fold3,Gradient Boosting,company:Compunnel Software,0.0
+fold3,Gradient Boosting,company:Tech Mahindra,0.00476

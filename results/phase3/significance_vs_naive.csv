@@ -1,0 +1,13 @@
+task,model,better than naive (of 30),share %,p-value
+1-step,Ridge,22,73,0.001
+1-step,Lasso,26,87,0.0
+1-step,Gradient Boosting,19,63,0.016
+1-step,ETS,18,60,0.612
+1-step,SARIMA,18,60,0.253
+1-step,Average of 4,26,87,0.0
+12-step,Ridge,21,70,0.001
+12-step,Lasso,16,53,0.289
+12-step,Gradient Boosting,20,67,0.038
+12-step,ETS,19,63,0.077
+12-step,SARIMA,14,47,0.968
+12-step,Average of 4,23,77,0.0

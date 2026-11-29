@@ -16,7 +16,8 @@ Read this first, then `PROJECT_PLAN.md` (v3) and `README.md`.
 | Project plan | v3 (`PROJECT_PLAN.md`) |
 | Phase 1: panels and features (`config.yaml`, `src/panels.py`, `notebooks/01_build_panel.ipynb`, `tests/test_panels.py`) | Done 2026-11-29: `data/processed/panels/`, 8 tests pass |
 | Phase 2: baselines (`src/evaluate.py`, `notebooks/02_baselines.ipynb`, `results/phase2/`) | Done 2026-11-29: naive, seasonal naive, 3-month average on 3 walk-forward folds; best baseline sMAPE 36% |
-| **Modelling (Phases 3-9)** | **Not started** |
+| Phases 3-4: learned models and walk-forward validation (`src/models.py`, `notebooks/03_models_walkforward.ipynb`, `results/phase3/`) | Done 2026-11-29: Ridge, Lasso, Gradient Boosting, ETS, SARIMA and an average, next-month and yearly-planning tasks, 3 folds. Ridge and the average of four beat all baselines |
+| **Phases 5-9** (2026 stress test, joint targets incl. Target B, dashboard, README, submission) | **Not started** |
 | GitHub repo | Not created or pushed yet (team lead creates it; repo name: `workforce-demand-churn-forecasting`) |
 | Contribution documents (one per member, named by roll number) | Not written |
 
@@ -52,9 +53,10 @@ Read this first, then `PROJECT_PLAN.md` (v3) and `README.md`.
 1. ~~Re-download the two damaged files~~ Done. Open: FY2026 Q1-Q3 files exist on the DOL page but are not downloaded; they would extend the 2026 stress test. **Also re-check the top-10 list** on the now-complete FY2020-22 data (with name merging) before Phase 1.
 2. ~~Phase 1: panels and features~~ Done (see `notebooks/01_build_panel.ipynb`). Panels: `data/processed/panels/market_panel.csv`, `company_panel.csv`. Settings in `config.yaml`.
 3. ~~Phase 2: baselines~~ Done. Bar to beat per company: `results/phase2/baseline_to_beat.csv`.
-   **Phase 3 next:** learned models on the same folds (Ridge/Lasso, ETS/SARIMA, Gradient Boosting). Then Target B classifier (Phase 4), walk-forward comparison and 2026 stress test.
-4. Later: optional revenue (Phase 7), stakeholder dashboard (Phase 8), final README and submission (Phase 9).
-5. Fill the README "Key results" and "Challenges" tables as results arrive.
+4. ~~Phases 3-4: learned models and walk-forward validation~~ Done (`python -m src.run_models`, results in `results/phase3/`). Plan numbering: Phase 5 = 2026 stress test, Phase 6 = joint targets (Target A by stack group, Target B rising/declining stacks), Phase 7 = optional revenue, Phase 8 = dashboard, Phase 9 = final README and submission.
+   **Phase 5 next:** train on FY2020-FY2025, forecast Jul-Sep 2026 per company, compare with Jul-Sep 2025, add prediction intervals and two scenarios.
+5. Later: optional revenue (Phase 7), stakeholder dashboard (Phase 8), final README and submission (Phase 9).
+6. Fill the README "Key results" and "Challenges" tables as results arrive.
 
 ## 6. Open decisions (need an answer from the team or advisor)
 - Revenue: add or skip (Phase 7)? If added, Compunnel needs a swap.

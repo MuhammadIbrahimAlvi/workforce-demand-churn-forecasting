@@ -3,7 +3,8 @@ numpy>=1.26
 matplotlib>=3.8
 jupyter>=1.0
 # added in later phases:
-# scikit-learn>=1.4
-# statsmodels>=0.14
+scikit-learn>=1.4
+statsmodels>=0.14
+scipy>=1.10
 # streamlit>=1.30
 PyYAML>=6.0

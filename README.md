@@ -4,7 +4,7 @@
 
 This README is the project report. It is updated as the work progresses: methodology, process, results and challenges.
 
-> **Status:** data collection, cleaning, EDA and the modelling panels are done. Phases 1-2 (modelling panels and baselines) are done; learned models (Phases 3-9 in `PROJECT_PLAN.md`) have not started. Sections marked *(to be filled)* are completed as results arrive.
+> **Status:** data collection, cleaning, EDA and the modelling panels are done. Phases 1-4 (modelling panels, baselines, learned models and walk-forward validation) are done; the 2026 stress test, Target B and the dashboard (Phases 5-9 in `PROJECT_PLAN.md`) have not started. Sections marked *(to be filled)* are completed as results arrive.
 
 ---
 
@@ -87,7 +87,12 @@ Modelling panels (Phase 1, `notebooks/01_build_panel.ipynb`):
 Baselines (Phase 2, `notebooks/02_baselines.ipynb`, walk-forward test years FY2023 to FY2025, one-step-ahead):
 - Naive (last month) is the best baseline on average: sMAPE 36.3%, MAE about 271 positions, 49% of months within 25%. Seasonal naive: 38.1% / 408. 3-month average: 41.8% / 295.
 - No single baseline wins everywhere: seasonal naive is best for 6 of the 10 companies, naive for 4; seasonal naive fails on burst filers (Infosys misses by about 2,750 positions a month).
-- Learned models in Phase 3 must beat the best baseline per company (`results/phase2/baseline_to_beat.csv`).
+- Learned models had to beat the best baseline per company (`results/phase2/baseline_to_beat.csv`).
+
+Learned models (Phases 3-4, `notebooks/03_models_walkforward.ipynb`, same three folds, mean over 10 companies x 3 folds):
+- **Next month:** sMAPE 36.3% for naive falls to 29.3% for the average of Ridge, Gradient Boosting, ETS and SARIMA, 30.2% for Lasso and 30.8% for Ridge (MAE about 271 to about 200 positions). Lasso and the average beat naive in 26 of 30 company-fold pairs (p < 0.001, paired test; indicative, as pairs are not fully independent).
+- **Yearly planning (12 months ahead from September, summed to the fiscal year):** Ridge 34.4% and the average 33.7% against 45.8% (naive) and 38.1% (seasonal naive). Yearly company totals are off by 19% on average (median 12 to 16%); for the 10-company total Ridge is within 3% in FY2023 and FY2024 and 22% too low in FY2025.
+- Simple linear models win: Gradient Boosting does not beat Ridge, and ETS and SARIMA do not beat naive clearly. Baselines still win for Compunnel, Mastech Digital, HCL America and Tech Mahindra (Ridge); Infosys stays the hardest (46 to 51% at best).
 
 Model results: *(to be filled)*
 
@@ -112,10 +117,10 @@ combiner/            Java combiner, how-to, synthetic tests
 data/processed/h1b/  clean tables + combine_report.txt (audit trail)
 data/processed/panels/ market_panel.csv, company_panel.csv (Phase 1)
 config.yaml          settings for the whole pipeline (top 10, folds, features)
-src/                 panel and feature code (panels.py)
+src/                 panels.py (panels), evaluate.py (baselines, metrics), models.py and run_models.py (learned models, walk-forward)
 tests/               integrity and leakage tests
-notebooks/           00_eda.ipynb, 01_build_panel.ipynb, 02_baselines.ipynb
-results/             EDA_FINDINGS.md, raw_feature_profile.csv, eda/, phase1/, phase2/ (baseline scores, charts)
+notebooks/           00_eda.ipynb, 01_build_panel.ipynb, 02_baselines.ipynb, 03_models_walkforward.ipynb
+results/             EDA_FINDINGS.md, raw_feature_profile.csv, eda/, phase1/, phase2/ (baseline scores), phase3/ (model scores, charts)
 PROJECT_PLAN.md      full plan, phases, decisions
 requirements.txt     Python dependencies
 ```

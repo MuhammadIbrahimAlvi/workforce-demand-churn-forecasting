@@ -1,0 +1,271 @@
+Company,fold,test_fy,model,y,yhat,n,error_%
+Accenture,fold1,2023,3-month average,2963.0,1784.0,12,-39.791
+Accenture,fold1,2023,"Average of Ridge, GBM, ETS, SARIMA",2963.0,2389.173,12,-19.366
+Accenture,fold1,2023,ETS,2963.0,2075.815,12,-29.942
+Accenture,fold1,2023,Gradient Boosting,2963.0,2124.906,12,-28.285
+Accenture,fold1,2023,Lasso,2963.0,2519.255,12,-14.976
+Accenture,fold1,2023,Naive,2963.0,1776.0,12,-40.061
+Accenture,fold1,2023,Ridge,2963.0,2219.039,12,-25.108
+Accenture,fold1,2023,SARIMA,2963.0,3445.957,12,16.3
+Accenture,fold1,2023,Seasonal naive,2963.0,2934.0,12,-0.979
+Accenture,fold2,2024,3-month average,3145.0,3464.0,12,10.143
+Accenture,fold2,2024,"Average of Ridge, GBM, ETS, SARIMA",3145.0,2702.989,12,-14.054
+Accenture,fold2,2024,ETS,3145.0,2297.109,12,-26.96
+Accenture,fold2,2024,Gradient Boosting,3145.0,2644.414,12,-15.917
+Accenture,fold2,2024,Lasso,3145.0,2839.499,12,-9.714
+Accenture,fold2,2024,Naive,3145.0,3072.0,12,-2.321
+Accenture,fold2,2024,Ridge,3145.0,2768.32,12,-11.977
+Accenture,fold2,2024,SARIMA,3145.0,3294.756,12,4.762
+Accenture,fold2,2024,Seasonal naive,3145.0,2963.0,12,-5.787
+Accenture,fold3,2025,3-month average,2696.0,3080.0,12,14.243
+Accenture,fold3,2025,"Average of Ridge, GBM, ETS, SARIMA",2696.0,2738.52,12,1.577
+Accenture,fold3,2025,ETS,2696.0,2560.115,12,-5.04
+Accenture,fold3,2025,Gradient Boosting,2696.0,2654.606,12,-1.535
+Accenture,fold3,2025,Lasso,2696.0,2713.13,12,0.635
+Accenture,fold3,2025,Naive,2696.0,2952.0,12,9.496
+Accenture,fold3,2025,Ridge,2696.0,2749.703,12,1.992
+Accenture,fold3,2025,SARIMA,2696.0,3095.039,12,14.801
+Accenture,fold3,2025,Seasonal naive,2696.0,3145.0,12,16.654
+Capgemini America,fold1,2023,3-month average,3217.0,2644.0,12,-17.812
+Capgemini America,fold1,2023,"Average of Ridge, GBM, ETS, SARIMA",3217.0,3399.682,12,5.679
+Capgemini America,fold1,2023,ETS,3217.0,3582.571,12,11.364
+Capgemini America,fold1,2023,Gradient Boosting,3217.0,3221.796,12,0.149
+Capgemini America,fold1,2023,Lasso,3217.0,3503.825,12,8.916
+Capgemini America,fold1,2023,Naive,3217.0,2220.0,12,-30.992
+Capgemini America,fold1,2023,Ridge,3217.0,3309.773,12,2.884
+Capgemini America,fold1,2023,SARIMA,3217.0,3692.299,12,14.775
+Capgemini America,fold1,2023,Seasonal naive,3217.0,4162.0,12,29.375
+Capgemini America,fold2,2024,3-month average,2669.0,2876.0,12,7.756
+Capgemini America,fold2,2024,"Average of Ridge, GBM, ETS, SARIMA",2669.0,3096.111,12,16.003
+Capgemini America,fold2,2024,ETS,2669.0,3409.218,12,27.734
+Capgemini America,fold2,2024,Gradient Boosting,2669.0,2846.89,12,6.665
+Capgemini America,fold2,2024,Lasso,2669.0,3242.377,12,21.483
+Capgemini America,fold2,2024,Naive,2669.0,4152.0,12,55.564
+Capgemini America,fold2,2024,Ridge,2669.0,2886.349,12,8.143
+Capgemini America,fold2,2024,SARIMA,2669.0,3454.233,12,29.42
+Capgemini America,fold2,2024,Seasonal naive,2669.0,3217.0,12,20.532
+Capgemini America,fold3,2025,3-month average,2519.0,2712.0,12,7.662
+Capgemini America,fold3,2025,"Average of Ridge, GBM, ETS, SARIMA",2519.0,2480.481,12,-1.529
+Capgemini America,fold3,2025,ETS,2519.0,2547.53,12,1.133
+Capgemini America,fold3,2025,Gradient Boosting,2519.0,2267.118,12,-9.999
+Capgemini America,fold3,2025,Lasso,2519.0,2367.778,12,-6.003
+Capgemini America,fold3,2025,Naive,2519.0,3060.0,12,21.477
+Capgemini America,fold3,2025,Ridge,2519.0,2424.667,12,-3.745
+Capgemini America,fold3,2025,SARIMA,2519.0,2848.539,12,13.082
+Capgemini America,fold3,2025,Seasonal naive,2519.0,2669.0,12,5.955
+Cognizant,fold1,2023,3-month average,12576.0,11624.0,12,-7.57
+Cognizant,fold1,2023,"Average of Ridge, GBM, ETS, SARIMA",12576.0,11322.21,12,-9.97
+Cognizant,fold1,2023,ETS,12576.0,11887.84,12,-5.472
+Cognizant,fold1,2023,Gradient Boosting,12576.0,10339.97,12,-17.78
+Cognizant,fold1,2023,Lasso,12576.0,10072.492,12,-19.907
+Cognizant,fold1,2023,Naive,12576.0,12360.0,12,-1.718
+Cognizant,fold1,2023,Ridge,12576.0,9350.021,12,-25.652
+Cognizant,fold1,2023,SARIMA,12576.0,15026.593,12,19.486
+Cognizant,fold1,2023,Seasonal naive,12576.0,13006.0,12,3.419
+Cognizant,fold2,2024,3-month average,10898.0,12600.0,12,15.618
+Cognizant,fold2,2024,"Average of Ridge, GBM, ETS, SARIMA",10898.0,11272.692,12,3.438
+Cognizant,fold2,2024,ETS,10898.0,12054.84,12,10.615
+Cognizant,fold2,2024,Gradient Boosting,10898.0,10242.441,12,-6.015
+Cognizant,fold2,2024,Lasso,10898.0,11253.691,12,3.264
+Cognizant,fold2,2024,Naive,10898.0,16608.0,12,52.395
+Cognizant,fold2,2024,Ridge,10898.0,9382.501,12,-13.906
+Cognizant,fold2,2024,SARIMA,10898.0,14546.237,12,33.476
+Cognizant,fold2,2024,Seasonal naive,10898.0,12576.0,12,15.397
+Cognizant,fold3,2025,3-month average,11033.0,10488.0,12,-4.94
+Cognizant,fold3,2025,"Average of Ridge, GBM, ETS, SARIMA",11033.0,9965.961,12,-9.671
+Cognizant,fold3,2025,ETS,11033.0,11430.134,12,3.6
+Cognizant,fold3,2025,Gradient Boosting,11033.0,9131.258,12,-17.237
+Cognizant,fold3,2025,Lasso,11033.0,7164.34,12,-35.064
+Cognizant,fold3,2025,Naive,11033.0,9276.0,12,-15.925
+Cognizant,fold3,2025,Ridge,11033.0,8013.284,12,-27.37
+Cognizant,fold3,2025,SARIMA,11033.0,12044.051,12,9.164
+Cognizant,fold3,2025,Seasonal naive,11033.0,10898.0,12,-1.224
+Compunnel Software,fold1,2023,3-month average,1958.0,1960.0,12,0.102
+Compunnel Software,fold1,2023,"Average of Ridge, GBM, ETS, SARIMA",1958.0,2170.583,12,10.857
+Compunnel Software,fold1,2023,ETS,1958.0,2180.038,12,11.34
+Compunnel Software,fold1,2023,Gradient Boosting,1958.0,2116.056,12,8.072
+Compunnel Software,fold1,2023,Lasso,1958.0,2285.042,12,16.703
+Compunnel Software,fold1,2023,Naive,1958.0,1836.0,12,-6.231
+Compunnel Software,fold1,2023,Ridge,1958.0,2240.051,12,14.405
+Compunnel Software,fold1,2023,SARIMA,1958.0,2177.492,12,11.21
+Compunnel Software,fold1,2023,Seasonal naive,1958.0,2270.0,12,15.935
+Compunnel Software,fold2,2024,3-month average,1665.0,1980.0,12,18.919
+Compunnel Software,fold2,2024,"Average of Ridge, GBM, ETS, SARIMA",1665.0,1925.234,12,15.63
+Compunnel Software,fold2,2024,ETS,1665.0,1950.767,12,17.163
+Compunnel Software,fold2,2024,Gradient Boosting,1665.0,1897.441,12,13.96
+Compunnel Software,fold2,2024,Lasso,1665.0,2072.952,12,24.502
+Compunnel Software,fold2,2024,Naive,1665.0,1812.0,12,8.829
+Compunnel Software,fold2,2024,Ridge,1665.0,2039.862,12,22.514
+Compunnel Software,fold2,2024,SARIMA,1665.0,1836.817,12,10.319
+Compunnel Software,fold2,2024,Seasonal naive,1665.0,1958.0,12,17.598
+Compunnel Software,fold3,2025,3-month average,2256.0,1836.0,12,-18.617
+Compunnel Software,fold3,2025,"Average of Ridge, GBM, ETS, SARIMA",2256.0,1726.389,12,-23.476
+Compunnel Software,fold3,2025,ETS,2256.0,1750.854,12,-22.391
+Compunnel Software,fold3,2025,Gradient Boosting,2256.0,1664.808,12,-26.205
+Compunnel Software,fold3,2025,Lasso,2256.0,1709.156,12,-24.24
+Compunnel Software,fold3,2025,Naive,2256.0,1848.0,12,-18.085
+Compunnel Software,fold3,2025,Ridge,2256.0,1782.96,12,-20.968
+Compunnel Software,fold3,2025,SARIMA,2256.0,1731.618,12,-23.244
+Compunnel Software,fold3,2025,Seasonal naive,2256.0,1665.0,12,-26.197
+HCL America,fold1,2023,3-month average,3414.0,2836.0,12,-16.93
+HCL America,fold1,2023,"Average of Ridge, GBM, ETS, SARIMA",3414.0,3434.707,12,0.607
+HCL America,fold1,2023,ETS,3414.0,4329.473,12,26.815
+HCL America,fold1,2023,Gradient Boosting,3414.0,3213.854,12,-5.863
+HCL America,fold1,2023,Lasso,3414.0,3387.581,12,-0.774
+HCL America,fold1,2023,Naive,3414.0,2580.0,12,-24.429
+HCL America,fold1,2023,Ridge,3414.0,2913.907,12,-14.648
+HCL America,fold1,2023,SARIMA,3414.0,3701.795,12,8.43
+HCL America,fold1,2023,Seasonal naive,3414.0,3539.0,12,3.661
+HCL America,fold2,2024,3-month average,3661.0,3500.0,12,-4.398
+HCL America,fold2,2024,"Average of Ridge, GBM, ETS, SARIMA",3661.0,3297.421,12,-9.931
+HCL America,fold2,2024,ETS,3661.0,3798.399,12,3.753
+HCL America,fold2,2024,Gradient Boosting,3661.0,3004.431,12,-17.934
+HCL America,fold2,2024,Lasso,3661.0,3711.217,12,1.372
+HCL America,fold2,2024,Naive,3661.0,4860.0,12,32.751
+HCL America,fold2,2024,Ridge,3661.0,3095.805,12,-15.438
+HCL America,fold2,2024,SARIMA,3661.0,3562.47,12,-2.691
+HCL America,fold2,2024,Seasonal naive,3661.0,3414.0,12,-6.747
+HCL America,fold3,2025,3-month average,2678.0,3404.0,12,27.11
+HCL America,fold3,2025,"Average of Ridge, GBM, ETS, SARIMA",2678.0,3099.756,12,15.749
+HCL America,fold3,2025,ETS,2678.0,3235.969,12,20.835
+HCL America,fold3,2025,Gradient Boosting,2678.0,2938.338,12,9.721
+HCL America,fold3,2025,Lasso,2678.0,3005.347,12,12.224
+HCL America,fold3,2025,Naive,2678.0,4104.0,12,53.249
+HCL America,fold3,2025,Ridge,2678.0,3047.185,12,13.786
+HCL America,fold3,2025,SARIMA,2678.0,3352.675,12,25.193
+HCL America,fold3,2025,Seasonal naive,2678.0,3661.0,12,36.706
+Infosys,fold1,2023,3-month average,37111.0,31640.0,12,-14.742
+Infosys,fold1,2023,"Average of Ridge, GBM, ETS, SARIMA",37111.0,49631.221,12,33.737
+Infosys,fold1,2023,ETS,37111.0,128073.026,12,245.108
+Infosys,fold1,2023,Gradient Boosting,37111.0,45179.869,12,21.743
+Infosys,fold1,2023,Lasso,37111.0,62095.306,12,67.323
+Infosys,fold1,2023,Naive,37111.0,33504.0,12,-9.719
+Infosys,fold1,2023,Ridge,37111.0,44404.609,12,19.653
+Infosys,fold1,2023,SARIMA,37111.0,33984.195,12,-8.426
+Infosys,fold1,2023,Seasonal naive,37111.0,98186.0,12,164.574
+Infosys,fold2,2024,3-month average,15382.0,25152.0,12,63.516
+Infosys,fold2,2024,"Average of Ridge, GBM, ETS, SARIMA",15382.0,34234.599,12,122.563
+Infosys,fold2,2024,ETS,15382.0,63220.243,12,311.001
+Infosys,fold2,2024,Gradient Boosting,15382.0,45320.051,12,194.63
+Infosys,fold2,2024,Lasso,15382.0,36520.812,12,137.426
+Infosys,fold2,2024,Naive,15382.0,21768.0,12,41.516
+Infosys,fold2,2024,Ridge,15382.0,19748.287,12,28.386
+Infosys,fold2,2024,SARIMA,15382.0,29728.078,12,93.265
+Infosys,fold2,2024,Seasonal naive,15382.0,37111.0,12,141.263
+Infosys,fold3,2025,3-month average,14197.0,6424.0,12,-54.751
+Infosys,fold3,2025,"Average of Ridge, GBM, ETS, SARIMA",14197.0,11783.535,12,-17.0
+Infosys,fold3,2025,ETS,14197.0,13909.897,12,-2.022
+Infosys,fold3,2025,Gradient Boosting,14197.0,9638.381,12,-32.11
+Infosys,fold3,2025,Lasso,14197.0,8332.607,12,-41.307
+Infosys,fold3,2025,Naive,14197.0,8940.0,12,-37.029
+Infosys,fold3,2025,Ridge,14197.0,8139.552,12,-42.667
+Infosys,fold3,2025,SARIMA,14197.0,20965.112,12,47.673
+Infosys,fold3,2025,Seasonal naive,14197.0,15382.0,12,8.347
+Mastech Digital,fold1,2023,3-month average,3420.0,4728.0,12,38.246
+Mastech Digital,fold1,2023,"Average of Ridge, GBM, ETS, SARIMA",3420.0,5103.316,12,49.22
+Mastech Digital,fold1,2023,ETS,3420.0,5501.941,12,60.875
+Mastech Digital,fold1,2023,Gradient Boosting,3420.0,4073.789,12,19.117
+Mastech Digital,fold1,2023,Lasso,3420.0,4893.436,12,43.083
+Mastech Digital,fold1,2023,Naive,3420.0,4392.0,12,28.421
+Mastech Digital,fold1,2023,Ridge,3420.0,4732.153,12,38.367
+Mastech Digital,fold1,2023,SARIMA,3420.0,6518.447,12,90.598
+Mastech Digital,fold1,2023,Seasonal naive,3420.0,5850.0,12,71.053
+Mastech Digital,fold2,2024,3-month average,2982.0,4032.0,12,35.211
+Mastech Digital,fold2,2024,"Average of Ridge, GBM, ETS, SARIMA",2982.0,3441.004,12,15.392
+Mastech Digital,fold2,2024,ETS,2982.0,3029.408,12,1.59
+Mastech Digital,fold2,2024,Gradient Boosting,2982.0,2876.106,12,-3.551
+Mastech Digital,fold2,2024,Lasso,2982.0,4148.71,12,39.125
+Mastech Digital,fold2,2024,Naive,2982.0,4320.0,12,44.869
+Mastech Digital,fold2,2024,Ridge,2982.0,3212.003,12,7.713
+Mastech Digital,fold2,2024,SARIMA,2982.0,5099.431,12,71.007
+Mastech Digital,fold2,2024,Seasonal naive,2982.0,3420.0,12,14.688
+Mastech Digital,fold3,2025,3-month average,2400.0,3360.0,12,40.0
+Mastech Digital,fold3,2025,"Average of Ridge, GBM, ETS, SARIMA",2400.0,2927.794,12,21.991
+Mastech Digital,fold3,2025,ETS,2400.0,2542.357,12,5.932
+Mastech Digital,fold3,2025,Gradient Boosting,2400.0,2558.061,12,6.586
+Mastech Digital,fold3,2025,Lasso,2400.0,2654.56,12,10.607
+Mastech Digital,fold3,2025,Naive,2400.0,2880.0,12,20.0
+Mastech Digital,fold3,2025,Ridge,2400.0,2781.844,12,15.91
+Mastech Digital,fold3,2025,SARIMA,2400.0,4112.947,12,71.373
+Mastech Digital,fold3,2025,Seasonal naive,2400.0,2982.0,12,24.25
+Tata Consultancy Services,fold1,2023,3-month average,8417.0,8096.0,12,-3.814
+Tata Consultancy Services,fold1,2023,"Average of Ridge, GBM, ETS, SARIMA",8417.0,9344.524,12,11.02
+Tata Consultancy Services,fold1,2023,ETS,8417.0,10648.217,12,26.508
+Tata Consultancy Services,fold1,2023,Gradient Boosting,8417.0,10118.135,12,20.211
+Tata Consultancy Services,fold1,2023,Lasso,8417.0,9742.647,12,15.75
+Tata Consultancy Services,fold1,2023,Naive,8417.0,7404.0,12,-12.035
+Tata Consultancy Services,fold1,2023,Ridge,8417.0,8637.586,12,2.621
+Tata Consultancy Services,fold1,2023,SARIMA,8417.0,9150.135,12,8.71
+Tata Consultancy Services,fold1,2023,Seasonal naive,8417.0,11747.0,12,39.563
+Tata Consultancy Services,fold2,2024,3-month average,9836.0,5828.0,12,-40.748
+Tata Consultancy Services,fold2,2024,"Average of Ridge, GBM, ETS, SARIMA",9836.0,7474.193,12,-24.012
+Tata Consultancy Services,fold2,2024,ETS,9836.0,9985.831,12,1.523
+Tata Consultancy Services,fold2,2024,Gradient Boosting,9836.0,6456.679,12,-34.357
+Tata Consultancy Services,fold2,2024,Lasso,9836.0,8495.468,12,-13.629
+Tata Consultancy Services,fold2,2024,Naive,9836.0,7692.0,12,-21.797
+Tata Consultancy Services,fold2,2024,Ridge,9836.0,6061.97,12,-38.37
+Tata Consultancy Services,fold2,2024,SARIMA,9836.0,8631.844,12,-12.242
+Tata Consultancy Services,fold2,2024,Seasonal naive,9836.0,8417.0,12,-14.427
+Tata Consultancy Services,fold3,2025,3-month average,8068.0,6208.0,12,-23.054
+Tata Consultancy Services,fold3,2025,"Average of Ridge, GBM, ETS, SARIMA",8068.0,7238.051,12,-10.287
+Tata Consultancy Services,fold3,2025,ETS,8068.0,7330.226,12,-9.144
+Tata Consultancy Services,fold3,2025,Gradient Boosting,8068.0,7128.745,12,-11.642
+Tata Consultancy Services,fold3,2025,Lasso,8068.0,6228.799,12,-22.796
+Tata Consultancy Services,fold3,2025,Naive,8068.0,7056.0,12,-12.543
+Tata Consultancy Services,fold3,2025,Ridge,8068.0,6527.879,12,-19.089
+Tata Consultancy Services,fold3,2025,SARIMA,8068.0,8589.889,12,6.469
+Tata Consultancy Services,fold3,2025,Seasonal naive,8068.0,9836.0,12,21.914
+Tech Mahindra,fold1,2023,3-month average,1249.0,852.0,12,-31.785
+Tech Mahindra,fold1,2023,"Average of Ridge, GBM, ETS, SARIMA",1249.0,1176.061,12,-5.84
+Tech Mahindra,fold1,2023,ETS,1249.0,1026.032,12,-17.852
+Tech Mahindra,fold1,2023,Gradient Boosting,1249.0,1249.393,12,0.031
+Tech Mahindra,fold1,2023,Lasso,1249.0,1213.581,12,-2.836
+Tech Mahindra,fold1,2023,Naive,1249.0,996.0,12,-20.256
+Tech Mahindra,fold1,2023,Ridge,1249.0,1153.038,12,-7.683
+Tech Mahindra,fold1,2023,SARIMA,1249.0,1372.944,12,9.923
+Tech Mahindra,fold1,2023,Seasonal naive,1249.0,1341.0,12,7.366
+Tech Mahindra,fold2,2024,3-month average,1309.0,1524.0,12,16.425
+Tech Mahindra,fold2,2024,"Average of Ridge, GBM, ETS, SARIMA",1309.0,1279.31,12,-2.268
+Tech Mahindra,fold2,2024,ETS,1309.0,1114.165,12,-14.884
+Tech Mahindra,fold2,2024,Gradient Boosting,1309.0,1328.111,12,1.46
+Tech Mahindra,fold2,2024,Lasso,1309.0,1328.92,12,1.522
+Tech Mahindra,fold2,2024,Naive,1309.0,2556.0,12,95.264
+Tech Mahindra,fold2,2024,Ridge,1309.0,1413.19,12,7.96
+Tech Mahindra,fold2,2024,SARIMA,1309.0,1343.59,12,2.642
+Tech Mahindra,fold2,2024,Seasonal naive,1309.0,1249.0,12,-4.584
+Tech Mahindra,fold3,2025,3-month average,1150.0,968.0,12,-15.826
+Tech Mahindra,fold3,2025,"Average of Ridge, GBM, ETS, SARIMA",1150.0,1182.115,12,2.793
+Tech Mahindra,fold3,2025,ETS,1150.0,1135.309,12,-1.277
+Tech Mahindra,fold3,2025,Gradient Boosting,1150.0,1189.516,12,3.436
+Tech Mahindra,fold3,2025,Lasso,1150.0,1307.269,12,13.676
+Tech Mahindra,fold3,2025,Naive,1150.0,1188.0,12,3.304
+Tech Mahindra,fold3,2025,Ridge,1150.0,1202.977,12,4.607
+Tech Mahindra,fold3,2025,SARIMA,1150.0,1239.164,12,7.753
+Tech Mahindra,fold3,2025,Seasonal naive,1150.0,1309.0,12,13.826
+Wipro,fold1,2023,3-month average,10168.0,4224.0,12,-58.458
+Wipro,fold1,2023,"Average of Ridge, GBM, ETS, SARIMA",10168.0,5424.062,12,-46.656
+Wipro,fold1,2023,ETS,10168.0,8158.78,12,-19.76
+Wipro,fold1,2023,Gradient Boosting,10168.0,4786.064,12,-52.93
+Wipro,fold1,2023,Lasso,10168.0,5816.692,12,-42.794
+Wipro,fold1,2023,Naive,10168.0,6300.0,12,-38.041
+Wipro,fold1,2023,Ridge,10168.0,5099.833,12,-49.844
+Wipro,fold1,2023,SARIMA,10168.0,5279.954,12,-48.073
+Wipro,fold1,2023,Seasonal naive,10168.0,8720.0,12,-14.241
+Wipro,fold2,2024,3-month average,5291.0,11788.0,12,122.793
+Wipro,fold2,2024,"Average of Ridge, GBM, ETS, SARIMA",5291.0,7609.35,12,43.817
+Wipro,fold2,2024,ETS,5291.0,9770.223,12,84.657
+Wipro,fold2,2024,Gradient Boosting,5291.0,8011.077,12,51.41
+Wipro,fold2,2024,Lasso,5291.0,7284.779,12,37.682
+Wipro,fold2,2024,Naive,5291.0,19440.0,12,267.416
+Wipro,fold2,2024,Ridge,5291.0,7728.509,12,46.069
+Wipro,fold2,2024,SARIMA,5291.0,6438.76,12,21.693
+Wipro,fold2,2024,Seasonal naive,5291.0,10168.0,12,92.175
+Wipro,fold3,2025,3-month average,5253.0,4752.0,12,-9.537
+Wipro,fold3,2025,"Average of Ridge, GBM, ETS, SARIMA",5253.0,4751.05,12,-9.555
+Wipro,fold3,2025,ETS,5253.0,7639.805,12,45.437
+Wipro,fold3,2025,Gradient Boosting,5253.0,3540.248,12,-32.605
+Wipro,fold3,2025,Lasso,5253.0,4010.847,12,-23.647
+Wipro,fold3,2025,Naive,5253.0,3540.0,12,-32.61
+Wipro,fold3,2025,Ridge,5253.0,4149.072,12,-21.015
+Wipro,fold3,2025,SARIMA,5253.0,5146.48,12,-2.028
+Wipro,fold3,2025,Seasonal naive,5253.0,5291.0,12,0.723
