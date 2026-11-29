@@ -1,0 +1,575 @@
+====================================================================================================
+H-1B (DOL LCA) - DATA COMBINATION REPORT
+====================================================================================================
+Run started      : 2026-11-20T17:25:14.821108143Z
+Java             : 21.0.13.0.3
+Input            : /home/claude/h1b_in
+Output folder    : /home/claude/h1b_out2
+Options          : include-non-tech=false, date-basis=decision, year-basis=fiscal (Oct-Sep), all-visa-classes=false, trace=false, revenue-file=none
+
+----------------------------------------------------------------------------------------------------
+[+    0.0s] STEP 1 - Input files
+----------------------------------------------------------------------------------------------------
+  LCA_Disclosure_Data_FY2026_Q4.xlsx                                80,152,538 bytes
+  LCA_Disclosure_Data_FY2025_Q4.xlsx                                79,134,156 bytes
+  LCA_Disclosure_Data_FY2025_Q3.xlsx                               143,867,250 bytes
+  LCA_Disclosure_Data_FY2025_Q2.xlsx                               106,951,050 bytes
+  LCA_Disclosure_Data_FY2025_Q1.xlsx                                87,690,398 bytes
+  LCA_Disclosure_Data_FY2024_Q4.xlsx                                83,056,843 bytes
+  LCA_Disclosure_Data_FY2024_Q3.xlsx                               133,259,010 bytes
+  LCA_Disclosure_Data_FY2024_Q2.xlsx                                65,882,141 bytes
+  LCA_Disclosure_Data_FY2024_Q1.xlsx                                53,396,442 bytes
+  LCA_Disclosure_Data_FY2023_Q4.xlsx                                86,344,292 bytes
+  LCA_Disclosure_Data_FY2023_Q3.xlsx                               116,714,625 bytes
+  LCA_Disclosure_Data_FY2023_Q2.xlsx                               147,116,799 bytes
+  LCA_Disclosure_Data_FY2023_Q1.xlsx                                78,345,296 bytes
+  LCA_Disclosure_Data_FY2022_Q4.xlsx                                56,112,204 bytes
+  LCA_Disclosure_Data_FY2022_Q3.xlsx                               109,474,099 bytes
+  LCA_Disclosure_Data_FY2022_Q2.xlsx                                45,449,216 bytes
+  LCA_Disclosure_Data_FY2022_Q1.xlsx                                56,201,621 bytes
+  LCA_Disclosure_Data_FY2021_Q4.xlsx                                96,581,991 bytes
+  LCA_Disclosure_Data_FY2021_Q3.xlsx                               289,711,469 bytes
+  LCA_Disclosure_Data_FY2021_Q2.xlsx                               164,947,430 bytes
+  LCA_Disclosure_Data_FY2021_Q1.xlsx                                59,677,180 bytes
+  LCA_Disclosure_Data_FY2020_Q4.xlsx                                56,042,772 bytes
+  LCA_Disclosure_Data_FY2020_Q3.xlsx                                91,550,440 bytes
+  LCA_Disclosure_Data_FY2020_Q2.xlsx                                76,770,119 bytes
+  LCA_Disclosure_Data_FY2020_Q1.xlsx                                77,684,295 bytes
+
+----------------------------------------------------------------------------------------------------
+[+    0.1s] STEP 2 - Read files (newest first, so cumulative Q4 files win over earlier quarterly files)
+----------------------------------------------------------------------------------------------------
+
+  FILE LCA_Disclosure_Data_FY2026_Q4.xlsx
+      fiscal year in file name: 2026
+      columns in file: 98
+      mapped fields : case_number<-CASE_NUMBER  case_status<-CASE_STATUS  received_date<-RECEIVED_DATE  decision_date<-DECISION_DATE  visa_class<-VISA_CLASS  job_title<-JOB_TITLE  soc_code<-SOC_CODE  soc_title<-SOC_TITLE  workers<-TOTAL_WORKER_POSITIONS  new_emp<-NEW_EMPLOYMENT  cont_emp<-CONTINUED_EMPLOYMENT  employer<-EMPLOYER_NAME  naics<-NAICS_CODE  dependent<-H_1B_DEPENDENT  wage_from<-WAGE_RATE_OF_PAY_FROM  wage_to<-WAGE_RATE_OF_PAY_TO  wage_unit<-WAGE_UNIT_OF_PAY  pw_level<-PW_WAGE_LEVEL  
+      sheet rows read : 606,889  (of which empty formatting-only rows ignored: 487,682)
+      certified records kept (before tech filter): 103,500
+      dropped - case_status not CERTIFIED (CERTIFIED - WITHDRAWN): 10,127
+      dropped - case_status not CERTIFIED (DENIED): 410
+      dropped - case_status not CERTIFIED (WITHDRAWN): 1,924
+      dropped - visa_class E-3 AUSTRALIAN (not H-1B): 2,356
+      dropped - visa_class H-1B1 CHILE (not H-1B): 539
+      dropped - visa_class H-1B1 SINGAPORE (not H-1B): 351
+
+  FILE LCA_Disclosure_Data_FY2025_Q4.xlsx
+      fiscal year in file name: 2025
+      columns in file: 98
+      mapped fields : case_number<-CASE_NUMBER  case_status<-CASE_STATUS  received_date<-RECEIVED_DATE  decision_date<-DECISION_DATE  visa_class<-VISA_CLASS  job_title<-JOB_TITLE  soc_code<-SOC_CODE  soc_title<-SOC_TITLE  workers<-TOTAL_WORKER_POSITIONS  new_emp<-NEW_EMPLOYMENT  cont_emp<-CONTINUED_EMPLOYMENT  employer<-EMPLOYER_NAME  naics<-NAICS_CODE  dependent<-H_1B_DEPENDENT  wage_from<-WAGE_RATE_OF_PAY_FROM  wage_to<-WAGE_RATE_OF_PAY_TO  wage_unit<-WAGE_UNIT_OF_PAY  pw_level<-PW_WAGE_LEVEL  
+      sheet rows read : 563,689  (of which empty formatting-only rows ignored: 445,109)
+      certified records kept (before tech filter): 102,653
+      dropped - case_status not CERTIFIED (CERTIFIED - WITHDRAWN): 9,082
+      dropped - case_status not CERTIFIED (DENIED): 1,041
+      dropped - case_status not CERTIFIED (WITHDRAWN): 1,844
+      dropped - duplicate case_number (already read from a newer/other file): 665
+      dropped - visa_class E-3 AUSTRALIAN (not H-1B): 2,492
+      dropped - visa_class H-1B1 CHILE (not H-1B): 452
+      dropped - visa_class H-1B1 SINGAPORE (not H-1B): 351
+
+  FILE LCA_Disclosure_Data_FY2025_Q3.xlsx
+      fiscal year in file name: 2025
+      columns in file: 98
+      mapped fields : case_number<-CASE_NUMBER  case_status<-CASE_STATUS  received_date<-RECEIVED_DATE  decision_date<-DECISION_DATE  visa_class<-VISA_CLASS  job_title<-JOB_TITLE  soc_code<-SOC_CODE  soc_title<-SOC_TITLE  workers<-TOTAL_WORKER_POSITIONS  new_emp<-NEW_EMPLOYMENT  cont_emp<-CONTINUED_EMPLOYMENT  employer<-EMPLOYER_NAME  naics<-NAICS_CODE  dependent<-H_1B_DEPENDENT  wage_from<-WAGE_RATE_OF_PAY_FROM  wage_to<-WAGE_RATE_OF_PAY_TO  wage_unit<-WAGE_UNIT_OF_PAY  pw_level<-PW_WAGE_LEVEL  
+      sheet rows read : 683,534  (of which empty formatting-only rows ignored: 445,109)
+      certified records kept (before tech filter): 219,745
+      dropped - case_status not CERTIFIED (CERTIFIED - WITHDRAWN): 8,611
+      dropped - case_status not CERTIFIED (DENIED): 1,642
+      dropped - case_status not CERTIFIED (WITHDRAWN): 4,045
+      dropped - duplicate case_number (already read from a newer/other file): 1,154
+      dropped - visa_class E-3 AUSTRALIAN (not H-1B): 2,247
+      dropped - visa_class H-1B1 CHILE (not H-1B): 561
+      dropped - visa_class H-1B1 SINGAPORE (not H-1B): 420
+
+  FILE LCA_Disclosure_Data_FY2025_Q2.xlsx
+      fiscal year in file name: 2025
+      columns in file: 98
+      mapped fields : case_number<-CASE_NUMBER  case_status<-CASE_STATUS  received_date<-RECEIVED_DATE  decision_date<-DECISION_DATE  visa_class<-VISA_CLASS  job_title<-JOB_TITLE  soc_code<-SOC_CODE  soc_title<-SOC_TITLE  workers<-TOTAL_WORKER_POSITIONS  new_emp<-NEW_EMPLOYMENT  cont_emp<-CONTINUED_EMPLOYMENT  employer<-EMPLOYER_NAME  naics<-NAICS_CODE  dependent<-H_1B_DEPENDENT  wage_from<-WAGE_RATE_OF_PAY_FROM  wage_to<-WAGE_RATE_OF_PAY_TO  wage_unit<-WAGE_UNIT_OF_PAY  pw_level<-PW_WAGE_LEVEL  
+      sheet rows read : 132,133  (of which empty formatting-only rows ignored: 0)
+      certified records kept (before tech filter): 118,996
+      dropped - case_status not CERTIFIED (CERTIFIED - WITHDRAWN): 6,781
+      dropped - case_status not CERTIFIED (DENIED): 797
+      dropped - case_status not CERTIFIED (WITHDRAWN): 2,008
+      dropped - duplicate case_number (already read from a newer/other file): 563
+      dropped - visa_class E-3 AUSTRALIAN (not H-1B): 2,218
+      dropped - visa_class H-1B1 CHILE (not H-1B): 467
+      dropped - visa_class H-1B1 SINGAPORE (not H-1B): 303
+
+  FILE LCA_Disclosure_Data_FY2025_Q1.xlsx
+      fiscal year in file name: 2025
+      columns in file: 97
+      mapped fields : case_number<-CASE_NUMBER  case_status<-CASE_STATUS  received_date<-RECEIVED_DATE  decision_date<-DECISION_DATE  visa_class<-VISA_CLASS  job_title<-JOB_TITLE  soc_code<-SOC_CODE  soc_title<-SOC_TITLE  workers<-TOTAL_WORKER_POSITIONS  new_emp<-NEW_EMPLOYMENT  cont_emp<-CONTINUED_EMPLOYMENT  employer<-EMPLOYER_NAME  naics<-NAICS_CODE  dependent<-H-1B_DEPENDENT  wage_from<-WAGE_RATE_OF_PAY_FROM  wage_to<-WAGE_RATE_OF_PAY_TO  wage_unit<-WAGE_UNIT_OF_PAY  pw_level<-PW_WAGE_LEVEL  
+      sheet rows read : 1,042,871  (of which empty formatting-only rows ignored: 935,457)
+      certified records kept (before tech filter): 93,737
+      dropped - case_status not CERTIFIED (CERTIFIED - WITHDRAWN): 6,610
+      dropped - case_status not CERTIFIED (DENIED): 441
+      dropped - case_status not CERTIFIED (WITHDRAWN): 1,614
+      dropped - duplicate case_number (already read from a newer/other file): 2,173
+      dropped - visa_class E-3 AUSTRALIAN (not H-1B): 2,024
+      dropped - visa_class H-1B1 CHILE (not H-1B): 480
+      dropped - visa_class H-1B1 SINGAPORE (not H-1B): 335
+
+  FILE LCA_Disclosure_Data_FY2024_Q4.xlsx
+      fiscal year in file name: 2024
+      columns in file: 97
+      mapped fields : case_number<-CASE_NUMBER  case_status<-CASE_STATUS  received_date<-RECEIVED_DATE  decision_date<-DECISION_DATE  visa_class<-VISA_CLASS  job_title<-JOB_TITLE  soc_code<-SOC_CODE  soc_title<-SOC_TITLE  workers<-TOTAL_WORKER_POSITIONS  new_emp<-NEW_EMPLOYMENT  cont_emp<-CONTINUED_EMPLOYMENT  employer<-EMPLOYER_NAME  naics<-NAICS_CODE  dependent<-H_1B_DEPENDENT  wage_from<-WAGE_RATE_OF_PAY_FROM  wage_to<-WAGE_RATE_OF_PAY_TO  wage_unit<-WAGE_UNIT_OF_PAY  pw_level<-PW_WAGE_LEVEL  
+      sheet rows read : 598,831  (of which empty formatting-only rows ignored: 477,934)
+      certified records kept (before tech filter): 104,412
+      dropped - case_status not CERTIFIED (CERTIFIED - WITHDRAWN): 8,313
+      dropped - case_status not CERTIFIED (DENIED): 542
+      dropped - case_status not CERTIFIED (WITHDRAWN): 1,880
+      dropped - duplicate case_number (already read from a newer/other file): 2,755
+      dropped - visa_class E-3 AUSTRALIAN (not H-1B): 2,161
+      dropped - visa_class H-1B1 CHILE (not H-1B): 515
+      dropped - visa_class H-1B1 SINGAPORE (not H-1B): 319
+
+  FILE LCA_Disclosure_Data_FY2024_Q3.xlsx
+      fiscal year in file name: 2024
+      columns in file: 97
+      mapped fields : case_number<-CASE_NUMBER  case_status<-CASE_STATUS  received_date<-RECEIVED_DATE  decision_date<-DECISION_DATE  visa_class<-VISA_CLASS  job_title<-JOB_TITLE  soc_code<-SOC_CODE  soc_title<-SOC_TITLE  workers<-TOTAL_WORKER_POSITIONS  new_emp<-NEW_EMPLOYMENT  cont_emp<-CONTINUED_EMPLOYMENT  employer<-EMPLOYER_NAME  naics<-NAICS_CODE  dependent<-H_1B_DEPENDENT  wage_from<-WAGE_RATE_OF_PAY_FROM  wage_to<-WAGE_RATE_OF_PAY_TO  wage_unit<-WAGE_UNIT_OF_PAY  pw_level<-PW_WAGE_LEVEL  
+      sheet rows read : 694,404  (of which empty formatting-only rows ignored: 477,934)
+      certified records kept (before tech filter): 195,473
+      dropped - case_status not CERTIFIED (CERTIFIED - WITHDRAWN): 7,895
+      dropped - case_status not CERTIFIED (DENIED): 1,960
+      dropped - case_status not CERTIFIED (WITHDRAWN): 3,439
+      dropped - duplicate case_number (already read from a newer/other file): 4,531
+      dropped - visa_class E-3 AUSTRALIAN (not H-1B): 2,272
+      dropped - visa_class H-1B1 CHILE (not H-1B): 527
+      dropped - visa_class H-1B1 SINGAPORE (not H-1B): 373
+
+  FILE LCA_Disclosure_Data_FY2024_Q2.xlsx
+      fiscal year in file name: 2024
+      columns in file: 97
+      mapped fields : case_number<-CASE_NUMBER  case_status<-CASE_STATUS  received_date<-RECEIVED_DATE  decision_date<-DECISION_DATE  visa_class<-VISA_CLASS  job_title<-JOB_TITLE  soc_code<-SOC_CODE  soc_title<-SOC_TITLE  workers<-TOTAL_WORKER_POSITIONS  new_emp<-NEW_EMPLOYMENT  cont_emp<-CONTINUED_EMPLOYMENT  employer<-EMPLOYER_NAME  naics<-NAICS_CODE  dependent<-H_1B_DEPENDENT  wage_from<-WAGE_RATE_OF_PAY_FROM  wage_to<-WAGE_RATE_OF_PAY_TO  wage_unit<-WAGE_UNIT_OF_PAY  pw_level<-PW_WAGE_LEVEL  
+      sheet rows read : 123,978  (of which empty formatting-only rows ignored: 0)
+      certified records kept (before tech filter): 108,935
+      dropped - case_status not CERTIFIED (CERTIFIED - WITHDRAWN): 6,620
+      dropped - case_status not CERTIFIED (DENIED): 1,057
+      dropped - case_status not CERTIFIED (WITHDRAWN): 2,160
+      dropped - duplicate case_number (already read from a newer/other file): 2,199
+      dropped - visa_class E-3 AUSTRALIAN (not H-1B): 2,233
+      dropped - visa_class H-1B1 CHILE (not H-1B): 489
+      dropped - visa_class H-1B1 SINGAPORE (not H-1B): 285
+
+  FILE LCA_Disclosure_Data_FY2024_Q1.xlsx
+      fiscal year in file name: 2024
+      columns in file: 97
+      mapped fields : case_number<-CASE_NUMBER  case_status<-CASE_STATUS  received_date<-RECEIVED_DATE  decision_date<-DECISION_DATE  visa_class<-VISA_CLASS  job_title<-JOB_TITLE  soc_code<-SOC_CODE  soc_title<-SOC_TITLE  workers<-TOTAL_WORKER_POSITIONS  new_emp<-NEW_EMPLOYMENT  cont_emp<-CONTINUED_EMPLOYMENT  employer<-EMPLOYER_NAME  naics<-NAICS_CODE  dependent<-H_1B_DEPENDENT  wage_from<-WAGE_RATE_OF_PAY_FROM  wage_to<-WAGE_RATE_OF_PAY_TO  wage_unit<-WAGE_UNIT_OF_PAY  pw_level<-PW_WAGE_LEVEL  
+      sheet rows read : 99,692  (of which empty formatting-only rows ignored: 0)
+      certified records kept (before tech filter): 82,849
+      dropped - case_status not CERTIFIED (CERTIFIED - WITHDRAWN): 9,724
+      dropped - case_status not CERTIFIED (DENIED): 899
+      dropped - case_status not CERTIFIED (WITHDRAWN): 1,652
+      dropped - duplicate case_number (already read from a newer/other file): 1,660
+      dropped - visa_class E-3 AUSTRALIAN (not H-1B): 2,168
+      dropped - visa_class H-1B1 CHILE (not H-1B): 429
+      dropped - visa_class H-1B1 SINGAPORE (not H-1B): 311
+
+  FILE LCA_Disclosure_Data_FY2023_Q4.xlsx
+      fiscal year in file name: 2023
+      columns in file: 96
+      mapped fields : case_number<-CASE_NUMBER  case_status<-CASE_STATUS  received_date<-RECEIVED_DATE  decision_date<-DECISION_DATE  visa_class<-VISA_CLASS  job_title<-JOB_TITLE  soc_code<-SOC_CODE  soc_title<-SOC_TITLE  workers<-TOTAL_WORKER_POSITIONS  new_emp<-NEW_EMPLOYMENT  cont_emp<-CONTINUED_EMPLOYMENT  employer<-EMPLOYER_NAME  naics<-NAICS_CODE  dependent<-H_1B_DEPENDENT  wage_from<-WAGE_RATE_OF_PAY_FROM  wage_to<-WAGE_RATE_OF_PAY_TO  wage_unit<-WAGE_UNIT_OF_PAY  pw_level<-PW_WAGE_LEVEL  
+      sheet rows read : 632,932  (of which empty formatting-only rows ignored: 504,993)
+      certified records kept (before tech filter): 108,312
+      dropped - case_status not CERTIFIED (CERTIFIED - WITHDRAWN): 9,382
+      dropped - case_status not CERTIFIED (DENIED): 543
+      dropped - case_status not CERTIFIED (WITHDRAWN): 2,165
+      dropped - duplicate case_number (already read from a newer/other file): 4,597
+      dropped - visa_class E-3 AUSTRALIAN (not H-1B): 2,182
+      dropped - visa_class H-1B1 CHILE (not H-1B): 464
+      dropped - visa_class H-1B1 SINGAPORE (not H-1B): 294
+
+  FILE LCA_Disclosure_Data_FY2023_Q3.xlsx
+      fiscal year in file name: 2023
+      columns in file: 96
+      mapped fields : case_number<-CASE_NUMBER  case_status<-CASE_STATUS  received_date<-RECEIVED_DATE  decision_date<-DECISION_DATE  visa_class<-VISA_CLASS  job_title<-JOB_TITLE  soc_code<-SOC_CODE  soc_title<-SOC_TITLE  workers<-TOTAL_WORKER_POSITIONS  new_emp<-NEW_EMPLOYMENT  cont_emp<-CONTINUED_EMPLOYMENT  employer<-EMPLOYER_NAME  naics<-NAICS_CODE  dependent<-H_1B_DEPENDENT  wage_from<-WAGE_RATE_OF_PAY_FROM  wage_to<-WAGE_RATE_OF_PAY_TO  wage_unit<-WAGE_UNIT_OF_PAY  pw_level<-PW_WAGE_LEVEL  
+      sheet rows read : 691,384  (of which empty formatting-only rows ignored: 504,995)
+      certified records kept (before tech filter): 165,324
+      dropped - case_status not CERTIFIED (CERTIFIED - WITHDRAWN): 7,868
+      dropped - case_status not CERTIFIED (DENIED): 1,151
+      dropped - case_status not CERTIFIED (WITHDRAWN): 3,243
+      dropped - duplicate case_number (already read from a newer/other file): 5,594
+      dropped - visa_class E-3 AUSTRALIAN (not H-1B): 2,299
+      dropped - visa_class H-1B1 CHILE (not H-1B): 514
+      dropped - visa_class H-1B1 SINGAPORE (not H-1B): 396
+
+  FILE LCA_Disclosure_Data_FY2023_Q2.xlsx
+      fiscal year in file name: 2023
+      columns in file: 96
+      mapped fields : case_number<-CASE_NUMBER  case_status<-CASE_STATUS  received_date<-RECEIVED_DATE  decision_date<-DECISION_DATE  visa_class<-VISA_CLASS  job_title<-JOB_TITLE  soc_code<-SOC_CODE  soc_title<-SOC_TITLE  workers<-TOTAL_WORKER_POSITIONS  new_emp<-NEW_EMPLOYMENT  cont_emp<-CONTINUED_EMPLOYMENT  employer<-EMPLOYER_NAME  naics<-NAICS_CODE  dependent<-H_1B_DEPENDENT  wage_from<-WAGE_RATE_OF_PAY_FROM  wage_to<-WAGE_RATE_OF_PAY_TO  wage_unit<-WAGE_UNIT_OF_PAY  pw_level<-PW_WAGE_LEVEL  
+      sheet rows read : 1,038,113  (of which empty formatting-only rows ignored: 806,569)
+      certified records kept (before tech filter): 196,310
+      dropped - case_status not CERTIFIED (CERTIFIED - WITHDRAWN): 16,232
+      dropped - case_status not CERTIFIED (DENIED): 930
+      dropped - case_status not CERTIFIED (WITHDRAWN): 4,120
+      dropped - duplicate case_number (already read from a newer/other file): 8,215
+      dropped - visa_class E-3 AUSTRALIAN (not H-1B): 4,147
+      dropped - visa_class H-1B1 CHILE (not H-1B): 948
+      dropped - visa_class H-1B1 SINGAPORE (not H-1B): 642
+
+  FILE LCA_Disclosure_Data_FY2023_Q1.xlsx
+      fiscal year in file name: 2023
+      columns in file: 96
+      mapped fields : case_number<-CASE_NUMBER  case_status<-CASE_STATUS  received_date<-RECEIVED_DATE  decision_date<-DECISION_DATE  visa_class<-VISA_CLASS  job_title<-JOB_TITLE  soc_code<-SOC_CODE  soc_title<-SOC_TITLE  workers<-TOTAL_WORKER_POSITIONS  new_emp<-NEW_EMPLOYMENT  cont_emp<-CONTINUED_EMPLOYMENT  employer<-EMPLOYER_NAME  naics<-NAICS_CODE  dependent<-H_1B_DEPENDENT  wage_from<-WAGE_RATE_OF_PAY_FROM  wage_to<-WAGE_RATE_OF_PAY_TO  wage_unit<-WAGE_UNIT_OF_PAY  pw_level<-PW_WAGE_LEVEL  
+      sheet rows read : 98,735  (of which empty formatting-only rows ignored: 0)
+      certified records kept (before tech filter): 0
+      dropped - duplicate case_number (already read from a newer/other file): 98,735
+
+  FILE LCA_Disclosure_Data_FY2022_Q4.xlsx
+      fiscal year in file name: 2022
+      columns in file: 96
+      mapped fields : case_number<-CASE_NUMBER  case_status<-CASE_STATUS  received_date<-RECEIVED_DATE  decision_date<-DECISION_DATE  visa_class<-VISA_CLASS  job_title<-JOB_TITLE  soc_code<-SOC_CODE  soc_title<-SOC_TITLE  workers<-TOTAL_WORKER_POSITIONS  new_emp<-NEW_EMPLOYMENT  cont_emp<-CONTINUED_EMPLOYMENT  employer<-EMPLOYER_NAME  naics<-NAICS_CODE  dependent<-H_1B_DEPENDENT  wage_from<-WAGE_RATE_OF_PAY_FROM  wage_to<-WAGE_RATE_OF_PAY_TO  wage_unit<-WAGE_UNIT_OF_PAY  pw_level<-PW_WAGE_LEVEL  
+      sheet rows read : 118,645  (of which empty formatting-only rows ignored: 0)
+      certified records kept (before tech filter): 97,134
+      dropped - case_status not CERTIFIED (CERTIFIED - WITHDRAWN): 10,789
+      dropped - case_status not CERTIFIED (DENIED): 446
+      dropped - case_status not CERTIFIED (WITHDRAWN): 2,200
+      dropped - duplicate case_number (already read from a newer/other file): 5,090
+      dropped - visa_class E-3 AUSTRALIAN (not H-1B): 2,195
+      dropped - visa_class H-1B1 CHILE (not H-1B): 495
+      dropped - visa_class H-1B1 SINGAPORE (not H-1B): 296
+
+  FILE LCA_Disclosure_Data_FY2022_Q3.xlsx
+      fiscal year in file name: 2022
+      columns in file: 96
+      mapped fields : case_number<-CASE_NUMBER  case_status<-CASE_STATUS  received_date<-RECEIVED_DATE  decision_date<-DECISION_DATE  visa_class<-VISA_CLASS  job_title<-JOB_TITLE  soc_code<-SOC_CODE  soc_title<-SOC_TITLE  workers<-TOTAL_WORKER_POSITIONS  new_emp<-NEW_EMPLOYMENT  cont_emp<-CONTINUED_EMPLOYMENT  employer<-EMPLOYER_NAME  naics<-NAICS_CODE  dependent<-H_1B_DEPENDENT  wage_from<-WAGE_RATE_OF_PAY_FROM  wage_to<-WAGE_RATE_OF_PAY_TO  wage_unit<-WAGE_UNIT_OF_PAY  pw_level<-PW_WAGE_LEVEL  
+      sheet rows read : 235,530  (of which empty formatting-only rows ignored: 0)
+      certified records kept (before tech filter): 208,468
+      dropped - case_status not CERTIFIED (CERTIFIED - WITHDRAWN): 8,917
+      dropped - case_status not CERTIFIED (DENIED): 1,432
+      dropped - case_status not CERTIFIED (WITHDRAWN): 4,349
+      dropped - duplicate case_number (already read from a newer/other file): 9,029
+      dropped - visa_class E-3 AUSTRALIAN (not H-1B): 2,470
+      dropped - visa_class H-1B1 CHILE (not H-1B): 485
+      dropped - visa_class H-1B1 SINGAPORE (not H-1B): 380
+
+  FILE LCA_Disclosure_Data_FY2022_Q2.xlsx
+      fiscal year in file name: 2022
+WARNING FILE SKIPPED - could not be read, probably an incomplete download: LCA_Disclosure_Data_FY2022_Q2.xlsx -> java.util.zip.ZipException: zip END header not found
+
+  FILE LCA_Disclosure_Data_FY2022_Q1.xlsx
+      fiscal year in file name: 2022
+      columns in file: 96
+      mapped fields : case_number<-CASE_NUMBER  case_status<-CASE_STATUS  received_date<-RECEIVED_DATE  decision_date<-DECISION_DATE  visa_class<-VISA_CLASS  job_title<-JOB_TITLE  soc_code<-SOC_CODE  soc_title<-SOC_TITLE  workers<-TOTAL_WORKER_POSITIONS  new_emp<-NEW_EMPLOYMENT  cont_emp<-CONTINUED_EMPLOYMENT  employer<-EMPLOYER_NAME  naics<-NAICS_CODE  dependent<-H_1B_DEPENDENT  wage_from<-WAGE_RATE_OF_PAY_FROM  wage_to<-WAGE_RATE_OF_PAY_TO  wage_unit<-WAGE_UNIT_OF_PAY  pw_level<-PW_WAGE_LEVEL  
+      sheet rows read : 120,306  (of which empty formatting-only rows ignored: 0)
+      certified records kept (before tech filter): 100,174
+      dropped - case_status not CERTIFIED (CERTIFIED - WITHDRAWN): 8,017
+      dropped - case_status not CERTIFIED (DENIED): 450
+      dropped - case_status not CERTIFIED (WITHDRAWN): 2,068
+      dropped - duplicate case_number (already read from a newer/other file): 6,044
+      dropped - visa_class E-3 AUSTRALIAN (not H-1B): 2,890
+      dropped - visa_class H-1B1 CHILE (not H-1B): 347
+      dropped - visa_class H-1B1 SINGAPORE (not H-1B): 316
+
+  FILE LCA_Disclosure_Data_FY2021_Q4.xlsx
+      fiscal year in file name: 2021
+      columns in file: 96
+      mapped fields : case_number<-CASE_NUMBER  case_status<-CASE_STATUS  received_date<-RECEIVED_DATE  decision_date<-DECISION_DATE  visa_class<-VISA_CLASS  job_title<-JOB_TITLE  soc_code<-SOC_CODE  soc_title<-SOC_TITLE  workers<-TOTAL_WORKER_POSITIONS  new_emp<-NEW_EMPLOYMENT  cont_emp<-CONTINUED_EMPLOYMENT  employer<-EMPLOYER_NAME  naics<-NAICS_CODE  dependent<-H-1B_DEPENDENT  wage_from<-WAGE_RATE_OF_PAY_FROM  wage_to<-WAGE_RATE_OF_PAY_TO  wage_unit<-WAGE_UNIT_OF_PAY  pw_level<-PW_WAGE_LEVEL  
+      sheet rows read : 126,576  (of which empty formatting-only rows ignored: 0)
+      certified records kept (before tech filter): 106,987
+      dropped - case_status not CERTIFIED (CERTIFIED - WITHDRAWN): 7,419
+      dropped - case_status not CERTIFIED (DENIED): 517
+      dropped - case_status not CERTIFIED (WITHDRAWN): 2,343
+      dropped - duplicate case_number (already read from a newer/other file): 6,070
+      dropped - visa_class E-3 AUSTRALIAN (not H-1B): 2,627
+      dropped - visa_class H-1B1 CHILE (not H-1B): 352
+      dropped - visa_class H-1B1 SINGAPORE (not H-1B): 261
+
+  FILE LCA_Disclosure_Data_FY2021_Q3.xlsx
+      fiscal year in file name: 2021
+      columns in file: 96
+      mapped fields : case_number<-CASE_NUMBER  case_status<-CASE_STATUS  received_date<-RECEIVED_DATE  decision_date<-DECISION_DATE  visa_class<-VISA_CLASS  job_title<-JOB_TITLE  soc_code<-SOC_CODE  soc_title<-SOC_TITLE  workers<-TOTAL_WORKER_POSITIONS  new_emp<-NEW_EMPLOYMENT  cont_emp<-CONTINUED_EMPLOYMENT  employer<-EMPLOYER_NAME  naics<-NAICS_CODE  dependent<-H1B_DEPENDENT  wage_from<-WAGE_RATE_OF_PAY_FROM  wage_to<-WAGE_RATE_OF_PAY_TO  wage_unit<-WAGE_UNIT_OF_PAY  pw_level<-PW_WAGE_LEVEL  
+      sheet rows read : 405,626  (of which empty formatting-only rows ignored: 0)
+      certified records kept (before tech filter): 352,278
+      dropped - case_status not CERTIFIED (CERTIFIED - WITHDRAWN): 14,812
+      dropped - case_status not CERTIFIED (DENIED): 2,175
+      dropped - case_status not CERTIFIED (WITHDRAWN): 7,602
+      dropped - duplicate case_number (already read from a newer/other file): 20,064
+      dropped - visa_class E-3 AUSTRALIAN (not H-1B): 7,028
+      dropped - visa_class H-1B1 CHILE (not H-1B): 884
+      dropped - visa_class H-1B1 SINGAPORE (not H-1B): 783
+
+  FILE LCA_Disclosure_Data_FY2021_Q2.xlsx
+      fiscal year in file name: 2021
+      columns in file: 96
+      mapped fields : case_number<-CASE_NUMBER  case_status<-CASE_STATUS  received_date<-RECEIVED_DATE  decision_date<-DECISION_DATE  visa_class<-VISA_CLASS  job_title<-JOB_TITLE  soc_code<-SOC_CODE  soc_title<-SOC_TITLE  workers<-TOTAL_WORKER_POSITIONS  new_emp<-NEW_EMPLOYMENT  cont_emp<-CONTINUED_EMPLOYMENT  employer<-EMPLOYER_NAME  naics<-NAICS_CODE  dependent<-H-1B_DEPENDENT  wage_from<-WAGE_RATE_OF_PAY_FROM  wage_to<-WAGE_RATE_OF_PAY_TO  wage_unit<-WAGE_UNIT_OF_PAY  pw_level<-PW_WAGE_LEVEL  
+      sheet rows read : 213,481  (of which empty formatting-only rows ignored: 0)
+      certified records kept (before tech filter): 0
+      dropped - duplicate case_number (already read from a newer/other file): 213,481
+
+  FILE LCA_Disclosure_Data_FY2021_Q1.xlsx
+      fiscal year in file name: 2021
+      columns in file: 96
+      mapped fields : case_number<-CASE_NUMBER  case_status<-CASE_STATUS  received_date<-RECEIVED_DATE  decision_date<-DECISION_DATE  visa_class<-VISA_CLASS  job_title<-JOB_TITLE  soc_code<-SOC_CODE  soc_title<-SOC_TITLE  workers<-TOTAL_WORKER_POSITIONS  new_emp<-NEW_EMPLOYMENT  cont_emp<-CONTINUED_EMPLOYMENT  employer<-EMPLOYER_NAME  naics<-NAICS_CODE  dependent<-H1B_DEPENDENT  wage_from<-WAGE_RATE_OF_PAY_FROM  wage_to<-WAGE_RATE_OF_PAY_TO  wage_unit<-WAGE_UNIT_OF_PAY  pw_level<-PW_WAGE_LEVEL  
+      sheet rows read : 80,622  (of which empty formatting-only rows ignored: 0)
+      certified records kept (before tech filter): 0
+      dropped - duplicate case_number (already read from a newer/other file): 80,622
+
+  FILE LCA_Disclosure_Data_FY2020_Q4.xlsx
+      fiscal year in file name: 2020
+      columns in file: 96
+      mapped fields : case_number<-CASE_NUMBER  case_status<-CASE_STATUS  received_date<-RECEIVED_DATE  decision_date<-DECISION_DATE  visa_class<-VISA_CLASS  job_title<-JOB_TITLE  soc_code<-SOC_CODE  soc_title<-SOC_TITLE  workers<-TOTAL_WORKER_POSITIONS  new_emp<-NEW_EMPLOYMENT  cont_emp<-CONTINUED_EMPLOYMENT  employer<-EMPLOYER_NAME  naics<-NAICS_CODE  dependent<-H-1B_DEPENDENT  wage_from<-WAGE_RATE_OF_PAY_FROM  wage_to<-WAGE_RATE_OF_PAY_TO  wage_unit<-WAGE_UNIT_OF_PAY  pw_level<-PW_WAGE_LEVEL  
+      sheet rows read : 117,395  (of which empty formatting-only rows ignored: 0)
+      certified records kept (before tech filter): 102,764
+      dropped - case_status not CERTIFIED (CERTIFIED - WITHDRAWN): 4,262
+      dropped - case_status not CERTIFIED (DENIED): 472
+      dropped - case_status not CERTIFIED (WITHDRAWN): 2,439
+      dropped - duplicate case_number (already read from a newer/other file): 4,841
+      dropped - visa_class E-3 AUSTRALIAN (not H-1B): 2,143
+      dropped - visa_class H-1B1 CHILE (not H-1B): 208
+      dropped - visa_class H-1B1 SINGAPORE (not H-1B): 266
+
+  FILE LCA_Disclosure_Data_FY2020_Q3.xlsx
+      fiscal year in file name: 2020
+WARNING FILE SKIPPED - could not be read, probably an incomplete download: LCA_Disclosure_Data_FY2020_Q3.xlsx -> java.util.zip.ZipException: zip END header not found
+
+  FILE LCA_Disclosure_Data_FY2020_Q2.xlsx
+      fiscal year in file name: 2020
+      columns in file: 96
+      mapped fields : case_number<-CASE_NUMBER  case_status<-CASE_STATUS  received_date<-RECEIVED_DATE  decision_date<-DECISION_DATE  visa_class<-VISA_CLASS  job_title<-JOB_TITLE  soc_code<-SOC_CODE  soc_title<-SOC_TITLE  workers<-TOTAL_WORKER_POSITIONS  new_emp<-NEW_EMPLOYMENT  cont_emp<-CONTINUED_EMPLOYMENT  employer<-EMPLOYER_NAME  naics<-NAICS_CODE  dependent<-H-1B_DEPENDENT  wage_from<-WAGE_RATE_OF_PAY_FROM  wage_to<-WAGE_RATE_OF_PAY_TO  wage_unit<-WAGE_UNIT_OF_PAY  pw_level<-PW_WAGE_LEVEL  
+      sheet rows read : 157,173  (of which empty formatting-only rows ignored: 0)
+      certified records kept (before tech filter): 141,937
+      dropped - case_status not CERTIFIED (CERTIFIED - WITHDRAWN): 2,884
+      dropped - case_status not CERTIFIED (DENIED): 1,186
+      dropped - case_status not CERTIFIED (WITHDRAWN): 3,092
+      dropped - duplicate case_number (already read from a newer/other file): 5,074
+      dropped - visa_class E-3 AUSTRALIAN (not H-1B): 2,504
+      dropped - visa_class H-1B1 CHILE (not H-1B): 228
+      dropped - visa_class H-1B1 SINGAPORE (not H-1B): 268
+
+  FILE LCA_Disclosure_Data_FY2020_Q1.xlsx
+      fiscal year in file name: 2020
+      columns in file: 96
+      mapped fields : case_number<-CASE_NUMBER  case_status<-CASE_STATUS  received_date<-RECEIVED_DATE  decision_date<-DECISION_DATE  visa_class<-VISA_CLASS  job_title<-JOB_TITLE  soc_code<-SOC_CODE  soc_title<-SOC_TITLE  workers<-TOTAL_WORKER_POSITIONS  new_emp<-NEW_EMPLOYMENT  cont_emp<-CONTINUED_EMPLOYMENT  employer<-EMPLOYER_NAME  naics<-NAICS_CODE  dependent<-H-1B_DEPENDENT  wage_from<-WAGE_RATE_OF_PAY_FROM  wage_to<-WAGE_RATE_OF_PAY_TO  wage_unit<-WAGE_UNIT_OF_PAY  pw_level<-PW_WAGE_LEVEL  
+      sheet rows read : 112,017  (of which empty formatting-only rows ignored: 0)
+      certified records kept (before tech filter): 98,711
+      dropped - case_status not CERTIFIED (CERTIFIED - WITHDRAWN): 5,261
+      dropped - case_status not CERTIFIED (DENIED): 728
+      dropped - case_status not CERTIFIED (WITHDRAWN): 1,812
+      dropped - duplicate case_number (already read from a newer/other file): 2,299
+      dropped - visa_class E-3 AUSTRALIAN (not H-1B): 2,698
+      dropped - visa_class H-1B1 CHILE (not H-1B): 259
+      dropped - visa_class H-1B1 SINGAPORE (not H-1B): 249
+
+----------------------------------------------------------------------------------------------------
+[+  261.5s] STEP 3 - Records, filters and classification summary
+----------------------------------------------------------------------------------------------------
+  Rows with data (all files)              : 3,608,774
+  Empty formatting-only rows ignored      : 5,085,782
+  Certified H-1B records kept             : 2,808,699
+  Dropped records                         : 800,075
+      dropped - duplicate case_number (already read from a newer/other file): 485,455
+      dropped - case_status not CERTIFIED (CERTIFIED - WITHDRAWN): 169,606
+      dropped - case_status not CERTIFIED (WITHDRAWN): 55,999
+      dropped - visa_class E-3 AUSTRALIAN (not H-1B): 53,354
+      dropped - case_status not CERTIFIED (DENIED): 18,819
+      dropped - visa_class H-1B1 CHILE (not H-1B): 9,643
+      dropped - visa_class H-1B1 SINGAPORE (not H-1B): 7,199
+  CASE_STATUS values seen (after de-duplication):
+      CERTIFIED: 2,878,895
+      CERTIFIED - WITHDRAWN: 169,606
+      WITHDRAWN: 55,999
+      DENIED: 18,819
+  VISA_CLASS values seen among certified records:
+      H-1B: 2,808,699
+      E-3 AUSTRALIAN: 53,354
+      H-1B1 CHILE: 9,643
+      H-1B1 SINGAPORE: 7,199
+  note: title audit cap reached (new titles not tracked): 194,123
+  Designation level - how decided (records):
+       1,069,004  title keyword
+         852,135  DOL prevailing wage level II
+         367,372  DOL prevailing wage level I
+         264,989  DOL prevailing wage level III
+         139,857  DOL prevailing wage level IV
+         115,342  no title keyword and no wage level
+  Stack - how decided (records):
+       1,061,710  title
+         576,077  no title rule and SOC not IT
+         443,170  soc (no title rule)
+         424,859  soc (generic title, IT occupation code)
+         253,299  generic title, SOC not IT
+          22,076  soc (more specific than generic software title)
+          14,991  title matched Software-Other but SOC not IT
+           4,862  title matched Data-AI but SOC not IT
+           4,813  title matched QA but SOC not IT
+           1,456  title matched DevOps but SOC not IT
+             580  title matched IT-Ops but SOC not IT
+             329  title matched Data-Eng but SOC not IT
+             273  title matched Security but SOC not IT
+             100  title matched FE but SOC not IT
+              46  title matched BE but SOC not IT
+              37  title matched FullStack but SOC not IT
+              21  title matched Mobile but SOC not IT
+  Stack rule hits (title rules, top 20):
+         668,049  Software-Other <- \b((software|application|applications|systems?|firmware|embedded) (engineer|developer|archit...
+         424,859  ?GATE <- \b(developer|engineer|programmer|architect|analyst|consultant|technical lead)\b
+          96,685  Data-AI <- \b(data scien\w*|machine learning|ml engineer|ml|ai engineer|artificial intelligence|deep learning|...
+          70,819  Data-Eng <- \b(data engineer|etl|big data|data warehouse|dba|database (administrator|engineer|developer)|snowf...
+          65,215  QA <- \b(qa|sdet|quality assurance (engineer|analyst|tester|automation)|test automation|software (test|quality...
+          41,434  ERP-CRM <- \b(sap|salesforce|servicenow|workday|netsuite|dynamics 365|ms dynamics|oracle (ebs|fusion|erp|hcm|a...
+          37,402  DevOps <- \b(devops|devsecops|sre|site reliability|platform engineer|cloud (engineer|architect|developer|opera...
+          30,853  BE <- \b(back[ -]?end|java (developer|engineer)|python (developer|engineer)|node(\.?js)? (developer|engineer)|...
+          24,332  IT-Ops <- \b(it (support|manager|specialist|technician|administrator|analyst|director)|help ?desk|systems? adm...
+          18,463  Security <- \b(cyber ?security|information security|infosec|security (engineer|architect)|security analyst|pen...
+          18,158  FullStack <- \b(full[ -]?stack|web developer|web engineer)\b
+           8,108  FE <- \b(front[ -]?end|ui (developer|engineer)|ux engineer|react(js)?( developer| engineer)?|angular|vue(js)?|...
+           4,268  Mobile <- \b(ios|android|mobile (developer|engineer|app)|flutter|react native|swift (developer|engineer)|kotli...
+  Stack distribution of certified worker positions (before tech filter):
+      Software-Other      2,198,447
+      Non-Tech            1,529,081
+      Data-AI               254,265
+      IT-Analyst            205,032
+      IT-Ops                192,278
+      QA                    150,454
+      Data-Eng              121,396
+      Security               46,061
+      DevOps                 44,896
+      ERP-CRM                44,851
+      BE                     31,494
+      FullStack              26,502
+      FE                     18,498
+      Mobile                  4,543
+  Non-tech records excluded from main output: 856,884 (1,529,081 positions)
+
+----------------------------------------------------------------------------------------------------
+[+  261.5s] STEP 4 - Aggregate and write outputs
+----------------------------------------------------------------------------------------------------
+  workforce_demand_h1b_dependent.csv    : 155,095 rows (employers DOL flags as H-1B dependent: typical outsourcing/consulting firms)
+  workforce_demand.csv                  : 437,890 rows (client x year x level x stack)
+  workforce_demand_it_consulting.csv    : 253,220 rows (NAICS 5415/5416 or H-1B dependent employers)
+  workforce_demand_monthly.csv          : 785,250 rows (client x month x level x stack) - for time-series models
+  client_year_summary.csv               : 153,226 rows (client x year)
+  revenue_lookup_template.csv           : top 150 IT/consulting employers x 7 years - fill revenue from annual reports, then re-run with --revenue=<file>
+  title_stack_audit.csv                 : top 5000 of 400,000 distinct title+SOC combinations with the stack each received - review this with the advisor
+  classification_sample.csv             : random sample of 3000 certified records with every decision
+
+----------------------------------------------------------------------------------------------------
+[+  273.5s] STEP 5 - Result summary (main output = included records)
+----------------------------------------------------------------------------------------------------
+  Worker positions in output : 3,338,717   distinct employers: 59,845   years: [2020, 2021, 2022, 2023, 2024, 2025, 2026]
+  Employers flagged IT/consulting by NAICS: 26238, H-1B dependent: 6759
+  New vs continued employment positions: new=1,056,922, continued=723,004
+
+  Resource Count by year
+      Year      Positions  LCA filings  New positions
+      2020        387,792      257,537         99,139
+      2021        684,083      323,808        238,232
+      2022        508,097      292,907        174,227
+      2023        604,862      326,261        239,394
+      2024        502,393      333,864        148,098
+      2025        542,958      348,637        146,764
+      2026        108,532       68,801         11,068
+
+  Resource Count by Stack x Year (rising / declining stacks)
+      Stack                  2020       2021       2022       2023       2024       2025       2026
+      Software-Other      256,064    478,696    350,199    387,148    323,848    338,231     64,261
+      Data-AI              17,267     38,290     25,894     53,339     44,351     59,775     15,349
+      IT-Analyst           43,616     47,272     38,100     38,404     19,481     14,742      3,417
+      IT-Ops               19,040     39,398     27,163     32,272     31,201     36,198      7,006
+      QA                   14,629     22,894     18,956     34,134     25,355     29,305      5,181
+      Data-Eng             11,098     21,296     16,020     21,858     21,486     24,190      5,448
+      Security              5,548      7,781      5,449      8,094      7,730     10,034      1,425
+      DevOps                3,611      6,242      6,658      8,256      8,781      9,156      2,192
+      ERP-CRM               7,669      7,551      6,603      7,374      6,989      7,056      1,609
+      BE                    4,386      5,680      5,104      5,186      4,981      5,120      1,037
+      FullStack             2,915      5,324      5,325      3,818      3,841      4,357        922
+      FE                    1,260      2,765      1,896      4,280      3,681      4,058        558
+      Mobile                  689        894        730        699        668        736        127
+
+  Resource Count by Designation Level x Year
+      Level              2020       2021       2022       2023       2024       2025       2026
+      Architect        14,246     30,181     23,640     24,153     22,073     25,828      3,657
+      Senior          169,116    265,379    200,644    216,764    166,760    188,617     47,918
+      Mid             122,000    215,886    163,211    187,178    153,297    161,272     26,732
+      Junior           18,729     59,882     40,529     73,819     50,134     56,619     10,229
+      Management       46,396     82,449     68,277     79,850     70,742     75,647     14,181
+      Unspecified      17,305     30,306     11,796     23,098     39,387     34,975      5,815
+
+  Top 15 employers by Resource Count (all years)
+        285,466  Amazon.com Services LLC [H-1B-dependent]
+        242,102  INFOSYS LIMITED [IT-NAICS] [H-1B-dependent]
+         85,109  Amazon Web Services, Inc.
+         81,713  COGNIZANT TECHNOLOGY SOLUTIONS US CORP [IT-NAICS] [H-1B-dependent]
+         77,927  Oracle America, Inc.
+         76,070  Qualcomm Technologies, Inc. [H-1B-dependent]
+         67,402  NVIDIA Corporation [H-1B-dependent]
+         61,841  Microsoft Corporation
+         55,825  TATA CONSULTANCY SERVICES LIMITED [IT-NAICS] [H-1B-dependent]
+         54,762  Cisco Systems, Inc.
+         50,786  Apple Inc.
+         47,376  Amazon Development Center U.S., Inc.
+         46,520  KFORCE INC. [IT-NAICS]
+         45,287  WIPRO LIMITED [IT-NAICS] [H-1B-dependent]
+         43,638  Google LLC [IT-NAICS]
+  Top 15 H-1B-dependent employers (DOL flag; typical outsourcing/consulting firms)
+        285,466  Amazon.com Services LLC [H-1B-dependent]
+        242,102  INFOSYS LIMITED [IT-NAICS] [H-1B-dependent]
+         81,713  COGNIZANT TECHNOLOGY SOLUTIONS US CORP [IT-NAICS] [H-1B-dependent]
+         76,070  Qualcomm Technologies, Inc. [H-1B-dependent]
+         67,402  NVIDIA Corporation [H-1B-dependent]
+         55,825  TATA CONSULTANCY SERVICES LIMITED [IT-NAICS] [H-1B-dependent]
+         45,287  WIPRO LIMITED [IT-NAICS] [H-1B-dependent]
+         42,677  Deloitte Consulting LLP [IT-NAICS] [H-1B-dependent]
+         35,847  ServiceNow, Inc. [IT-NAICS] [H-1B-dependent]
+         28,677  HCL AMERICA INC [IT-NAICS] [H-1B-dependent]
+         23,390  Meta Platforms, Inc [H-1B-dependent]
+         19,242  Mastech Digital Technologies, Inc. [IT-NAICS] [H-1B-dependent]
+         18,983  CAPGEMINI AMERICA INC [IT-NAICS] [H-1B-dependent]
+         18,968  Accenture LLP [IT-NAICS] [H-1B-dependent]
+         17,393  Facebook, Inc. [H-1B-dependent]
+  Top 15 employers with IT/consulting NAICS code (5415/5416; also includes software product companies)
+        242,102  INFOSYS LIMITED [IT-NAICS] [H-1B-dependent]
+         81,713  COGNIZANT TECHNOLOGY SOLUTIONS US CORP [IT-NAICS] [H-1B-dependent]
+         55,825  TATA CONSULTANCY SERVICES LIMITED [IT-NAICS] [H-1B-dependent]
+         46,520  KFORCE INC. [IT-NAICS]
+         45,287  WIPRO LIMITED [IT-NAICS] [H-1B-dependent]
+         43,638  Google LLC [IT-NAICS]
+         42,677  Deloitte Consulting LLP [IT-NAICS] [H-1B-dependent]
+         35,847  ServiceNow, Inc. [IT-NAICS] [H-1B-dependent]
+         30,254  CGI Technologies and Solutions Inc. [IT-NAICS]
+         28,677  HCL AMERICA INC [IT-NAICS] [H-1B-dependent]
+         19,242  Mastech Digital Technologies, Inc. [IT-NAICS] [H-1B-dependent]
+         18,983  CAPGEMINI AMERICA INC [IT-NAICS] [H-1B-dependent]
+         18,968  Accenture LLP [IT-NAICS] [H-1B-dependent]
+         18,784  Synopsys, Inc. [IT-NAICS]
+         15,854  Palo Alto Networks, Inc. [IT-NAICS] [H-1B-dependent]
+
+----------------------------------------------------------------------------------------------------
+[+  273.7s] FILES THAT COULD NOT BE READ - results below are missing their data
+----------------------------------------------------------------------------------------------------
+WARNING   LCA_Disclosure_Data_FY2022_Q2.xlsx  (ZipException: zip END header not found)
+WARNING   LCA_Disclosure_Data_FY2020_Q3.xlsx  (ZipException: zip END header not found)
+
+----------------------------------------------------------------------------------------------------
+[+  273.7s] COVERAGE CHECK - months with certified H-1B records per fiscal year (Oct-Sep, by decision date)
+----------------------------------------------------------------------------------------------------
+  FY2020:  9 of 12 months  [2019-10, 2019-11, 2019-12, 2020-01, 2020-02, 2020-03, 2020-07, 2020-08, 2020-09]
+WARNING   FY2020 is incomplete (9/12 months). If a quarterly file is missing, add it: in the DOL files seen so far each quarterly file (including Q4) holds only the determinations of its own quarter. Annual totals are NOT comparable across years until every year has 12 months.
+  FY2021: 12 of 12 months  [2020-10, 2020-11, 2020-12, 2021-01, 2021-02, 2021-03, 2021-04, 2021-05, 2021-06, 2021-07, 2021-08, 2021-09]
+  FY2022:  9 of 12 months  [2021-10, 2021-11, 2021-12, 2022-04, 2022-05, 2022-06, 2022-07, 2022-08, 2022-09]
+WARNING   FY2022 is incomplete (9/12 months). If a quarterly file is missing, add it: in the DOL files seen so far each quarterly file (including Q4) holds only the determinations of its own quarter. Annual totals are NOT comparable across years until every year has 12 months.
+  FY2023: 12 of 12 months  [2022-10, 2022-11, 2022-12, 2023-01, 2023-02, 2023-03, 2023-04, 2023-05, 2023-06, 2023-07, 2023-08, 2023-09]
+  FY2024: 12 of 12 months  [2023-10, 2023-11, 2023-12, 2024-01, 2024-02, 2024-03, 2024-04, 2024-05, 2024-06, 2024-07, 2024-08, 2024-09]
+  FY2025: 12 of 12 months  [2024-10, 2024-11, 2024-12, 2025-01, 2025-02, 2025-03, 2025-04, 2025-05, 2025-06, 2025-07, 2025-08, 2025-09]
+  FY2026:  3 of 12 months  [2026-07, 2026-08, 2026-09]
+WARNING   FY2026 is incomplete (3/12 months). If a quarterly file is missing, add it: in the DOL files seen so far each quarterly file (including Q4) holds only the determinations of its own quarter. Annual totals are NOT comparable across years until every year has 12 months.
+
+----------------------------------------------------------------------------------------------------
+[+  273.7s] DATA LIMITATIONS - read before presenting
+----------------------------------------------------------------------------------------------------
+  1. Yearly Revenue is not in DOL data -> 'NA' unless --revenue=<file> is supplied (see revenue_lookup_template.csv).
+  2. Resource Count = certified worker positions requested on LCAs. An LCA is an attestation to hire an H-1B worker; it is NOT proof
+     the person was hired/deployed, and it covers only visa-dependent hiring in the US, not a firm's whole workforce.
+  3. Client = the employer on the LCA. For consultancies/staffing firms this is the consultancy; end-client names are not in this data.
+  4. Client churn is NOT observable here. Declining/ceasing filings by an employer is only a weak proxy for lost demand.
+  5. Designation Level: title keywords first (architect, manager/director, senior/lead/principal/staff, junior/intern), then DOL prevailing-wage
+     level (I=Junior, II=Mid, III/IV=Senior). Wage level reflects the offered job's requirements, not the person's seniority.
+  6. Stack: LCAs have no job description. Stack comes from the job-title rules plus the SOC occupation code; generic titles such as
+     'Software Developer' cannot be split into FE/BE and land in Software-Other. Review title_stack_audit.csv.
+  7. Employer names are normalised (case, punctuation, legal suffixes such as INC/LLC/LTD, trailing US/USA) so spellings merge;
+     different legal entities of one group (e.g. separate US and India subsidiaries) can still appear as separate clients.
+  8. Put ALL quarterly files (Q1-Q4) of every fiscal year in the input folder: the DOL files seen so far hold only their own quarter, with
+     thousands of empty formatted rows after the data. Duplicates across files are removed by CASE_NUMBER (newer file wins). See COVERAGE CHECK.
+
+DONE. Report: /home/claude/h1b_out2/combine_report.txt

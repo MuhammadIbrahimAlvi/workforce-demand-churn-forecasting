@@ -1,0 +1,208 @@
+====================================================================================================
+WORKFORCE DEMAND - DATA COMBINATION REPORT
+====================================================================================================
+Run started      : 2026-11-20T11:44:48.983981Z
+Java             : 11.0.33
+Input folder     : /sessions/rcw-01l5jjcygytqxmigkrqnaedn/mnt/archive
+Output folder    : /sessions/rcw-01l5jjcygytqxmigkrqnaedn/mnt/archive/combined_output
+Include non-tech : false  (default false = only technology roles go to the main output)
+
+----------------------------------------------------------------------------------------------------
+[+   0.0s] STEP 0 - Input files found
+----------------------------------------------------------------------------------------------------
+  postings.csv                             516,843,769 bytes
+  companies/companies.csv                   23,196,843 bytes
+  companies/company_industries.csv             782,404 bytes
+  companies/company_specialities.csv         4,431,117 bytes
+  companies/employee_counts.csv              1,044,625 bytes
+  jobs/benefits.csv                          1,925,812 bytes
+  jobs/job_industries.csv                    2,506,014 bytes
+  jobs/job_skills.csv                        3,506,651 bytes
+  jobs/salaries.csv                          2,252,264 bytes
+  mappings/industries.csv                       12,734 bytes
+  mappings/skills.csv                              679 bytes
+Files NOT used in the output (profiled only): companies/company_specialities.csv, jobs/benefits.csv, jobs/salaries.csv
+  Reason: not part of the target schema; salary comes from postings.normalized_salary (USD rows only).
+
+----------------------------------------------------------------------------------------------------
+[+   0.1s] STEP 1 - Load lookup / mapping tables
+----------------------------------------------------------------------------------------------------
+  mappings/skills.csv
+      columns (2): skill_abr,skill_name
+      data rows read: 35, malformed (wrong column count) skipped: 0  | skill_abr -> skill_name, entries=35
+  mappings/industries.csv
+      columns (2): industry_id,industry_name
+      data rows read: 422, malformed (wrong column count) skipped: 0  | industry_id -> industry_name, entries=422
+  companies/companies.csv
+      columns (10): company_id,name,description,company_size,state,country,city,zip_code,address,url
+      data rows read: 24,473, malformed (wrong column count) skipped: 0  | company_id -> name/size/country, distinct companies=24473
+  companies/company_industries.csv
+      columns (2): company_id,industry
+      data rows read: 24,375, malformed (wrong column count) skipped: 0  | companies with industry info=24365
+  companies/employee_counts.csv
+      columns (4): company_id,employee_count,follower_count,time_recorded
+      data rows read: 35,787, malformed (wrong column count) skipped: 0  | kept latest snapshot per company, companies=24473, discarded older/duplicate rows=11314
+  jobs/job_skills.csv
+      columns (2): job_id,skill_abr
+      data rows read: 213,768, malformed (wrong column count) skipped: 0  | jobs with skill tags=126807
+  jobs/job_industries.csv
+      columns (2): job_id,industry_id
+      data rows read: 164,808, malformed (wrong column count) skipped: 0  | jobs with industry tags=127125
+
+----------------------------------------------------------------------------------------------------
+[+   0.7s] STEP 2 - Process postings.csv (main fact table, one row per job posting)
+----------------------------------------------------------------------------------------------------
+  postings.csv
+      columns (31): job_id,company_name,title,description,max_salary,pay_period,location,company_id,views,med_salary,min_salary,formatted_work_type,applies,original_listed_time,remote_allowed,job_posting_url,application_url,application_type,expiry,closed_time,formatted_experience_level,skills_desc,listed_time,posting_domain,sponsored,work_type,currency,compensation_type,normalized_salary,zip_code,fips
+      data rows read: 123,849, malformed (wrong column count) skipped: 0
+  Postings read (data rows)            : 123,849
+  Malformed rows skipped by parser     : 0
+  Postings kept (written to enriched)  : 122,132
+  Postings dropped                     : 1,717
+      dropped - no_company_id_and_no_name: 1,717
+
+  JOIN postings -> companies.csv (by company_id)
+      postings with a company_id           : 122,132
+      ...found in companies.csv            : 122,131
+      ...NOT found (name taken from posting): 1
+      no company_id, used posting's name   : 0
+      company_id normalised (stripped '.0'): 122,132
+  JOIN postings -> job_skills.csv / job_industries.csv (by job_id)
+      kept postings with >=1 skill tag     : 120,591
+      kept postings with >=1 industry tag  : 122,039
+  JOIN postings -> company_industries.csv (by company_id)
+      kept postings whose company has industry info: 121,974
+  Orphan check (lookup job_ids with no posting): job_skills=4711, job_industries=4712
+
+  Year derived from listed_time (fallback original_listed_time); fallback used: 0
+      year 2024: 122,132 postings
+
+  Designation level - how it was decided (all kept postings)
+      experience_level: 42,170
+      experience_level (Mid-Senior mapped to Senior, lossy): 20,416
+      no title keyword and no experience_level: 19,637
+      title keyword: 39,909
+  Stack - how it was decided (all kept postings)
+      no title rule matched: 104,685
+      title: 9,568
+      title(generic engineer/developer, <3 tech keywords in description): 6,135
+      title+description: 845
+      title+description(gate>=3 tech keywords): 899
+  Stack rule hit counts (title rules; top 25)
+         2,056  Software-Other <- \b((software|application|applications|systems?|firmware|embedded) (engineer|developer|architect|development)|programmer|sde|swe)\b
+         1,344  ERP-CRM <- \b(sap|salesforce|servicenow|workday|netsuite|dynamics 365|ms dynamics|oracle (ebs|fusion|erp|hcm|apps|cloud)|peoplesoft|erp|crm (developer|consultant|analyst|administrator)|power platform|power apps|sharepoint)\b
+         1,225  Data-AI <- \b(data scien\w*|machine learning|ml engineer|ml|ai engineer|artificial intelligence|deep learning|nlp|computer vision|data analyst|business intelligence|bi (developer|analyst|engineer)|analytics (engineer|consultant|developer)|llm|generative ai)\b
+         1,132  IT-Ops <- \b(it (support|manager|specialist|technician|administrator|analyst|director)|help ?desk|systems? administrator|sysadmin|network (engineer|administrator|technician|architect)|desktop support|technical support (engineer|specialist)|service desk|infrastructure (analyst|administrator))\b
+           899  ?GATE <- \b(developer|engineer|programmer|architect)\b
+           834  Data-Eng <- \b(data engineer|etl|big data|data warehouse|dba|database (administrator|engineer|developer)|snowflake|databricks|data architect|analytics engineer)\b
+           811  BE <- \b(back[ -]?end|java (developer|engineer)|python (developer|engineer)|node(\.?js)? (developer|engineer)|golang|go (developer|engineer)|php developer|ruby( on rails)?|rails developer|c\+\+ (developer|engineer)|scala|spring boot|api (developer|engineer)|microservices)\b|\.net\b|\bdotnet\b|c#
+           739  DevOps <- \b(devops|devsecops|sre|site reliability|platform engineer|cloud (engineer|architect|developer|operations)|infrastructure engineer|release engineer|build engineer|kubernetes|aws engineer|azure engineer|mlops)\b
+           642  QA <- \b(qa|sdet|quality assurance (engineer|analyst|tester|automation)|test automation|software (test|quality)|test engineer|tester|automation test|qe engineer|engineer in test)\b
+           624  Security <- \b(cyber ?security|information security|infosec|security (engineer|architect)|security analyst|penetration test|pentest|appsec|soc analyst)\b
+           473  FullStack <- \b(full[ -]?stack|web developer|web engineer)\b
+           373  FE <- \b(front[ -]?end|ui (developer|engineer)|ux engineer|react(js)?( developer| engineer)?|angular|vue(js)?|javascript developer|typescript developer)\b
+           160  Mobile <- \b(ios|android|mobile (developer|engineer|app)|flutter|react native|swift (developer|engineer)|kotlin|xamarin)\b
+  Stack distribution across ALL kept postings (before tech filter)
+      Non-Tech           110,820
+      BE                   2,013
+      Software-Other       1,493
+      ERP-CRM              1,344
+      Data-AI              1,225
+      IT-Ops               1,132
+      Data-Eng               834
+      DevOps                 739
+      QA                     642
+      FE                     633
+      Security               624
+      FullStack              473
+      Mobile                 160
+  Non-tech postings excluded from main output: 110,820
+
+----------------------------------------------------------------------------------------------------
+[+  30.2s] STEP 3 - Aggregate and write outputs
+----------------------------------------------------------------------------------------------------
+  workforce_demand.csv                 : 7,746 rows (client x year x level x stack)
+  workforce_demand_consultancies.csv   : 3,067 rows (company industry contains 'consult')
+  client_year_summary.csv              : 4,103 rows (client x year)
+  postings_enriched.csv                : 122,132 rows (job-level trace of every decision)
+  dropped_postings.csv                 : 1,717 rows
+
+----------------------------------------------------------------------------------------------------
+[+  30.4s] STEP 4 - Result summary (main output = included postings)
+----------------------------------------------------------------------------------------------------
+  Total Resource Count (postings in output) : 11,312
+  Distinct clients in output                : 4,103
+  Output rows with employee-count match     : 7,746 / 7746
+  Output rows with company-industry match   : 7,736 / 7746
+
+  Resource Count by Designation Level
+      Architect          738
+      Senior           5,334
+      Mid                578
+      Junior           2,042
+      Management         503
+      Unspecified      2,117
+
+  Resource Count by Stack x Level
+      Stack             Architect     Senior        Mid     Junior ManagementUnspecified      TOTAL
+      BE                      172        976         61        334         34        436      2,013
+      Software-Other          101        737         94        301         26        234      1,493
+      ERP-CRM                 133        664         49         78        143        277      1,344
+      Data-AI                  22        546         64        264        107        222      1,225
+      IT-Ops                   19        416        158        354         33        152      1,132
+      Data-Eng                125        393         28        118         12        158        834
+      DevOps                   73        391         17        111         23        124        739
+      QA                        3        293         53        152         20        121        642
+      FE                       27        303         17        134          8        144        633
+      Security                 59        279         26        110         78         72        624
+      FullStack                 3        258         10         65         10        127        473
+      Mobile                    1         78          1         21          9         50        160
+
+  Top 15 clients by Resource Count (all industries)
+          214  Capital One
+          205  DataAnnotation
+          190  Dice
+          116  TEKsystems  [consultancy]
+          110  Apex Systems  [consultancy]
+           80  Motion Recruitment
+           77  Tata Consultancy Services  [consultancy]
+           71  Insight Global
+           55  Amazon
+           54  Compunnel Inc.  [consultancy]
+           52  Akkodis  [consultancy]
+           51  Experis
+           48  Deloitte  [consultancy]
+           48  ClearanceJobs
+           48  Open Systems Technologies
+  Top 15 consultancy clients by Resource Count
+          116  TEKsystems  [consultancy]
+          110  Apex Systems  [consultancy]
+           77  Tata Consultancy Services  [consultancy]
+           54  Compunnel Inc.  [consultancy]
+           52  Akkodis  [consultancy]
+           48  Deloitte  [consultancy]
+           39  Centraprise  [consultancy]
+           36  Oracle  [consultancy]
+           31  Quantum World Technologies Inc.  [consultancy]
+           30  Raas Infotek  [consultancy]
+           30  Booz Allen Hamilton  [consultancy]
+           30  Leidos  [consultancy]
+           27  CACI International Inc  [consultancy]
+           27  Actalent  [consultancy]
+           26  Collabera  [consultancy]
+
+----------------------------------------------------------------------------------------------------
+[+  30.4s] DATA LIMITATIONS - read before presenting
+----------------------------------------------------------------------------------------------------
+  1. Yearly Revenue is NOT in the Kaggle data -> column is 'NA'. Needs the organisation's client data or an external source.
+  2. Resource Count = number of job postings (open demand), NOT employees deployed per client.
+  3. Time coverage: years found = [2024]. A single snapshot year cannot support time-series forecasting or churn/survival analysis.
+  4. Client = the EMPLOYER posting the job, not a consultancy's customer. 'Is Consultancy' flags employers whose industry contains 'consult'.
+  5. Designation Level is derived: title keywords first (architect, manager/director, senior/lead/principal/staff, junior/intern),
+     then LinkedIn experience level (Entry/Internship=Junior, Associate=Mid, Mid-Senior=Senior (lossy), Director/Executive=Management).
+  6. Stack is derived from title regex rules; generic titles (e.g. 'Software Engineer') are resolved by counting FE vs BE keywords
+     in the description; otherwise 'Software-Other'. See stack_source / stack_rule columns in postings_enriched.csv.
+  7. Company Size Code is LinkedIn's ordinal band code from companies.csv (not a headcount).
+  8. Employee Count is only available for the companies in employee_counts.csv (latest snapshot kept).
+
+DONE. Report: /sessions/rcw-01l5jjcygytqxmigkrqnaedn/mnt/archive/combined_output/combine_report.txt
