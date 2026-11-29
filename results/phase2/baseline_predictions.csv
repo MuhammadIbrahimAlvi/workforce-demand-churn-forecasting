@@ -1,0 +1,1081 @@
+Company,Month,fold,test_fy,model,y,yhat
+Accenture,2022-10,fold1,2023,Naive (last month),187.0,148.0
+Accenture,2022-11,fold1,2023,Naive (last month),181.0,187.0
+Accenture,2022-12,fold1,2023,Naive (last month),142.0,181.0
+Accenture,2023-01,fold1,2023,Naive (last month),117.0,142.0
+Accenture,2023-02,fold1,2023,Naive (last month),168.0,117.0
+Accenture,2023-03,fold1,2023,Naive (last month),227.0,168.0
+Accenture,2023-04,fold1,2023,Naive (last month),677.0,227.0
+Accenture,2023-05,fold1,2023,Naive (last month),212.0,677.0
+Accenture,2023-06,fold1,2023,Naive (last month),186.0,212.0
+Accenture,2023-07,fold1,2023,Naive (last month),147.0,186.0
+Accenture,2023-08,fold1,2023,Naive (last month),463.0,147.0
+Accenture,2023-09,fold1,2023,Naive (last month),256.0,463.0
+Accenture,2022-10,fold1,2023,Seasonal naive (same month last year),187.0,225.0
+Accenture,2022-11,fold1,2023,Seasonal naive (same month last year),181.0,167.0
+Accenture,2022-12,fold1,2023,Seasonal naive (same month last year),142.0,217.0
+Accenture,2023-01,fold1,2023,Seasonal naive (same month last year),117.0,190.0
+Accenture,2023-02,fold1,2023,Seasonal naive (same month last year),168.0,222.0
+Accenture,2023-03,fold1,2023,Seasonal naive (same month last year),227.0,199.0
+Accenture,2023-04,fold1,2023,Seasonal naive (same month last year),677.0,293.0
+Accenture,2023-05,fold1,2023,Seasonal naive (same month last year),212.0,804.0
+Accenture,2023-06,fold1,2023,Seasonal naive (same month last year),186.0,171.0
+Accenture,2023-07,fold1,2023,Seasonal naive (same month last year),147.0,151.0
+Accenture,2023-08,fold1,2023,Seasonal naive (same month last year),463.0,147.0
+Accenture,2023-09,fold1,2023,Seasonal naive (same month last year),256.0,148.0
+Accenture,2022-10,fold1,2023,3-month moving average,187.0,148.66666666666666
+Accenture,2022-11,fold1,2023,3-month moving average,181.0,160.66666666666666
+Accenture,2022-12,fold1,2023,3-month moving average,142.0,172.0
+Accenture,2023-01,fold1,2023,3-month moving average,117.0,170.0
+Accenture,2023-02,fold1,2023,3-month moving average,168.0,146.66666666666666
+Accenture,2023-03,fold1,2023,3-month moving average,227.0,142.33333333333334
+Accenture,2023-04,fold1,2023,3-month moving average,677.0,170.66666666666666
+Accenture,2023-05,fold1,2023,3-month moving average,212.0,357.3333333333333
+Accenture,2023-06,fold1,2023,3-month moving average,186.0,372.0
+Accenture,2023-07,fold1,2023,3-month moving average,147.0,358.3333333333333
+Accenture,2023-08,fold1,2023,3-month moving average,463.0,181.66666666666663
+Accenture,2023-09,fold1,2023,3-month moving average,256.0,265.3333333333333
+Capgemini America,2022-10,fold1,2023,Naive (last month),163.0,185.0
+Capgemini America,2022-11,fold1,2023,Naive (last month),163.0,163.0
+Capgemini America,2022-12,fold1,2023,Naive (last month),182.0,163.0
+Capgemini America,2023-01,fold1,2023,Naive (last month),172.0,182.0
+Capgemini America,2023-02,fold1,2023,Naive (last month),148.0,172.0
+Capgemini America,2023-03,fold1,2023,Naive (last month),317.0,148.0
+Capgemini America,2023-04,fold1,2023,Naive (last month),335.0,317.0
+Capgemini America,2023-05,fold1,2023,Naive (last month),287.0,335.0
+Capgemini America,2023-06,fold1,2023,Naive (last month),731.0,287.0
+Capgemini America,2023-07,fold1,2023,Naive (last month),163.0,731.0
+Capgemini America,2023-08,fold1,2023,Naive (last month),210.0,163.0
+Capgemini America,2023-09,fold1,2023,Naive (last month),346.0,210.0
+Capgemini America,2022-10,fold1,2023,Seasonal naive (same month last year),163.0,347.0
+Capgemini America,2022-11,fold1,2023,Seasonal naive (same month last year),163.0,275.0
+Capgemini America,2022-12,fold1,2023,Seasonal naive (same month last year),182.0,271.0
+Capgemini America,2023-01,fold1,2023,Seasonal naive (same month last year),172.0,245.0
+Capgemini America,2023-02,fold1,2023,Seasonal naive (same month last year),148.0,250.0
+Capgemini America,2023-03,fold1,2023,Seasonal naive (same month last year),317.0,312.0
+Capgemini America,2023-04,fold1,2023,Seasonal naive (same month last year),335.0,261.0
+Capgemini America,2023-05,fold1,2023,Seasonal naive (same month last year),287.0,483.0
+Capgemini America,2023-06,fold1,2023,Seasonal naive (same month last year),731.0,1057.0
+Capgemini America,2023-07,fold1,2023,Seasonal naive (same month last year),163.0,196.0
+Capgemini America,2023-08,fold1,2023,Seasonal naive (same month last year),210.0,280.0
+Capgemini America,2023-09,fold1,2023,Seasonal naive (same month last year),346.0,185.0
+Capgemini America,2022-10,fold1,2023,3-month moving average,163.0,220.33333333333331
+Capgemini America,2022-11,fold1,2023,3-month moving average,163.0,209.33333333333331
+Capgemini America,2022-12,fold1,2023,3-month moving average,182.0,170.33333333333334
+Capgemini America,2023-01,fold1,2023,3-month moving average,172.0,169.33333333333334
+Capgemini America,2023-02,fold1,2023,3-month moving average,148.0,172.33333333333334
+Capgemini America,2023-03,fold1,2023,3-month moving average,317.0,167.33333333333334
+Capgemini America,2023-04,fold1,2023,3-month moving average,335.0,212.33333333333331
+Capgemini America,2023-05,fold1,2023,3-month moving average,287.0,266.6666666666667
+Capgemini America,2023-06,fold1,2023,3-month moving average,731.0,313.0
+Capgemini America,2023-07,fold1,2023,3-month moving average,163.0,451.0
+Capgemini America,2023-08,fold1,2023,3-month moving average,210.0,393.6666666666667
+Capgemini America,2023-09,fold1,2023,3-month moving average,346.0,368.0
+Cognizant,2022-10,fold1,2023,Naive (last month),1026.0,1030.0
+Cognizant,2022-11,fold1,2023,Naive (last month),848.0,1026.0
+Cognizant,2022-12,fold1,2023,Naive (last month),592.0,848.0
+Cognizant,2023-01,fold1,2023,Naive (last month),844.0,592.0
+Cognizant,2023-02,fold1,2023,Naive (last month),895.0,844.0
+Cognizant,2023-03,fold1,2023,Naive (last month),1148.0,895.0
+Cognizant,2023-04,fold1,2023,Naive (last month),884.0,1148.0
+Cognizant,2023-05,fold1,2023,Naive (last month),2063.0,884.0
+Cognizant,2023-06,fold1,2023,Naive (last month),1126.0,2063.0
+Cognizant,2023-07,fold1,2023,Naive (last month),784.0,1126.0
+Cognizant,2023-08,fold1,2023,Naive (last month),982.0,784.0
+Cognizant,2023-09,fold1,2023,Naive (last month),1384.0,982.0
+Cognizant,2022-10,fold1,2023,Seasonal naive (same month last year),1026.0,999.0
+Cognizant,2022-11,fold1,2023,Seasonal naive (same month last year),848.0,734.0
+Cognizant,2022-12,fold1,2023,Seasonal naive (same month last year),592.0,709.0
+Cognizant,2023-01,fold1,2023,Seasonal naive (same month last year),844.0,934.0
+Cognizant,2023-02,fold1,2023,Seasonal naive (same month last year),895.0,768.0
+Cognizant,2023-03,fold1,2023,Seasonal naive (same month last year),1148.0,894.0
+Cognizant,2023-04,fold1,2023,Seasonal naive (same month last year),884.0,897.0
+Cognizant,2023-05,fold1,2023,Seasonal naive (same month last year),2063.0,2427.0
+Cognizant,2023-06,fold1,2023,Seasonal naive (same month last year),1126.0,1738.0
+Cognizant,2023-07,fold1,2023,Seasonal naive (same month last year),784.0,817.0
+Cognizant,2023-08,fold1,2023,Seasonal naive (same month last year),982.0,1059.0
+Cognizant,2023-09,fold1,2023,Seasonal naive (same month last year),1384.0,1030.0
+Cognizant,2022-10,fold1,2023,3-month moving average,1026.0,968.6666666666666
+Cognizant,2022-11,fold1,2023,3-month moving average,848.0,1038.3333333333333
+Cognizant,2022-12,fold1,2023,3-month moving average,592.0,968.0
+Cognizant,2023-01,fold1,2023,3-month moving average,844.0,822.0
+Cognizant,2023-02,fold1,2023,3-month moving average,895.0,761.3333333333334
+Cognizant,2023-03,fold1,2023,3-month moving average,1148.0,777.0
+Cognizant,2023-04,fold1,2023,3-month moving average,884.0,962.3333333333334
+Cognizant,2023-05,fold1,2023,3-month moving average,2063.0,975.6666666666666
+Cognizant,2023-06,fold1,2023,3-month moving average,1126.0,1365.0
+Cognizant,2023-07,fold1,2023,3-month moving average,784.0,1357.6666666666667
+Cognizant,2023-08,fold1,2023,3-month moving average,982.0,1324.3333333333333
+Cognizant,2023-09,fold1,2023,3-month moving average,1384.0,964.0
+Compunnel Software,2022-10,fold1,2023,Naive (last month),133.0,153.0
+Compunnel Software,2022-11,fold1,2023,Naive (last month),125.0,133.0
+Compunnel Software,2022-12,fold1,2023,Naive (last month),130.0,125.0
+Compunnel Software,2023-01,fold1,2023,Naive (last month),123.0,130.0
+Compunnel Software,2023-02,fold1,2023,Naive (last month),193.0,123.0
+Compunnel Software,2023-03,fold1,2023,Naive (last month),203.0,193.0
+Compunnel Software,2023-04,fold1,2023,Naive (last month),165.0,203.0
+Compunnel Software,2023-05,fold1,2023,Naive (last month),221.0,165.0
+Compunnel Software,2023-06,fold1,2023,Naive (last month),170.0,221.0
+Compunnel Software,2023-07,fold1,2023,Naive (last month),174.0,170.0
+Compunnel Software,2023-08,fold1,2023,Naive (last month),170.0,174.0
+Compunnel Software,2023-09,fold1,2023,Naive (last month),151.0,170.0
+Compunnel Software,2022-10,fold1,2023,Seasonal naive (same month last year),133.0,212.0
+Compunnel Software,2022-11,fold1,2023,Seasonal naive (same month last year),125.0,175.0
+Compunnel Software,2022-12,fold1,2023,Seasonal naive (same month last year),130.0,159.0
+Compunnel Software,2023-01,fold1,2023,Seasonal naive (same month last year),123.0,159.0
+Compunnel Software,2023-02,fold1,2023,Seasonal naive (same month last year),193.0,220.0
+Compunnel Software,2023-03,fold1,2023,Seasonal naive (same month last year),203.0,257.0
+Compunnel Software,2023-04,fold1,2023,Seasonal naive (same month last year),165.0,201.0
+Compunnel Software,2023-05,fold1,2023,Seasonal naive (same month last year),221.0,217.0
+Compunnel Software,2023-06,fold1,2023,Seasonal naive (same month last year),170.0,180.0
+Compunnel Software,2023-07,fold1,2023,Seasonal naive (same month last year),174.0,156.0
+Compunnel Software,2023-08,fold1,2023,Seasonal naive (same month last year),170.0,181.0
+Compunnel Software,2023-09,fold1,2023,Seasonal naive (same month last year),151.0,153.0
+Compunnel Software,2022-10,fold1,2023,3-month moving average,133.0,163.33333333333334
+Compunnel Software,2022-11,fold1,2023,3-month moving average,125.0,155.66666666666666
+Compunnel Software,2022-12,fold1,2023,3-month moving average,130.0,137.0
+Compunnel Software,2023-01,fold1,2023,3-month moving average,123.0,129.33333333333334
+Compunnel Software,2023-02,fold1,2023,3-month moving average,193.0,126.0
+Compunnel Software,2023-03,fold1,2023,3-month moving average,203.0,148.66666666666666
+Compunnel Software,2023-04,fold1,2023,3-month moving average,165.0,173.0
+Compunnel Software,2023-05,fold1,2023,3-month moving average,221.0,187.0
+Compunnel Software,2023-06,fold1,2023,3-month moving average,170.0,196.33333333333331
+Compunnel Software,2023-07,fold1,2023,3-month moving average,174.0,185.33333333333331
+Compunnel Software,2023-08,fold1,2023,3-month moving average,170.0,188.33333333333331
+Compunnel Software,2023-09,fold1,2023,3-month moving average,151.0,171.33333333333334
+HCL America,2022-10,fold1,2023,Naive (last month),205.0,215.0
+HCL America,2022-11,fold1,2023,Naive (last month),219.0,205.0
+HCL America,2022-12,fold1,2023,Naive (last month),207.0,219.0
+HCL America,2023-01,fold1,2023,Naive (last month),246.0,207.0
+HCL America,2023-02,fold1,2023,Naive (last month),218.0,246.0
+HCL America,2023-03,fold1,2023,Naive (last month),308.0,218.0
+HCL America,2023-04,fold1,2023,Naive (last month),271.0,308.0
+HCL America,2023-05,fold1,2023,Naive (last month),603.0,271.0
+HCL America,2023-06,fold1,2023,Naive (last month),262.0,603.0
+HCL America,2023-07,fold1,2023,Naive (last month),201.0,262.0
+HCL America,2023-08,fold1,2023,Naive (last month),269.0,201.0
+HCL America,2023-09,fold1,2023,Naive (last month),405.0,269.0
+HCL America,2022-10,fold1,2023,Seasonal naive (same month last year),205.0,191.0
+HCL America,2022-11,fold1,2023,Seasonal naive (same month last year),219.0,223.0
+HCL America,2022-12,fold1,2023,Seasonal naive (same month last year),207.0,244.0
+HCL America,2023-01,fold1,2023,Seasonal naive (same month last year),246.0,303.0
+HCL America,2023-02,fold1,2023,Seasonal naive (same month last year),218.0,238.0
+HCL America,2023-03,fold1,2023,Seasonal naive (same month last year),308.0,285.0
+HCL America,2023-04,fold1,2023,Seasonal naive (same month last year),271.0,213.0
+HCL America,2023-05,fold1,2023,Seasonal naive (same month last year),603.0,788.0
+HCL America,2023-06,fold1,2023,Seasonal naive (same month last year),262.0,345.0
+HCL America,2023-07,fold1,2023,Seasonal naive (same month last year),201.0,266.0
+HCL America,2023-08,fold1,2023,Seasonal naive (same month last year),269.0,228.0
+HCL America,2023-09,fold1,2023,Seasonal naive (same month last year),405.0,215.0
+HCL America,2022-10,fold1,2023,3-month moving average,205.0,236.33333333333331
+HCL America,2022-11,fold1,2023,3-month moving average,219.0,216.0
+HCL America,2022-12,fold1,2023,3-month moving average,207.0,213.0
+HCL America,2023-01,fold1,2023,3-month moving average,246.0,210.33333333333331
+HCL America,2023-02,fold1,2023,3-month moving average,218.0,224.0
+HCL America,2023-03,fold1,2023,3-month moving average,308.0,223.66666666666663
+HCL America,2023-04,fold1,2023,3-month moving average,271.0,257.3333333333333
+HCL America,2023-05,fold1,2023,3-month moving average,603.0,265.6666666666667
+HCL America,2023-06,fold1,2023,3-month moving average,262.0,394.0
+HCL America,2023-07,fold1,2023,3-month moving average,201.0,378.6666666666667
+HCL America,2023-08,fold1,2023,3-month moving average,269.0,355.3333333333333
+HCL America,2023-09,fold1,2023,3-month moving average,405.0,244.0
+Infosys,2022-10,fold1,2023,Naive (last month),3191.0,2792.0
+Infosys,2022-11,fold1,2023,Naive (last month),2420.0,3191.0
+Infosys,2022-12,fold1,2023,Naive (last month),2370.0,2420.0
+Infosys,2023-01,fold1,2023,Naive (last month),427.0,2370.0
+Infosys,2023-02,fold1,2023,Naive (last month),2213.0,427.0
+Infosys,2023-03,fold1,2023,Naive (last month),3881.0,2213.0
+Infosys,2023-04,fold1,2023,Naive (last month),8561.0,3881.0
+Infosys,2023-05,fold1,2023,Naive (last month),6066.0,8561.0
+Infosys,2023-06,fold1,2023,Naive (last month),1694.0,6066.0
+Infosys,2023-07,fold1,2023,Naive (last month),1200.0,1694.0
+Infosys,2023-08,fold1,2023,Naive (last month),3274.0,1200.0
+Infosys,2023-09,fold1,2023,Naive (last month),1814.0,3274.0
+Infosys,2022-10,fold1,2023,Seasonal naive (same month last year),3191.0,5684.0
+Infosys,2022-11,fold1,2023,Seasonal naive (same month last year),2420.0,4645.0
+Infosys,2022-12,fold1,2023,Seasonal naive (same month last year),2370.0,7437.0
+Infosys,2023-01,fold1,2023,Seasonal naive (same month last year),427.0,6763.0
+Infosys,2023-02,fold1,2023,Seasonal naive (same month last year),2213.0,6351.0
+Infosys,2023-03,fold1,2023,Seasonal naive (same month last year),3881.0,7315.0
+Infosys,2023-04,fold1,2023,Seasonal naive (same month last year),8561.0,39894.0
+Infosys,2023-05,fold1,2023,Seasonal naive (same month last year),6066.0,9143.0
+Infosys,2023-06,fold1,2023,Seasonal naive (same month last year),1694.0,3044.0
+Infosys,2023-07,fold1,2023,Seasonal naive (same month last year),1200.0,513.0
+Infosys,2023-08,fold1,2023,Seasonal naive (same month last year),3274.0,4605.0
+Infosys,2023-09,fold1,2023,Seasonal naive (same month last year),1814.0,2792.0
+Infosys,2022-10,fold1,2023,3-month moving average,3191.0,2636.6666666666665
+Infosys,2022-11,fold1,2023,3-month moving average,2420.0,3529.333333333333
+Infosys,2022-12,fold1,2023,3-month moving average,2370.0,2801.0
+Infosys,2023-01,fold1,2023,3-month moving average,427.0,2660.333333333333
+Infosys,2023-02,fold1,2023,3-month moving average,2213.0,1739.0
+Infosys,2023-03,fold1,2023,3-month moving average,3881.0,1670.0
+Infosys,2023-04,fold1,2023,3-month moving average,8561.0,2173.6666666666665
+Infosys,2023-05,fold1,2023,3-month moving average,6066.0,4885.0
+Infosys,2023-06,fold1,2023,3-month moving average,1694.0,6169.333333333333
+Infosys,2023-07,fold1,2023,3-month moving average,1200.0,5440.333333333333
+Infosys,2023-08,fold1,2023,3-month moving average,3274.0,2986.6666666666665
+Infosys,2023-09,fold1,2023,3-month moving average,1814.0,2056.0
+Mastech Digital,2022-10,fold1,2023,Naive (last month),288.0,366.0
+Mastech Digital,2022-11,fold1,2023,Naive (last month),336.0,288.0
+Mastech Digital,2022-12,fold1,2023,Naive (last month),228.0,336.0
+Mastech Digital,2023-01,fold1,2023,Naive (last month),366.0,228.0
+Mastech Digital,2023-02,fold1,2023,Naive (last month),354.0,366.0
+Mastech Digital,2023-03,fold1,2023,Naive (last month),258.0,354.0
+Mastech Digital,2023-04,fold1,2023,Naive (last month),168.0,258.0
+Mastech Digital,2023-05,fold1,2023,Naive (last month),204.0,168.0
+Mastech Digital,2023-06,fold1,2023,Naive (last month),210.0,204.0
+Mastech Digital,2023-07,fold1,2023,Naive (last month),186.0,210.0
+Mastech Digital,2023-08,fold1,2023,Naive (last month),462.0,186.0
+Mastech Digital,2023-09,fold1,2023,Naive (last month),360.0,462.0
+Mastech Digital,2022-10,fold1,2023,Seasonal naive (same month last year),288.0,450.0
+Mastech Digital,2022-11,fold1,2023,Seasonal naive (same month last year),336.0,336.0
+Mastech Digital,2022-12,fold1,2023,Seasonal naive (same month last year),228.0,360.0
+Mastech Digital,2023-01,fold1,2023,Seasonal naive (same month last year),366.0,630.0
+Mastech Digital,2023-02,fold1,2023,Seasonal naive (same month last year),354.0,648.0
+Mastech Digital,2023-03,fold1,2023,Seasonal naive (same month last year),258.0,702.0
+Mastech Digital,2023-04,fold1,2023,Seasonal naive (same month last year),168.0,690.0
+Mastech Digital,2023-05,fold1,2023,Seasonal naive (same month last year),204.0,510.0
+Mastech Digital,2023-06,fold1,2023,Seasonal naive (same month last year),210.0,342.0
+Mastech Digital,2023-07,fold1,2023,Seasonal naive (same month last year),186.0,420.0
+Mastech Digital,2023-08,fold1,2023,Seasonal naive (same month last year),462.0,396.0
+Mastech Digital,2023-09,fold1,2023,Seasonal naive (same month last year),360.0,366.0
+Mastech Digital,2022-10,fold1,2023,3-month moving average,288.0,394.0
+Mastech Digital,2022-11,fold1,2023,3-month moving average,336.0,350.0
+Mastech Digital,2022-12,fold1,2023,3-month moving average,228.0,330.0
+Mastech Digital,2023-01,fold1,2023,3-month moving average,366.0,284.0
+Mastech Digital,2023-02,fold1,2023,3-month moving average,354.0,310.0
+Mastech Digital,2023-03,fold1,2023,3-month moving average,258.0,316.0
+Mastech Digital,2023-04,fold1,2023,3-month moving average,168.0,326.0
+Mastech Digital,2023-05,fold1,2023,3-month moving average,204.0,260.0
+Mastech Digital,2023-06,fold1,2023,3-month moving average,210.0,210.0
+Mastech Digital,2023-07,fold1,2023,3-month moving average,186.0,194.0
+Mastech Digital,2023-08,fold1,2023,3-month moving average,462.0,200.0
+Mastech Digital,2023-09,fold1,2023,3-month moving average,360.0,286.0
+Tata Consultancy Services,2022-10,fold1,2023,Naive (last month),538.0,617.0
+Tata Consultancy Services,2022-11,fold1,2023,Naive (last month),547.0,538.0
+Tata Consultancy Services,2022-12,fold1,2023,Naive (last month),553.0,547.0
+Tata Consultancy Services,2023-01,fold1,2023,Naive (last month),496.0,553.0
+Tata Consultancy Services,2023-02,fold1,2023,Naive (last month),619.0,496.0
+Tata Consultancy Services,2023-03,fold1,2023,Naive (last month),888.0,619.0
+Tata Consultancy Services,2023-04,fold1,2023,Naive (last month),873.0,888.0
+Tata Consultancy Services,2023-05,fold1,2023,Naive (last month),1396.0,873.0
+Tata Consultancy Services,2023-06,fold1,2023,Naive (last month),1050.0,1396.0
+Tata Consultancy Services,2023-07,fold1,2023,Naive (last month),423.0,1050.0
+Tata Consultancy Services,2023-08,fold1,2023,Naive (last month),393.0,423.0
+Tata Consultancy Services,2023-09,fold1,2023,Naive (last month),641.0,393.0
+Tata Consultancy Services,2022-10,fold1,2023,Seasonal naive (same month last year),538.0,761.0
+Tata Consultancy Services,2022-11,fold1,2023,Seasonal naive (same month last year),547.0,698.0
+Tata Consultancy Services,2022-12,fold1,2023,Seasonal naive (same month last year),553.0,663.0
+Tata Consultancy Services,2023-01,fold1,2023,Seasonal naive (same month last year),496.0,877.0
+Tata Consultancy Services,2023-02,fold1,2023,Seasonal naive (same month last year),619.0,1050.0
+Tata Consultancy Services,2023-03,fold1,2023,Seasonal naive (same month last year),888.0,873.0
+Tata Consultancy Services,2023-04,fold1,2023,Seasonal naive (same month last year),873.0,1597.0
+Tata Consultancy Services,2023-05,fold1,2023,Seasonal naive (same month last year),1396.0,1417.0
+Tata Consultancy Services,2023-06,fold1,2023,Seasonal naive (same month last year),1050.0,1787.0
+Tata Consultancy Services,2023-07,fold1,2023,Seasonal naive (same month last year),423.0,747.0
+Tata Consultancy Services,2023-08,fold1,2023,Seasonal naive (same month last year),393.0,660.0
+Tata Consultancy Services,2023-09,fold1,2023,Seasonal naive (same month last year),641.0,617.0
+Tata Consultancy Services,2022-10,fold1,2023,3-month moving average,538.0,674.6666666666666
+Tata Consultancy Services,2022-11,fold1,2023,3-month moving average,547.0,605.0
+Tata Consultancy Services,2022-12,fold1,2023,3-month moving average,553.0,567.3333333333334
+Tata Consultancy Services,2023-01,fold1,2023,3-month moving average,496.0,546.0
+Tata Consultancy Services,2023-02,fold1,2023,3-month moving average,619.0,532.0
+Tata Consultancy Services,2023-03,fold1,2023,3-month moving average,888.0,556.0
+Tata Consultancy Services,2023-04,fold1,2023,3-month moving average,873.0,667.6666666666666
+Tata Consultancy Services,2023-05,fold1,2023,3-month moving average,1396.0,793.3333333333334
+Tata Consultancy Services,2023-06,fold1,2023,3-month moving average,1050.0,1052.3333333333333
+Tata Consultancy Services,2023-07,fold1,2023,3-month moving average,423.0,1106.3333333333333
+Tata Consultancy Services,2023-08,fold1,2023,3-month moving average,393.0,956.3333333333334
+Tata Consultancy Services,2023-09,fold1,2023,3-month moving average,641.0,622.0
+Tech Mahindra,2022-10,fold1,2023,Naive (last month),63.0,83.0
+Tech Mahindra,2022-11,fold1,2023,Naive (last month),50.0,63.0
+Tech Mahindra,2022-12,fold1,2023,Naive (last month),55.0,50.0
+Tech Mahindra,2023-01,fold1,2023,Naive (last month),50.0,55.0
+Tech Mahindra,2023-02,fold1,2023,Naive (last month),75.0,50.0
+Tech Mahindra,2023-03,fold1,2023,Naive (last month),68.0,75.0
+Tech Mahindra,2023-04,fold1,2023,Naive (last month),93.0,68.0
+Tech Mahindra,2023-05,fold1,2023,Naive (last month),273.0,93.0
+Tech Mahindra,2023-06,fold1,2023,Naive (last month),141.0,273.0
+Tech Mahindra,2023-07,fold1,2023,Naive (last month),86.0,141.0
+Tech Mahindra,2023-08,fold1,2023,Naive (last month),82.0,86.0
+Tech Mahindra,2023-09,fold1,2023,Naive (last month),213.0,82.0
+Tech Mahindra,2022-10,fold1,2023,Seasonal naive (same month last year),63.0,110.0
+Tech Mahindra,2022-11,fold1,2023,Seasonal naive (same month last year),50.0,82.0
+Tech Mahindra,2022-12,fold1,2023,Seasonal naive (same month last year),55.0,62.0
+Tech Mahindra,2023-01,fold1,2023,Seasonal naive (same month last year),50.0,84.0
+Tech Mahindra,2023-02,fold1,2023,Seasonal naive (same month last year),75.0,53.0
+Tech Mahindra,2023-03,fold1,2023,Seasonal naive (same month last year),68.0,88.0
+Tech Mahindra,2023-04,fold1,2023,Seasonal naive (same month last year),93.0,84.0
+Tech Mahindra,2023-05,fold1,2023,Seasonal naive (same month last year),273.0,395.0
+Tech Mahindra,2023-06,fold1,2023,Seasonal naive (same month last year),141.0,170.0
+Tech Mahindra,2023-07,fold1,2023,Seasonal naive (same month last year),86.0,62.0
+Tech Mahindra,2023-08,fold1,2023,Seasonal naive (same month last year),82.0,68.0
+Tech Mahindra,2023-09,fold1,2023,Seasonal naive (same month last year),213.0,83.0
+Tech Mahindra,2022-10,fold1,2023,3-month moving average,63.0,71.0
+Tech Mahindra,2022-11,fold1,2023,3-month moving average,50.0,71.33333333333333
+Tech Mahindra,2022-12,fold1,2023,3-month moving average,55.0,65.33333333333333
+Tech Mahindra,2023-01,fold1,2023,3-month moving average,50.0,56.0
+Tech Mahindra,2023-02,fold1,2023,3-month moving average,75.0,51.66666666666666
+Tech Mahindra,2023-03,fold1,2023,3-month moving average,68.0,60.0
+Tech Mahindra,2023-04,fold1,2023,3-month moving average,93.0,64.33333333333333
+Tech Mahindra,2023-05,fold1,2023,3-month moving average,273.0,78.66666666666667
+Tech Mahindra,2023-06,fold1,2023,3-month moving average,141.0,144.66666666666666
+Tech Mahindra,2023-07,fold1,2023,3-month moving average,86.0,169.0
+Tech Mahindra,2023-08,fold1,2023,3-month moving average,82.0,166.66666666666666
+Tech Mahindra,2023-09,fold1,2023,3-month moving average,213.0,103.0
+Wipro,2022-10,fold1,2023,Naive (last month),247.0,525.0
+Wipro,2022-11,fold1,2023,Naive (last month),391.0,247.0
+Wipro,2022-12,fold1,2023,Naive (last month),481.0,391.0
+Wipro,2023-01,fold1,2023,Naive (last month),648.0,481.0
+Wipro,2023-02,fold1,2023,Naive (last month),636.0,648.0
+Wipro,2023-03,fold1,2023,Naive (last month),486.0,636.0
+Wipro,2023-04,fold1,2023,Naive (last month),2763.0,486.0
+Wipro,2023-05,fold1,2023,Naive (last month),1218.0,2763.0
+Wipro,2023-06,fold1,2023,Naive (last month),351.0,1218.0
+Wipro,2023-07,fold1,2023,Naive (last month),353.0,351.0
+Wipro,2023-08,fold1,2023,Naive (last month),974.0,353.0
+Wipro,2023-09,fold1,2023,Naive (last month),1620.0,974.0
+Wipro,2022-10,fold1,2023,Seasonal naive (same month last year),247.0,395.0
+Wipro,2022-11,fold1,2023,Seasonal naive (same month last year),391.0,355.0
+Wipro,2022-12,fold1,2023,Seasonal naive (same month last year),481.0,817.0
+Wipro,2023-01,fold1,2023,Seasonal naive (same month last year),648.0,92.0
+Wipro,2023-02,fold1,2023,Seasonal naive (same month last year),636.0,144.0
+Wipro,2023-03,fold1,2023,Seasonal naive (same month last year),486.0,600.0
+Wipro,2023-04,fold1,2023,Seasonal naive (same month last year),2763.0,3767.0
+Wipro,2023-05,fold1,2023,Seasonal naive (same month last year),1218.0,1073.0
+Wipro,2023-06,fold1,2023,Seasonal naive (same month last year),351.0,421.0
+Wipro,2023-07,fold1,2023,Seasonal naive (same month last year),353.0,352.0
+Wipro,2023-08,fold1,2023,Seasonal naive (same month last year),974.0,179.0
+Wipro,2023-09,fold1,2023,Seasonal naive (same month last year),1620.0,525.0
+Wipro,2022-10,fold1,2023,3-month moving average,247.0,352.0
+Wipro,2022-11,fold1,2023,3-month moving average,391.0,317.0
+Wipro,2022-12,fold1,2023,3-month moving average,481.0,387.6666666666667
+Wipro,2023-01,fold1,2023,3-month moving average,648.0,373.0
+Wipro,2023-02,fold1,2023,3-month moving average,636.0,506.6666666666667
+Wipro,2023-03,fold1,2023,3-month moving average,486.0,588.3333333333334
+Wipro,2023-04,fold1,2023,3-month moving average,2763.0,590.0
+Wipro,2023-05,fold1,2023,3-month moving average,1218.0,1295.0
+Wipro,2023-06,fold1,2023,3-month moving average,351.0,1489.0
+Wipro,2023-07,fold1,2023,3-month moving average,353.0,1444.0
+Wipro,2023-08,fold1,2023,3-month moving average,974.0,640.6666666666666
+Wipro,2023-09,fold1,2023,3-month moving average,1620.0,559.3333333333334
+Accenture,2023-10,fold2,2024,Naive (last month),110.0,256.0
+Accenture,2023-11,fold2,2024,Naive (last month),124.0,110.0
+Accenture,2023-12,fold2,2024,Naive (last month),139.0,124.0
+Accenture,2024-01,fold2,2024,Naive (last month),163.0,139.0
+Accenture,2024-02,fold2,2024,Naive (last month),193.0,163.0
+Accenture,2024-03,fold2,2024,Naive (last month),164.0,193.0
+Accenture,2024-04,fold2,2024,Naive (last month),896.0,164.0
+Accenture,2024-05,fold2,2024,Naive (last month),344.0,896.0
+Accenture,2024-06,fold2,2024,Naive (last month),242.0,344.0
+Accenture,2024-07,fold2,2024,Naive (last month),210.0,242.0
+Accenture,2024-08,fold2,2024,Naive (last month),314.0,210.0
+Accenture,2024-09,fold2,2024,Naive (last month),246.0,314.0
+Accenture,2023-10,fold2,2024,Seasonal naive (same month last year),110.0,187.0
+Accenture,2023-11,fold2,2024,Seasonal naive (same month last year),124.0,181.0
+Accenture,2023-12,fold2,2024,Seasonal naive (same month last year),139.0,142.0
+Accenture,2024-01,fold2,2024,Seasonal naive (same month last year),163.0,117.0
+Accenture,2024-02,fold2,2024,Seasonal naive (same month last year),193.0,168.0
+Accenture,2024-03,fold2,2024,Seasonal naive (same month last year),164.0,227.0
+Accenture,2024-04,fold2,2024,Seasonal naive (same month last year),896.0,677.0
+Accenture,2024-05,fold2,2024,Seasonal naive (same month last year),344.0,212.0
+Accenture,2024-06,fold2,2024,Seasonal naive (same month last year),242.0,186.0
+Accenture,2024-07,fold2,2024,Seasonal naive (same month last year),210.0,147.0
+Accenture,2024-08,fold2,2024,Seasonal naive (same month last year),314.0,463.0
+Accenture,2024-09,fold2,2024,Seasonal naive (same month last year),246.0,256.0
+Accenture,2023-10,fold2,2024,3-month moving average,110.0,288.6666666666667
+Accenture,2023-11,fold2,2024,3-month moving average,124.0,276.3333333333333
+Accenture,2023-12,fold2,2024,3-month moving average,139.0,163.33333333333334
+Accenture,2024-01,fold2,2024,3-month moving average,163.0,124.33333333333331
+Accenture,2024-02,fold2,2024,3-month moving average,193.0,142.0
+Accenture,2024-03,fold2,2024,3-month moving average,164.0,165.0
+Accenture,2024-04,fold2,2024,3-month moving average,896.0,173.33333333333334
+Accenture,2024-05,fold2,2024,3-month moving average,344.0,417.6666666666667
+Accenture,2024-06,fold2,2024,3-month moving average,242.0,468.0
+Accenture,2024-07,fold2,2024,3-month moving average,210.0,494.0
+Accenture,2024-08,fold2,2024,3-month moving average,314.0,265.3333333333333
+Accenture,2024-09,fold2,2024,3-month moving average,246.0,255.33333333333331
+Capgemini America,2023-10,fold2,2024,Naive (last month),284.0,346.0
+Capgemini America,2023-11,fold2,2024,Naive (last month),163.0,284.0
+Capgemini America,2023-12,fold2,2024,Naive (last month),152.0,163.0
+Capgemini America,2024-01,fold2,2024,Naive (last month),114.0,152.0
+Capgemini America,2024-02,fold2,2024,Naive (last month),202.0,114.0
+Capgemini America,2024-03,fold2,2024,Naive (last month),77.0,202.0
+Capgemini America,2024-04,fold2,2024,Naive (last month),56.0,77.0
+Capgemini America,2024-05,fold2,2024,Naive (last month),278.0,56.0
+Capgemini America,2024-06,fold2,2024,Naive (last month),665.0,278.0
+Capgemini America,2024-07,fold2,2024,Naive (last month),147.0,665.0
+Capgemini America,2024-08,fold2,2024,Naive (last month),276.0,147.0
+Capgemini America,2024-09,fold2,2024,Naive (last month),255.0,276.0
+Capgemini America,2023-10,fold2,2024,Seasonal naive (same month last year),284.0,163.0
+Capgemini America,2023-11,fold2,2024,Seasonal naive (same month last year),163.0,163.0
+Capgemini America,2023-12,fold2,2024,Seasonal naive (same month last year),152.0,182.0
+Capgemini America,2024-01,fold2,2024,Seasonal naive (same month last year),114.0,172.0
+Capgemini America,2024-02,fold2,2024,Seasonal naive (same month last year),202.0,148.0
+Capgemini America,2024-03,fold2,2024,Seasonal naive (same month last year),77.0,317.0
+Capgemini America,2024-04,fold2,2024,Seasonal naive (same month last year),56.0,335.0
+Capgemini America,2024-05,fold2,2024,Seasonal naive (same month last year),278.0,287.0
+Capgemini America,2024-06,fold2,2024,Seasonal naive (same month last year),665.0,731.0
+Capgemini America,2024-07,fold2,2024,Seasonal naive (same month last year),147.0,163.0
+Capgemini America,2024-08,fold2,2024,Seasonal naive (same month last year),276.0,210.0
+Capgemini America,2024-09,fold2,2024,Seasonal naive (same month last year),255.0,346.0
+Capgemini America,2023-10,fold2,2024,3-month moving average,284.0,239.66666666666663
+Capgemini America,2023-11,fold2,2024,3-month moving average,163.0,280.0
+Capgemini America,2023-12,fold2,2024,3-month moving average,152.0,264.3333333333333
+Capgemini America,2024-01,fold2,2024,3-month moving average,114.0,199.66666666666663
+Capgemini America,2024-02,fold2,2024,3-month moving average,202.0,143.0
+Capgemini America,2024-03,fold2,2024,3-month moving average,77.0,156.0
+Capgemini America,2024-04,fold2,2024,3-month moving average,56.0,131.0
+Capgemini America,2024-05,fold2,2024,3-month moving average,278.0,111.66666666666669
+Capgemini America,2024-06,fold2,2024,3-month moving average,665.0,137.0
+Capgemini America,2024-07,fold2,2024,3-month moving average,147.0,333.0
+Capgemini America,2024-08,fold2,2024,3-month moving average,276.0,363.3333333333333
+Capgemini America,2024-09,fold2,2024,3-month moving average,255.0,362.6666666666667
+Cognizant,2023-10,fold2,2024,Naive (last month),624.0,1384.0
+Cognizant,2023-11,fold2,2024,Naive (last month),502.0,624.0
+Cognizant,2023-12,fold2,2024,Naive (last month),376.0,502.0
+Cognizant,2024-01,fold2,2024,Naive (last month),409.0,376.0
+Cognizant,2024-02,fold2,2024,Naive (last month),532.0,409.0
+Cognizant,2024-03,fold2,2024,Naive (last month),747.0,532.0
+Cognizant,2024-04,fold2,2024,Naive (last month),1006.0,747.0
+Cognizant,2024-05,fold2,2024,Naive (last month),2449.0,1006.0
+Cognizant,2024-06,fold2,2024,Naive (last month),1631.0,2449.0
+Cognizant,2024-07,fold2,2024,Naive (last month),927.0,1631.0
+Cognizant,2024-08,fold2,2024,Naive (last month),922.0,927.0
+Cognizant,2024-09,fold2,2024,Naive (last month),773.0,922.0
+Cognizant,2023-10,fold2,2024,Seasonal naive (same month last year),624.0,1026.0
+Cognizant,2023-11,fold2,2024,Seasonal naive (same month last year),502.0,848.0
+Cognizant,2023-12,fold2,2024,Seasonal naive (same month last year),376.0,592.0
+Cognizant,2024-01,fold2,2024,Seasonal naive (same month last year),409.0,844.0
+Cognizant,2024-02,fold2,2024,Seasonal naive (same month last year),532.0,895.0
+Cognizant,2024-03,fold2,2024,Seasonal naive (same month last year),747.0,1148.0
+Cognizant,2024-04,fold2,2024,Seasonal naive (same month last year),1006.0,884.0
+Cognizant,2024-05,fold2,2024,Seasonal naive (same month last year),2449.0,2063.0
+Cognizant,2024-06,fold2,2024,Seasonal naive (same month last year),1631.0,1126.0
+Cognizant,2024-07,fold2,2024,Seasonal naive (same month last year),927.0,784.0
+Cognizant,2024-08,fold2,2024,Seasonal naive (same month last year),922.0,982.0
+Cognizant,2024-09,fold2,2024,Seasonal naive (same month last year),773.0,1384.0
+Cognizant,2023-10,fold2,2024,3-month moving average,624.0,1050.0
+Cognizant,2023-11,fold2,2024,3-month moving average,502.0,996.6666666666666
+Cognizant,2023-12,fold2,2024,3-month moving average,376.0,836.6666666666666
+Cognizant,2024-01,fold2,2024,3-month moving average,409.0,500.6666666666667
+Cognizant,2024-02,fold2,2024,3-month moving average,532.0,429.0
+Cognizant,2024-03,fold2,2024,3-month moving average,747.0,439.0
+Cognizant,2024-04,fold2,2024,3-month moving average,1006.0,562.6666666666666
+Cognizant,2024-05,fold2,2024,3-month moving average,2449.0,761.6666666666666
+Cognizant,2024-06,fold2,2024,3-month moving average,1631.0,1400.6666666666667
+Cognizant,2024-07,fold2,2024,3-month moving average,927.0,1695.3333333333333
+Cognizant,2024-08,fold2,2024,3-month moving average,922.0,1669.0
+Cognizant,2024-09,fold2,2024,3-month moving average,773.0,1160.0
+Compunnel Software,2023-10,fold2,2024,Naive (last month),143.0,151.0
+Compunnel Software,2023-11,fold2,2024,Naive (last month),102.0,143.0
+Compunnel Software,2023-12,fold2,2024,Naive (last month),105.0,102.0
+Compunnel Software,2024-01,fold2,2024,Naive (last month),113.0,105.0
+Compunnel Software,2024-02,fold2,2024,Naive (last month),136.0,113.0
+Compunnel Software,2024-03,fold2,2024,Naive (last month),134.0,136.0
+Compunnel Software,2024-04,fold2,2024,Naive (last month),136.0,134.0
+Compunnel Software,2024-05,fold2,2024,Naive (last month),201.0,136.0
+Compunnel Software,2024-06,fold2,2024,Naive (last month),136.0,201.0
+Compunnel Software,2024-07,fold2,2024,Naive (last month),160.0,136.0
+Compunnel Software,2024-08,fold2,2024,Naive (last month),145.0,160.0
+Compunnel Software,2024-09,fold2,2024,Naive (last month),154.0,145.0
+Compunnel Software,2023-10,fold2,2024,Seasonal naive (same month last year),143.0,133.0
+Compunnel Software,2023-11,fold2,2024,Seasonal naive (same month last year),102.0,125.0
+Compunnel Software,2023-12,fold2,2024,Seasonal naive (same month last year),105.0,130.0
+Compunnel Software,2024-01,fold2,2024,Seasonal naive (same month last year),113.0,123.0
+Compunnel Software,2024-02,fold2,2024,Seasonal naive (same month last year),136.0,193.0
+Compunnel Software,2024-03,fold2,2024,Seasonal naive (same month last year),134.0,203.0
+Compunnel Software,2024-04,fold2,2024,Seasonal naive (same month last year),136.0,165.0
+Compunnel Software,2024-05,fold2,2024,Seasonal naive (same month last year),201.0,221.0
+Compunnel Software,2024-06,fold2,2024,Seasonal naive (same month last year),136.0,170.0
+Compunnel Software,2024-07,fold2,2024,Seasonal naive (same month last year),160.0,174.0
+Compunnel Software,2024-08,fold2,2024,Seasonal naive (same month last year),145.0,170.0
+Compunnel Software,2024-09,fold2,2024,Seasonal naive (same month last year),154.0,151.0
+Compunnel Software,2023-10,fold2,2024,3-month moving average,143.0,165.0
+Compunnel Software,2023-11,fold2,2024,3-month moving average,102.0,154.66666666666666
+Compunnel Software,2023-12,fold2,2024,3-month moving average,105.0,132.0
+Compunnel Software,2024-01,fold2,2024,3-month moving average,113.0,116.66666666666669
+Compunnel Software,2024-02,fold2,2024,3-month moving average,136.0,106.66666666666669
+Compunnel Software,2024-03,fold2,2024,3-month moving average,134.0,118.0
+Compunnel Software,2024-04,fold2,2024,3-month moving average,136.0,127.66666666666669
+Compunnel Software,2024-05,fold2,2024,3-month moving average,201.0,135.33333333333334
+Compunnel Software,2024-06,fold2,2024,3-month moving average,136.0,157.0
+Compunnel Software,2024-07,fold2,2024,3-month moving average,160.0,157.66666666666666
+Compunnel Software,2024-08,fold2,2024,3-month moving average,145.0,165.66666666666666
+Compunnel Software,2024-09,fold2,2024,3-month moving average,154.0,147.0
+HCL America,2023-10,fold2,2024,Naive (last month),178.0,405.0
+HCL America,2023-11,fold2,2024,Naive (last month),243.0,178.0
+HCL America,2023-12,fold2,2024,Naive (last month),151.0,243.0
+HCL America,2024-01,fold2,2024,Naive (last month),177.0,151.0
+HCL America,2024-02,fold2,2024,Naive (last month),156.0,177.0
+HCL America,2024-03,fold2,2024,Naive (last month),210.0,156.0
+HCL America,2024-04,fold2,2024,Naive (last month),166.0,210.0
+HCL America,2024-05,fold2,2024,Naive (last month),1304.0,166.0
+HCL America,2024-06,fold2,2024,Naive (last month),225.0,1304.0
+HCL America,2024-07,fold2,2024,Naive (last month),224.0,225.0
+HCL America,2024-08,fold2,2024,Naive (last month),285.0,224.0
+HCL America,2024-09,fold2,2024,Naive (last month),342.0,285.0
+HCL America,2023-10,fold2,2024,Seasonal naive (same month last year),178.0,205.0
+HCL America,2023-11,fold2,2024,Seasonal naive (same month last year),243.0,219.0
+HCL America,2023-12,fold2,2024,Seasonal naive (same month last year),151.0,207.0
+HCL America,2024-01,fold2,2024,Seasonal naive (same month last year),177.0,246.0
+HCL America,2024-02,fold2,2024,Seasonal naive (same month last year),156.0,218.0
+HCL America,2024-03,fold2,2024,Seasonal naive (same month last year),210.0,308.0
+HCL America,2024-04,fold2,2024,Seasonal naive (same month last year),166.0,271.0
+HCL America,2024-05,fold2,2024,Seasonal naive (same month last year),1304.0,603.0
+HCL America,2024-06,fold2,2024,Seasonal naive (same month last year),225.0,262.0
+HCL America,2024-07,fold2,2024,Seasonal naive (same month last year),224.0,201.0
+HCL America,2024-08,fold2,2024,Seasonal naive (same month last year),285.0,269.0
+HCL America,2024-09,fold2,2024,Seasonal naive (same month last year),342.0,405.0
+HCL America,2023-10,fold2,2024,3-month moving average,178.0,291.6666666666667
+HCL America,2023-11,fold2,2024,3-month moving average,243.0,284.0
+HCL America,2023-12,fold2,2024,3-month moving average,151.0,275.3333333333333
+HCL America,2024-01,fold2,2024,3-month moving average,177.0,190.66666666666663
+HCL America,2024-02,fold2,2024,3-month moving average,156.0,190.33333333333331
+HCL America,2024-03,fold2,2024,3-month moving average,210.0,161.33333333333334
+HCL America,2024-04,fold2,2024,3-month moving average,166.0,181.0
+HCL America,2024-05,fold2,2024,3-month moving average,1304.0,177.33333333333334
+HCL America,2024-06,fold2,2024,3-month moving average,225.0,560.0
+HCL America,2024-07,fold2,2024,3-month moving average,224.0,565.0
+HCL America,2024-08,fold2,2024,3-month moving average,285.0,584.3333333333334
+HCL America,2024-09,fold2,2024,3-month moving average,342.0,244.66666666666663
+Infosys,2023-10,fold2,2024,Naive (last month),1198.0,1814.0
+Infosys,2023-11,fold2,2024,Naive (last month),1003.0,1198.0
+Infosys,2023-12,fold2,2024,Naive (last month),508.0,1003.0
+Infosys,2024-01,fold2,2024,Naive (last month),698.0,508.0
+Infosys,2024-02,fold2,2024,Naive (last month),826.0,698.0
+Infosys,2024-03,fold2,2024,Naive (last month),1224.0,826.0
+Infosys,2024-04,fold2,2024,Naive (last month),3448.0,1224.0
+Infosys,2024-05,fold2,2024,Naive (last month),3622.0,3448.0
+Infosys,2024-06,fold2,2024,Naive (last month),1249.0,3622.0
+Infosys,2024-07,fold2,2024,Naive (last month),488.0,1249.0
+Infosys,2024-08,fold2,2024,Naive (last month),373.0,488.0
+Infosys,2024-09,fold2,2024,Naive (last month),745.0,373.0
+Infosys,2023-10,fold2,2024,Seasonal naive (same month last year),1198.0,3191.0
+Infosys,2023-11,fold2,2024,Seasonal naive (same month last year),1003.0,2420.0
+Infosys,2023-12,fold2,2024,Seasonal naive (same month last year),508.0,2370.0
+Infosys,2024-01,fold2,2024,Seasonal naive (same month last year),698.0,427.0
+Infosys,2024-02,fold2,2024,Seasonal naive (same month last year),826.0,2213.0
+Infosys,2024-03,fold2,2024,Seasonal naive (same month last year),1224.0,3881.0
+Infosys,2024-04,fold2,2024,Seasonal naive (same month last year),3448.0,8561.0
+Infosys,2024-05,fold2,2024,Seasonal naive (same month last year),3622.0,6066.0
+Infosys,2024-06,fold2,2024,Seasonal naive (same month last year),1249.0,1694.0
+Infosys,2024-07,fold2,2024,Seasonal naive (same month last year),488.0,1200.0
+Infosys,2024-08,fold2,2024,Seasonal naive (same month last year),373.0,3274.0
+Infosys,2024-09,fold2,2024,Seasonal naive (same month last year),745.0,1814.0
+Infosys,2023-10,fold2,2024,3-month moving average,1198.0,2096.0
+Infosys,2023-11,fold2,2024,3-month moving average,1003.0,2095.333333333333
+Infosys,2023-12,fold2,2024,3-month moving average,508.0,1338.3333333333333
+Infosys,2024-01,fold2,2024,3-month moving average,698.0,903.0
+Infosys,2024-02,fold2,2024,3-month moving average,826.0,736.3333333333334
+Infosys,2024-03,fold2,2024,3-month moving average,1224.0,677.3333333333334
+Infosys,2024-04,fold2,2024,3-month moving average,3448.0,916.0
+Infosys,2024-05,fold2,2024,3-month moving average,3622.0,1832.6666666666667
+Infosys,2024-06,fold2,2024,3-month moving average,1249.0,2764.6666666666665
+Infosys,2024-07,fold2,2024,3-month moving average,488.0,2773.0
+Infosys,2024-08,fold2,2024,3-month moving average,373.0,1786.3333333333333
+Infosys,2024-09,fold2,2024,3-month moving average,745.0,703.3333333333334
+Mastech Digital,2023-10,fold2,2024,Naive (last month),570.0,360.0
+Mastech Digital,2023-11,fold2,2024,Naive (last month),222.0,570.0
+Mastech Digital,2023-12,fold2,2024,Naive (last month),144.0,222.0
+Mastech Digital,2024-01,fold2,2024,Naive (last month),144.0,144.0
+Mastech Digital,2024-02,fold2,2024,Naive (last month),186.0,144.0
+Mastech Digital,2024-03,fold2,2024,Naive (last month),156.0,186.0
+Mastech Digital,2024-04,fold2,2024,Naive (last month),204.0,156.0
+Mastech Digital,2024-05,fold2,2024,Naive (last month),276.0,204.0
+Mastech Digital,2024-06,fold2,2024,Naive (last month),240.0,276.0
+Mastech Digital,2024-07,fold2,2024,Naive (last month),318.0,240.0
+Mastech Digital,2024-08,fold2,2024,Naive (last month),282.0,318.0
+Mastech Digital,2024-09,fold2,2024,Naive (last month),240.0,282.0
+Mastech Digital,2023-10,fold2,2024,Seasonal naive (same month last year),570.0,288.0
+Mastech Digital,2023-11,fold2,2024,Seasonal naive (same month last year),222.0,336.0
+Mastech Digital,2023-12,fold2,2024,Seasonal naive (same month last year),144.0,228.0
+Mastech Digital,2024-01,fold2,2024,Seasonal naive (same month last year),144.0,366.0
+Mastech Digital,2024-02,fold2,2024,Seasonal naive (same month last year),186.0,354.0
+Mastech Digital,2024-03,fold2,2024,Seasonal naive (same month last year),156.0,258.0
+Mastech Digital,2024-04,fold2,2024,Seasonal naive (same month last year),204.0,168.0
+Mastech Digital,2024-05,fold2,2024,Seasonal naive (same month last year),276.0,204.0
+Mastech Digital,2024-06,fold2,2024,Seasonal naive (same month last year),240.0,210.0
+Mastech Digital,2024-07,fold2,2024,Seasonal naive (same month last year),318.0,186.0
+Mastech Digital,2024-08,fold2,2024,Seasonal naive (same month last year),282.0,462.0
+Mastech Digital,2024-09,fold2,2024,Seasonal naive (same month last year),240.0,360.0
+Mastech Digital,2023-10,fold2,2024,3-month moving average,570.0,336.0
+Mastech Digital,2023-11,fold2,2024,3-month moving average,222.0,464.0
+Mastech Digital,2023-12,fold2,2024,3-month moving average,144.0,384.0
+Mastech Digital,2024-01,fold2,2024,3-month moving average,144.0,312.0
+Mastech Digital,2024-02,fold2,2024,3-month moving average,186.0,170.0
+Mastech Digital,2024-03,fold2,2024,3-month moving average,156.0,158.0
+Mastech Digital,2024-04,fold2,2024,3-month moving average,204.0,162.0
+Mastech Digital,2024-05,fold2,2024,3-month moving average,276.0,182.0
+Mastech Digital,2024-06,fold2,2024,3-month moving average,240.0,212.0
+Mastech Digital,2024-07,fold2,2024,3-month moving average,318.0,240.0
+Mastech Digital,2024-08,fold2,2024,3-month moving average,282.0,278.0
+Mastech Digital,2024-09,fold2,2024,3-month moving average,240.0,280.0
+Tata Consultancy Services,2023-10,fold2,2024,Naive (last month),447.0,641.0
+Tata Consultancy Services,2023-11,fold2,2024,Naive (last month),381.0,447.0
+Tata Consultancy Services,2023-12,fold2,2024,Naive (last month),375.0,381.0
+Tata Consultancy Services,2024-01,fold2,2024,Naive (last month),642.0,375.0
+Tata Consultancy Services,2024-02,fold2,2024,Naive (last month),851.0,642.0
+Tata Consultancy Services,2024-03,fold2,2024,Naive (last month),1947.0,851.0
+Tata Consultancy Services,2024-04,fold2,2024,Naive (last month),560.0,1947.0
+Tata Consultancy Services,2024-05,fold2,2024,Naive (last month),1997.0,560.0
+Tata Consultancy Services,2024-06,fold2,2024,Naive (last month),1084.0,1997.0
+Tata Consultancy Services,2024-07,fold2,2024,Naive (last month),510.0,1084.0
+Tata Consultancy Services,2024-08,fold2,2024,Naive (last month),454.0,510.0
+Tata Consultancy Services,2024-09,fold2,2024,Naive (last month),588.0,454.0
+Tata Consultancy Services,2023-10,fold2,2024,Seasonal naive (same month last year),447.0,538.0
+Tata Consultancy Services,2023-11,fold2,2024,Seasonal naive (same month last year),381.0,547.0
+Tata Consultancy Services,2023-12,fold2,2024,Seasonal naive (same month last year),375.0,553.0
+Tata Consultancy Services,2024-01,fold2,2024,Seasonal naive (same month last year),642.0,496.0
+Tata Consultancy Services,2024-02,fold2,2024,Seasonal naive (same month last year),851.0,619.0
+Tata Consultancy Services,2024-03,fold2,2024,Seasonal naive (same month last year),1947.0,888.0
+Tata Consultancy Services,2024-04,fold2,2024,Seasonal naive (same month last year),560.0,873.0
+Tata Consultancy Services,2024-05,fold2,2024,Seasonal naive (same month last year),1997.0,1396.0
+Tata Consultancy Services,2024-06,fold2,2024,Seasonal naive (same month last year),1084.0,1050.0
+Tata Consultancy Services,2024-07,fold2,2024,Seasonal naive (same month last year),510.0,423.0
+Tata Consultancy Services,2024-08,fold2,2024,Seasonal naive (same month last year),454.0,393.0
+Tata Consultancy Services,2024-09,fold2,2024,Seasonal naive (same month last year),588.0,641.0
+Tata Consultancy Services,2023-10,fold2,2024,3-month moving average,447.0,485.6666666666667
+Tata Consultancy Services,2023-11,fold2,2024,3-month moving average,381.0,493.6666666666667
+Tata Consultancy Services,2023-12,fold2,2024,3-month moving average,375.0,489.6666666666667
+Tata Consultancy Services,2024-01,fold2,2024,3-month moving average,642.0,401.0
+Tata Consultancy Services,2024-02,fold2,2024,3-month moving average,851.0,466.0
+Tata Consultancy Services,2024-03,fold2,2024,3-month moving average,1947.0,622.6666666666666
+Tata Consultancy Services,2024-04,fold2,2024,3-month moving average,560.0,1146.6666666666667
+Tata Consultancy Services,2024-05,fold2,2024,3-month moving average,1997.0,1119.3333333333333
+Tata Consultancy Services,2024-06,fold2,2024,3-month moving average,1084.0,1501.3333333333333
+Tata Consultancy Services,2024-07,fold2,2024,3-month moving average,510.0,1213.6666666666667
+Tata Consultancy Services,2024-08,fold2,2024,3-month moving average,454.0,1197.0
+Tata Consultancy Services,2024-09,fold2,2024,3-month moving average,588.0,682.6666666666666
+Tech Mahindra,2023-10,fold2,2024,Naive (last month),83.0,213.0
+Tech Mahindra,2023-11,fold2,2024,Naive (last month),49.0,83.0
+Tech Mahindra,2023-12,fold2,2024,Naive (last month),43.0,49.0
+Tech Mahindra,2024-01,fold2,2024,Naive (last month),55.0,43.0
+Tech Mahindra,2024-02,fold2,2024,Naive (last month),57.0,55.0
+Tech Mahindra,2024-03,fold2,2024,Naive (last month),78.0,57.0
+Tech Mahindra,2024-04,fold2,2024,Naive (last month),103.0,78.0
+Tech Mahindra,2024-05,fold2,2024,Naive (last month),405.0,103.0
+Tech Mahindra,2024-06,fold2,2024,Naive (last month),194.0,405.0
+Tech Mahindra,2024-07,fold2,2024,Naive (last month),75.0,194.0
+Tech Mahindra,2024-08,fold2,2024,Naive (last month),68.0,75.0
+Tech Mahindra,2024-09,fold2,2024,Naive (last month),99.0,68.0
+Tech Mahindra,2023-10,fold2,2024,Seasonal naive (same month last year),83.0,63.0
+Tech Mahindra,2023-11,fold2,2024,Seasonal naive (same month last year),49.0,50.0
+Tech Mahindra,2023-12,fold2,2024,Seasonal naive (same month last year),43.0,55.0
+Tech Mahindra,2024-01,fold2,2024,Seasonal naive (same month last year),55.0,50.0
+Tech Mahindra,2024-02,fold2,2024,Seasonal naive (same month last year),57.0,75.0
+Tech Mahindra,2024-03,fold2,2024,Seasonal naive (same month last year),78.0,68.0
+Tech Mahindra,2024-04,fold2,2024,Seasonal naive (same month last year),103.0,93.0
+Tech Mahindra,2024-05,fold2,2024,Seasonal naive (same month last year),405.0,273.0
+Tech Mahindra,2024-06,fold2,2024,Seasonal naive (same month last year),194.0,141.0
+Tech Mahindra,2024-07,fold2,2024,Seasonal naive (same month last year),75.0,86.0
+Tech Mahindra,2024-08,fold2,2024,Seasonal naive (same month last year),68.0,82.0
+Tech Mahindra,2024-09,fold2,2024,Seasonal naive (same month last year),99.0,213.0
+Tech Mahindra,2023-10,fold2,2024,3-month moving average,83.0,127.0
+Tech Mahindra,2023-11,fold2,2024,3-month moving average,49.0,126.0
+Tech Mahindra,2023-12,fold2,2024,3-month moving average,43.0,115.0
+Tech Mahindra,2024-01,fold2,2024,3-month moving average,55.0,58.333333333333336
+Tech Mahindra,2024-02,fold2,2024,3-month moving average,57.0,49.0
+Tech Mahindra,2024-03,fold2,2024,3-month moving average,78.0,51.66666666666666
+Tech Mahindra,2024-04,fold2,2024,3-month moving average,103.0,63.333333333333336
+Tech Mahindra,2024-05,fold2,2024,3-month moving average,405.0,79.33333333333333
+Tech Mahindra,2024-06,fold2,2024,3-month moving average,194.0,195.33333333333331
+Tech Mahindra,2024-07,fold2,2024,3-month moving average,75.0,234.0
+Tech Mahindra,2024-08,fold2,2024,3-month moving average,68.0,224.66666666666663
+Tech Mahindra,2024-09,fold2,2024,3-month moving average,99.0,112.33333333333331
+Wipro,2023-10,fold2,2024,Naive (last month),387.0,1620.0
+Wipro,2023-11,fold2,2024,Naive (last month),423.0,387.0
+Wipro,2023-12,fold2,2024,Naive (last month),215.0,423.0
+Wipro,2024-01,fold2,2024,Naive (last month),191.0,215.0
+Wipro,2024-02,fold2,2024,Naive (last month),332.0,191.0
+Wipro,2024-03,fold2,2024,Naive (last month),320.0,332.0
+Wipro,2024-04,fold2,2024,Naive (last month),1244.0,320.0
+Wipro,2024-05,fold2,2024,Naive (last month),640.0,1244.0
+Wipro,2024-06,fold2,2024,Naive (last month),351.0,640.0
+Wipro,2024-07,fold2,2024,Naive (last month),359.0,351.0
+Wipro,2024-08,fold2,2024,Naive (last month),534.0,359.0
+Wipro,2024-09,fold2,2024,Naive (last month),295.0,534.0
+Wipro,2023-10,fold2,2024,Seasonal naive (same month last year),387.0,247.0
+Wipro,2023-11,fold2,2024,Seasonal naive (same month last year),423.0,391.0
+Wipro,2023-12,fold2,2024,Seasonal naive (same month last year),215.0,481.0
+Wipro,2024-01,fold2,2024,Seasonal naive (same month last year),191.0,648.0
+Wipro,2024-02,fold2,2024,Seasonal naive (same month last year),332.0,636.0
+Wipro,2024-03,fold2,2024,Seasonal naive (same month last year),320.0,486.0
+Wipro,2024-04,fold2,2024,Seasonal naive (same month last year),1244.0,2763.0
+Wipro,2024-05,fold2,2024,Seasonal naive (same month last year),640.0,1218.0
+Wipro,2024-06,fold2,2024,Seasonal naive (same month last year),351.0,351.0
+Wipro,2024-07,fold2,2024,Seasonal naive (same month last year),359.0,353.0
+Wipro,2024-08,fold2,2024,Seasonal naive (same month last year),534.0,974.0
+Wipro,2024-09,fold2,2024,Seasonal naive (same month last year),295.0,1620.0
+Wipro,2023-10,fold2,2024,3-month moving average,387.0,982.3333333333334
+Wipro,2023-11,fold2,2024,3-month moving average,423.0,993.6666666666666
+Wipro,2023-12,fold2,2024,3-month moving average,215.0,810.0
+Wipro,2024-01,fold2,2024,3-month moving average,191.0,341.6666666666667
+Wipro,2024-02,fold2,2024,3-month moving average,332.0,276.3333333333333
+Wipro,2024-03,fold2,2024,3-month moving average,320.0,246.0
+Wipro,2024-04,fold2,2024,3-month moving average,1244.0,281.0
+Wipro,2024-05,fold2,2024,3-month moving average,640.0,632.0
+Wipro,2024-06,fold2,2024,3-month moving average,351.0,734.6666666666666
+Wipro,2024-07,fold2,2024,3-month moving average,359.0,745.0
+Wipro,2024-08,fold2,2024,3-month moving average,534.0,450.0
+Wipro,2024-09,fold2,2024,3-month moving average,295.0,414.6666666666667
+Accenture,2024-10,fold3,2025,Naive (last month),217.0,246.0
+Accenture,2024-11,fold3,2025,Naive (last month),107.0,217.0
+Accenture,2024-12,fold3,2025,Naive (last month),165.0,107.0
+Accenture,2025-01,fold3,2025,Naive (last month),159.0,165.0
+Accenture,2025-02,fold3,2025,Naive (last month),183.0,159.0
+Accenture,2025-03,fold3,2025,Naive (last month),179.0,183.0
+Accenture,2025-04,fold3,2025,Naive (last month),441.0,179.0
+Accenture,2025-05,fold3,2025,Naive (last month),413.0,441.0
+Accenture,2025-06,fold3,2025,Naive (last month),289.0,413.0
+Accenture,2025-07,fold3,2025,Naive (last month),218.0,289.0
+Accenture,2025-08,fold3,2025,Naive (last month),154.0,218.0
+Accenture,2025-09,fold3,2025,Naive (last month),171.0,154.0
+Accenture,2024-10,fold3,2025,Seasonal naive (same month last year),217.0,110.0
+Accenture,2024-11,fold3,2025,Seasonal naive (same month last year),107.0,124.0
+Accenture,2024-12,fold3,2025,Seasonal naive (same month last year),165.0,139.0
+Accenture,2025-01,fold3,2025,Seasonal naive (same month last year),159.0,163.0
+Accenture,2025-02,fold3,2025,Seasonal naive (same month last year),183.0,193.0
+Accenture,2025-03,fold3,2025,Seasonal naive (same month last year),179.0,164.0
+Accenture,2025-04,fold3,2025,Seasonal naive (same month last year),441.0,896.0
+Accenture,2025-05,fold3,2025,Seasonal naive (same month last year),413.0,344.0
+Accenture,2025-06,fold3,2025,Seasonal naive (same month last year),289.0,242.0
+Accenture,2025-07,fold3,2025,Seasonal naive (same month last year),218.0,210.0
+Accenture,2025-08,fold3,2025,Seasonal naive (same month last year),154.0,314.0
+Accenture,2025-09,fold3,2025,Seasonal naive (same month last year),171.0,246.0
+Accenture,2024-10,fold3,2025,3-month moving average,217.0,256.6666666666667
+Accenture,2024-11,fold3,2025,3-month moving average,107.0,259.0
+Accenture,2024-12,fold3,2025,3-month moving average,165.0,190.0
+Accenture,2025-01,fold3,2025,3-month moving average,159.0,163.0
+Accenture,2025-02,fold3,2025,3-month moving average,183.0,143.66666666666666
+Accenture,2025-03,fold3,2025,3-month moving average,179.0,169.0
+Accenture,2025-04,fold3,2025,3-month moving average,441.0,173.66666666666666
+Accenture,2025-05,fold3,2025,3-month moving average,413.0,267.6666666666667
+Accenture,2025-06,fold3,2025,3-month moving average,289.0,344.3333333333333
+Accenture,2025-07,fold3,2025,3-month moving average,218.0,381.0
+Accenture,2025-08,fold3,2025,3-month moving average,154.0,306.6666666666667
+Accenture,2025-09,fold3,2025,3-month moving average,171.0,220.33333333333331
+Capgemini America,2024-10,fold3,2025,Naive (last month),237.0,255.0
+Capgemini America,2024-11,fold3,2025,Naive (last month),133.0,237.0
+Capgemini America,2024-12,fold3,2025,Naive (last month),170.0,133.0
+Capgemini America,2025-01,fold3,2025,Naive (last month),132.0,170.0
+Capgemini America,2025-02,fold3,2025,Naive (last month),146.0,132.0
+Capgemini America,2025-03,fold3,2025,Naive (last month),184.0,146.0
+Capgemini America,2025-04,fold3,2025,Naive (last month),191.0,184.0
+Capgemini America,2025-05,fold3,2025,Naive (last month),348.0,191.0
+Capgemini America,2025-06,fold3,2025,Naive (last month),415.0,348.0
+Capgemini America,2025-07,fold3,2025,Naive (last month),169.0,415.0
+Capgemini America,2025-08,fold3,2025,Naive (last month),185.0,169.0
+Capgemini America,2025-09,fold3,2025,Naive (last month),209.0,185.0
+Capgemini America,2024-10,fold3,2025,Seasonal naive (same month last year),237.0,284.0
+Capgemini America,2024-11,fold3,2025,Seasonal naive (same month last year),133.0,163.0
+Capgemini America,2024-12,fold3,2025,Seasonal naive (same month last year),170.0,152.0
+Capgemini America,2025-01,fold3,2025,Seasonal naive (same month last year),132.0,114.0
+Capgemini America,2025-02,fold3,2025,Seasonal naive (same month last year),146.0,202.0
+Capgemini America,2025-03,fold3,2025,Seasonal naive (same month last year),184.0,77.0
+Capgemini America,2025-04,fold3,2025,Seasonal naive (same month last year),191.0,56.0
+Capgemini America,2025-05,fold3,2025,Seasonal naive (same month last year),348.0,278.0
+Capgemini America,2025-06,fold3,2025,Seasonal naive (same month last year),415.0,665.0
+Capgemini America,2025-07,fold3,2025,Seasonal naive (same month last year),169.0,147.0
+Capgemini America,2025-08,fold3,2025,Seasonal naive (same month last year),185.0,276.0
+Capgemini America,2025-09,fold3,2025,Seasonal naive (same month last year),209.0,255.0
+Capgemini America,2024-10,fold3,2025,3-month moving average,237.0,226.0
+Capgemini America,2024-11,fold3,2025,3-month moving average,133.0,256.0
+Capgemini America,2024-12,fold3,2025,3-month moving average,170.0,208.33333333333331
+Capgemini America,2025-01,fold3,2025,3-month moving average,132.0,180.0
+Capgemini America,2025-02,fold3,2025,3-month moving average,146.0,145.0
+Capgemini America,2025-03,fold3,2025,3-month moving average,184.0,149.33333333333334
+Capgemini America,2025-04,fold3,2025,3-month moving average,191.0,154.0
+Capgemini America,2025-05,fold3,2025,3-month moving average,348.0,173.66666666666666
+Capgemini America,2025-06,fold3,2025,3-month moving average,415.0,241.0
+Capgemini America,2025-07,fold3,2025,3-month moving average,169.0,318.0
+Capgemini America,2025-08,fold3,2025,3-month moving average,185.0,310.6666666666667
+Capgemini America,2025-09,fold3,2025,3-month moving average,209.0,256.3333333333333
+Cognizant,2024-10,fold3,2025,Naive (last month),858.0,773.0
+Cognizant,2024-11,fold3,2025,Naive (last month),570.0,858.0
+Cognizant,2024-12,fold3,2025,Naive (last month),610.0,570.0
+Cognizant,2025-01,fold3,2025,Naive (last month),691.0,610.0
+Cognizant,2025-02,fold3,2025,Naive (last month),560.0,691.0
+Cognizant,2025-03,fold3,2025,Naive (last month),764.0,560.0
+Cognizant,2025-04,fold3,2025,Naive (last month),1193.0,764.0
+Cognizant,2025-05,fold3,2025,Naive (last month),1692.0,1193.0
+Cognizant,2025-06,fold3,2025,Naive (last month),1667.0,1692.0
+Cognizant,2025-07,fold3,2025,Naive (last month),961.0,1667.0
+Cognizant,2025-08,fold3,2025,Naive (last month),792.0,961.0
+Cognizant,2025-09,fold3,2025,Naive (last month),675.0,792.0
+Cognizant,2024-10,fold3,2025,Seasonal naive (same month last year),858.0,624.0
+Cognizant,2024-11,fold3,2025,Seasonal naive (same month last year),570.0,502.0
+Cognizant,2024-12,fold3,2025,Seasonal naive (same month last year),610.0,376.0
+Cognizant,2025-01,fold3,2025,Seasonal naive (same month last year),691.0,409.0
+Cognizant,2025-02,fold3,2025,Seasonal naive (same month last year),560.0,532.0
+Cognizant,2025-03,fold3,2025,Seasonal naive (same month last year),764.0,747.0
+Cognizant,2025-04,fold3,2025,Seasonal naive (same month last year),1193.0,1006.0
+Cognizant,2025-05,fold3,2025,Seasonal naive (same month last year),1692.0,2449.0
+Cognizant,2025-06,fold3,2025,Seasonal naive (same month last year),1667.0,1631.0
+Cognizant,2025-07,fold3,2025,Seasonal naive (same month last year),961.0,927.0
+Cognizant,2025-08,fold3,2025,Seasonal naive (same month last year),792.0,922.0
+Cognizant,2025-09,fold3,2025,Seasonal naive (same month last year),675.0,773.0
+Cognizant,2024-10,fold3,2025,3-month moving average,858.0,874.0
+Cognizant,2024-11,fold3,2025,3-month moving average,570.0,851.0
+Cognizant,2024-12,fold3,2025,3-month moving average,610.0,733.6666666666666
+Cognizant,2025-01,fold3,2025,3-month moving average,691.0,679.3333333333334
+Cognizant,2025-02,fold3,2025,3-month moving average,560.0,623.6666666666666
+Cognizant,2025-03,fold3,2025,3-month moving average,764.0,620.3333333333334
+Cognizant,2025-04,fold3,2025,3-month moving average,1193.0,671.6666666666666
+Cognizant,2025-05,fold3,2025,3-month moving average,1692.0,839.0
+Cognizant,2025-06,fold3,2025,3-month moving average,1667.0,1216.3333333333333
+Cognizant,2025-07,fold3,2025,3-month moving average,961.0,1517.3333333333333
+Cognizant,2025-08,fold3,2025,3-month moving average,792.0,1440.0
+Cognizant,2025-09,fold3,2025,3-month moving average,675.0,1140.0
+Compunnel Software,2024-10,fold3,2025,Naive (last month),156.0,154.0
+Compunnel Software,2024-11,fold3,2025,Naive (last month),145.0,156.0
+Compunnel Software,2024-12,fold3,2025,Naive (last month),134.0,145.0
+Compunnel Software,2025-01,fold3,2025,Naive (last month),141.0,134.0
+Compunnel Software,2025-02,fold3,2025,Naive (last month),211.0,141.0
+Compunnel Software,2025-03,fold3,2025,Naive (last month),192.0,211.0
+Compunnel Software,2025-04,fold3,2025,Naive (last month),218.0,192.0
+Compunnel Software,2025-05,fold3,2025,Naive (last month),225.0,218.0
+Compunnel Software,2025-06,fold3,2025,Naive (last month),196.0,225.0
+Compunnel Software,2025-07,fold3,2025,Naive (last month),198.0,196.0
+Compunnel Software,2025-08,fold3,2025,Naive (last month),206.0,198.0
+Compunnel Software,2025-09,fold3,2025,Naive (last month),234.0,206.0
+Compunnel Software,2024-10,fold3,2025,Seasonal naive (same month last year),156.0,143.0
+Compunnel Software,2024-11,fold3,2025,Seasonal naive (same month last year),145.0,102.0
+Compunnel Software,2024-12,fold3,2025,Seasonal naive (same month last year),134.0,105.0
+Compunnel Software,2025-01,fold3,2025,Seasonal naive (same month last year),141.0,113.0
+Compunnel Software,2025-02,fold3,2025,Seasonal naive (same month last year),211.0,136.0
+Compunnel Software,2025-03,fold3,2025,Seasonal naive (same month last year),192.0,134.0
+Compunnel Software,2025-04,fold3,2025,Seasonal naive (same month last year),218.0,136.0
+Compunnel Software,2025-05,fold3,2025,Seasonal naive (same month last year),225.0,201.0
+Compunnel Software,2025-06,fold3,2025,Seasonal naive (same month last year),196.0,136.0
+Compunnel Software,2025-07,fold3,2025,Seasonal naive (same month last year),198.0,160.0
+Compunnel Software,2025-08,fold3,2025,Seasonal naive (same month last year),206.0,145.0
+Compunnel Software,2025-09,fold3,2025,Seasonal naive (same month last year),234.0,154.0
+Compunnel Software,2024-10,fold3,2025,3-month moving average,156.0,153.0
+Compunnel Software,2024-11,fold3,2025,3-month moving average,145.0,151.66666666666666
+Compunnel Software,2024-12,fold3,2025,3-month moving average,134.0,151.66666666666666
+Compunnel Software,2025-01,fold3,2025,3-month moving average,141.0,145.0
+Compunnel Software,2025-02,fold3,2025,3-month moving average,211.0,140.0
+Compunnel Software,2025-03,fold3,2025,3-month moving average,192.0,162.0
+Compunnel Software,2025-04,fold3,2025,3-month moving average,218.0,181.33333333333331
+Compunnel Software,2025-05,fold3,2025,3-month moving average,225.0,207.0
+Compunnel Software,2025-06,fold3,2025,3-month moving average,196.0,211.66666666666663
+Compunnel Software,2025-07,fold3,2025,3-month moving average,198.0,213.0
+Compunnel Software,2025-08,fold3,2025,3-month moving average,206.0,206.33333333333331
+Compunnel Software,2025-09,fold3,2025,3-month moving average,234.0,200.0
+HCL America,2024-10,fold3,2025,Naive (last month),180.0,342.0
+HCL America,2024-11,fold3,2025,Naive (last month),171.0,180.0
+HCL America,2024-12,fold3,2025,Naive (last month),117.0,171.0
+HCL America,2025-01,fold3,2025,Naive (last month),119.0,117.0
+HCL America,2025-02,fold3,2025,Naive (last month),153.0,119.0
+HCL America,2025-03,fold3,2025,Naive (last month),165.0,153.0
+HCL America,2025-04,fold3,2025,Naive (last month),176.0,165.0
+HCL America,2025-05,fold3,2025,Naive (last month),438.0,176.0
+HCL America,2025-06,fold3,2025,Naive (last month),576.0,438.0
+HCL America,2025-07,fold3,2025,Naive (last month),180.0,576.0
+HCL America,2025-08,fold3,2025,Naive (last month),203.0,180.0
+HCL America,2025-09,fold3,2025,Naive (last month),200.0,203.0
+HCL America,2024-10,fold3,2025,Seasonal naive (same month last year),180.0,178.0
+HCL America,2024-11,fold3,2025,Seasonal naive (same month last year),171.0,243.0
+HCL America,2024-12,fold3,2025,Seasonal naive (same month last year),117.0,151.0
+HCL America,2025-01,fold3,2025,Seasonal naive (same month last year),119.0,177.0
+HCL America,2025-02,fold3,2025,Seasonal naive (same month last year),153.0,156.0
+HCL America,2025-03,fold3,2025,Seasonal naive (same month last year),165.0,210.0
+HCL America,2025-04,fold3,2025,Seasonal naive (same month last year),176.0,166.0
+HCL America,2025-05,fold3,2025,Seasonal naive (same month last year),438.0,1304.0
+HCL America,2025-06,fold3,2025,Seasonal naive (same month last year),576.0,225.0
+HCL America,2025-07,fold3,2025,Seasonal naive (same month last year),180.0,224.0
+HCL America,2025-08,fold3,2025,Seasonal naive (same month last year),203.0,285.0
+HCL America,2025-09,fold3,2025,Seasonal naive (same month last year),200.0,342.0
+HCL America,2024-10,fold3,2025,3-month moving average,180.0,283.6666666666667
+HCL America,2024-11,fold3,2025,3-month moving average,171.0,269.0
+HCL America,2024-12,fold3,2025,3-month moving average,117.0,231.0
+HCL America,2025-01,fold3,2025,3-month moving average,119.0,156.0
+HCL America,2025-02,fold3,2025,3-month moving average,153.0,135.66666666666666
+HCL America,2025-03,fold3,2025,3-month moving average,165.0,129.66666666666666
+HCL America,2025-04,fold3,2025,3-month moving average,176.0,145.66666666666666
+HCL America,2025-05,fold3,2025,3-month moving average,438.0,164.66666666666666
+HCL America,2025-06,fold3,2025,3-month moving average,576.0,259.6666666666667
+HCL America,2025-07,fold3,2025,3-month moving average,180.0,396.6666666666667
+HCL America,2025-08,fold3,2025,3-month moving average,203.0,398.0
+HCL America,2025-09,fold3,2025,3-month moving average,200.0,319.6666666666667
+Infosys,2024-10,fold3,2025,Naive (last month),520.0,745.0
+Infosys,2024-11,fold3,2025,Naive (last month),335.0,520.0
+Infosys,2024-12,fold3,2025,Naive (last month),399.0,335.0
+Infosys,2025-01,fold3,2025,Naive (last month),258.0,399.0
+Infosys,2025-02,fold3,2025,Naive (last month),382.0,258.0
+Infosys,2025-03,fold3,2025,Naive (last month),697.0,382.0
+Infosys,2025-04,fold3,2025,Naive (last month),774.0,697.0
+Infosys,2025-05,fold3,2025,Naive (last month),1381.0,774.0
+Infosys,2025-06,fold3,2025,Naive (last month),4414.0,1381.0
+Infosys,2025-07,fold3,2025,Naive (last month),866.0,4414.0
+Infosys,2025-08,fold3,2025,Naive (last month),1198.0,866.0
+Infosys,2025-09,fold3,2025,Naive (last month),2973.0,1198.0
+Infosys,2024-10,fold3,2025,Seasonal naive (same month last year),520.0,1198.0
+Infosys,2024-11,fold3,2025,Seasonal naive (same month last year),335.0,1003.0
+Infosys,2024-12,fold3,2025,Seasonal naive (same month last year),399.0,508.0
+Infosys,2025-01,fold3,2025,Seasonal naive (same month last year),258.0,698.0
+Infosys,2025-02,fold3,2025,Seasonal naive (same month last year),382.0,826.0
+Infosys,2025-03,fold3,2025,Seasonal naive (same month last year),697.0,1224.0
+Infosys,2025-04,fold3,2025,Seasonal naive (same month last year),774.0,3448.0
+Infosys,2025-05,fold3,2025,Seasonal naive (same month last year),1381.0,3622.0
+Infosys,2025-06,fold3,2025,Seasonal naive (same month last year),4414.0,1249.0
+Infosys,2025-07,fold3,2025,Seasonal naive (same month last year),866.0,488.0
+Infosys,2025-08,fold3,2025,Seasonal naive (same month last year),1198.0,373.0
+Infosys,2025-09,fold3,2025,Seasonal naive (same month last year),2973.0,745.0
+Infosys,2024-10,fold3,2025,3-month moving average,520.0,535.3333333333334
+Infosys,2024-11,fold3,2025,3-month moving average,335.0,546.0
+Infosys,2024-12,fold3,2025,3-month moving average,399.0,533.3333333333334
+Infosys,2025-01,fold3,2025,3-month moving average,258.0,418.0
+Infosys,2025-02,fold3,2025,3-month moving average,382.0,330.6666666666667
+Infosys,2025-03,fold3,2025,3-month moving average,697.0,346.3333333333333
+Infosys,2025-04,fold3,2025,3-month moving average,774.0,445.6666666666667
+Infosys,2025-05,fold3,2025,3-month moving average,1381.0,617.6666666666666
+Infosys,2025-06,fold3,2025,3-month moving average,4414.0,950.6666666666666
+Infosys,2025-07,fold3,2025,3-month moving average,866.0,2189.6666666666665
+Infosys,2025-08,fold3,2025,3-month moving average,1198.0,2220.333333333333
+Infosys,2025-09,fold3,2025,3-month moving average,2973.0,2159.333333333333
+Mastech Digital,2024-10,fold3,2025,Naive (last month),342.0,240.0
+Mastech Digital,2024-11,fold3,2025,Naive (last month),234.0,342.0
+Mastech Digital,2024-12,fold3,2025,Naive (last month),186.0,234.0
+Mastech Digital,2025-01,fold3,2025,Naive (last month),156.0,186.0
+Mastech Digital,2025-02,fold3,2025,Naive (last month),168.0,156.0
+Mastech Digital,2025-03,fold3,2025,Naive (last month),168.0,168.0
+Mastech Digital,2025-04,fold3,2025,Naive (last month),210.0,168.0
+Mastech Digital,2025-05,fold3,2025,Naive (last month),282.0,210.0
+Mastech Digital,2025-06,fold3,2025,Naive (last month),216.0,282.0
+Mastech Digital,2025-07,fold3,2025,Naive (last month),204.0,216.0
+Mastech Digital,2025-08,fold3,2025,Naive (last month),102.0,204.0
+Mastech Digital,2025-09,fold3,2025,Naive (last month),132.0,102.0
+Mastech Digital,2024-10,fold3,2025,Seasonal naive (same month last year),342.0,570.0
+Mastech Digital,2024-11,fold3,2025,Seasonal naive (same month last year),234.0,222.0
+Mastech Digital,2024-12,fold3,2025,Seasonal naive (same month last year),186.0,144.0
+Mastech Digital,2025-01,fold3,2025,Seasonal naive (same month last year),156.0,144.0
+Mastech Digital,2025-02,fold3,2025,Seasonal naive (same month last year),168.0,186.0
+Mastech Digital,2025-03,fold3,2025,Seasonal naive (same month last year),168.0,156.0
+Mastech Digital,2025-04,fold3,2025,Seasonal naive (same month last year),210.0,204.0
+Mastech Digital,2025-05,fold3,2025,Seasonal naive (same month last year),282.0,276.0
+Mastech Digital,2025-06,fold3,2025,Seasonal naive (same month last year),216.0,240.0
+Mastech Digital,2025-07,fold3,2025,Seasonal naive (same month last year),204.0,318.0
+Mastech Digital,2025-08,fold3,2025,Seasonal naive (same month last year),102.0,282.0
+Mastech Digital,2025-09,fold3,2025,Seasonal naive (same month last year),132.0,240.0
+Mastech Digital,2024-10,fold3,2025,3-month moving average,342.0,280.0
+Mastech Digital,2024-11,fold3,2025,3-month moving average,234.0,288.0
+Mastech Digital,2024-12,fold3,2025,3-month moving average,186.0,272.0
+Mastech Digital,2025-01,fold3,2025,3-month moving average,156.0,254.0
+Mastech Digital,2025-02,fold3,2025,3-month moving average,168.0,192.0
+Mastech Digital,2025-03,fold3,2025,3-month moving average,168.0,170.0
+Mastech Digital,2025-04,fold3,2025,3-month moving average,210.0,164.0
+Mastech Digital,2025-05,fold3,2025,3-month moving average,282.0,182.0
+Mastech Digital,2025-06,fold3,2025,3-month moving average,216.0,220.0
+Mastech Digital,2025-07,fold3,2025,3-month moving average,204.0,236.0
+Mastech Digital,2025-08,fold3,2025,3-month moving average,102.0,234.0
+Mastech Digital,2025-09,fold3,2025,3-month moving average,132.0,174.0
+Tata Consultancy Services,2024-10,fold3,2025,Naive (last month),462.0,588.0
+Tata Consultancy Services,2024-11,fold3,2025,Naive (last month),351.0,462.0
+Tata Consultancy Services,2024-12,fold3,2025,Naive (last month),415.0,351.0
+Tata Consultancy Services,2025-01,fold3,2025,Naive (last month),386.0,415.0
+Tata Consultancy Services,2025-02,fold3,2025,Naive (last month),444.0,386.0
+Tata Consultancy Services,2025-03,fold3,2025,Naive (last month),493.0,444.0
+Tata Consultancy Services,2025-04,fold3,2025,Naive (last month),712.0,493.0
+Tata Consultancy Services,2025-05,fold3,2025,Naive (last month),2440.0,712.0
+Tata Consultancy Services,2025-06,fold3,2025,Naive (last month),1070.0,2440.0
+Tata Consultancy Services,2025-07,fold3,2025,Naive (last month),593.0,1070.0
+Tata Consultancy Services,2025-08,fold3,2025,Naive (last month),347.0,593.0
+Tata Consultancy Services,2025-09,fold3,2025,Naive (last month),355.0,347.0
+Tata Consultancy Services,2024-10,fold3,2025,Seasonal naive (same month last year),462.0,447.0
+Tata Consultancy Services,2024-11,fold3,2025,Seasonal naive (same month last year),351.0,381.0
+Tata Consultancy Services,2024-12,fold3,2025,Seasonal naive (same month last year),415.0,375.0
+Tata Consultancy Services,2025-01,fold3,2025,Seasonal naive (same month last year),386.0,642.0
+Tata Consultancy Services,2025-02,fold3,2025,Seasonal naive (same month last year),444.0,851.0
+Tata Consultancy Services,2025-03,fold3,2025,Seasonal naive (same month last year),493.0,1947.0
+Tata Consultancy Services,2025-04,fold3,2025,Seasonal naive (same month last year),712.0,560.0
+Tata Consultancy Services,2025-05,fold3,2025,Seasonal naive (same month last year),2440.0,1997.0
+Tata Consultancy Services,2025-06,fold3,2025,Seasonal naive (same month last year),1070.0,1084.0
+Tata Consultancy Services,2025-07,fold3,2025,Seasonal naive (same month last year),593.0,510.0
+Tata Consultancy Services,2025-08,fold3,2025,Seasonal naive (same month last year),347.0,454.0
+Tata Consultancy Services,2025-09,fold3,2025,Seasonal naive (same month last year),355.0,588.0
+Tata Consultancy Services,2024-10,fold3,2025,3-month moving average,462.0,517.3333333333334
+Tata Consultancy Services,2024-11,fold3,2025,3-month moving average,351.0,501.3333333333333
+Tata Consultancy Services,2024-12,fold3,2025,3-month moving average,415.0,467.0
+Tata Consultancy Services,2025-01,fold3,2025,3-month moving average,386.0,409.3333333333333
+Tata Consultancy Services,2025-02,fold3,2025,3-month moving average,444.0,384.0
+Tata Consultancy Services,2025-03,fold3,2025,3-month moving average,493.0,415.0
+Tata Consultancy Services,2025-04,fold3,2025,3-month moving average,712.0,441.0
+Tata Consultancy Services,2025-05,fold3,2025,3-month moving average,2440.0,549.6666666666666
+Tata Consultancy Services,2025-06,fold3,2025,3-month moving average,1070.0,1215.0
+Tata Consultancy Services,2025-07,fold3,2025,3-month moving average,593.0,1407.3333333333333
+Tata Consultancy Services,2025-08,fold3,2025,3-month moving average,347.0,1367.6666666666667
+Tata Consultancy Services,2025-09,fold3,2025,3-month moving average,355.0,670.0
+Tech Mahindra,2024-10,fold3,2025,Naive (last month),110.0,99.0
+Tech Mahindra,2024-11,fold3,2025,Naive (last month),61.0,110.0
+Tech Mahindra,2024-12,fold3,2025,Naive (last month),68.0,61.0
+Tech Mahindra,2025-01,fold3,2025,Naive (last month),59.0,68.0
+Tech Mahindra,2025-02,fold3,2025,Naive (last month),53.0,59.0
+Tech Mahindra,2025-03,fold3,2025,Naive (last month),69.0,53.0
+Tech Mahindra,2025-04,fold3,2025,Naive (last month),86.0,69.0
+Tech Mahindra,2025-05,fold3,2025,Naive (last month),90.0,86.0
+Tech Mahindra,2025-06,fold3,2025,Naive (last month),337.0,90.0
+Tech Mahindra,2025-07,fold3,2025,Naive (last month),78.0,337.0
+Tech Mahindra,2025-08,fold3,2025,Naive (last month),70.0,78.0
+Tech Mahindra,2025-09,fold3,2025,Naive (last month),69.0,70.0
+Tech Mahindra,2024-10,fold3,2025,Seasonal naive (same month last year),110.0,83.0
+Tech Mahindra,2024-11,fold3,2025,Seasonal naive (same month last year),61.0,49.0
+Tech Mahindra,2024-12,fold3,2025,Seasonal naive (same month last year),68.0,43.0
+Tech Mahindra,2025-01,fold3,2025,Seasonal naive (same month last year),59.0,55.0
+Tech Mahindra,2025-02,fold3,2025,Seasonal naive (same month last year),53.0,57.0
+Tech Mahindra,2025-03,fold3,2025,Seasonal naive (same month last year),69.0,78.0
+Tech Mahindra,2025-04,fold3,2025,Seasonal naive (same month last year),86.0,103.0
+Tech Mahindra,2025-05,fold3,2025,Seasonal naive (same month last year),90.0,405.0
+Tech Mahindra,2025-06,fold3,2025,Seasonal naive (same month last year),337.0,194.0
+Tech Mahindra,2025-07,fold3,2025,Seasonal naive (same month last year),78.0,75.0
+Tech Mahindra,2025-08,fold3,2025,Seasonal naive (same month last year),70.0,68.0
+Tech Mahindra,2025-09,fold3,2025,Seasonal naive (same month last year),69.0,99.0
+Tech Mahindra,2024-10,fold3,2025,3-month moving average,110.0,80.66666666666667
+Tech Mahindra,2024-11,fold3,2025,3-month moving average,61.0,92.33333333333331
+Tech Mahindra,2024-12,fold3,2025,3-month moving average,68.0,90.0
+Tech Mahindra,2025-01,fold3,2025,3-month moving average,59.0,79.66666666666667
+Tech Mahindra,2025-02,fold3,2025,3-month moving average,53.0,62.66666666666666
+Tech Mahindra,2025-03,fold3,2025,3-month moving average,69.0,60.0
+Tech Mahindra,2025-04,fold3,2025,3-month moving average,86.0,60.333333333333336
+Tech Mahindra,2025-05,fold3,2025,3-month moving average,90.0,69.33333333333333
+Tech Mahindra,2025-06,fold3,2025,3-month moving average,337.0,81.66666666666667
+Tech Mahindra,2025-07,fold3,2025,3-month moving average,78.0,171.0
+Tech Mahindra,2025-08,fold3,2025,3-month moving average,70.0,168.33333333333334
+Tech Mahindra,2025-09,fold3,2025,3-month moving average,69.0,161.66666666666666
+Wipro,2024-10,fold3,2025,Naive (last month),271.0,295.0
+Wipro,2024-11,fold3,2025,Naive (last month),200.0,271.0
+Wipro,2024-12,fold3,2025,Naive (last month),245.0,200.0
+Wipro,2025-01,fold3,2025,Naive (last month),265.0,245.0
+Wipro,2025-02,fold3,2025,Naive (last month),272.0,265.0
+Wipro,2025-03,fold3,2025,Naive (last month),278.0,272.0
+Wipro,2025-04,fold3,2025,Naive (last month),985.0,278.0
+Wipro,2025-05,fold3,2025,Naive (last month),1177.0,985.0
+Wipro,2025-06,fold3,2025,Naive (last month),408.0,1177.0
+Wipro,2025-07,fold3,2025,Naive (last month),400.0,408.0
+Wipro,2025-08,fold3,2025,Naive (last month),433.0,400.0
+Wipro,2025-09,fold3,2025,Naive (last month),319.0,433.0
+Wipro,2024-10,fold3,2025,Seasonal naive (same month last year),271.0,387.0
+Wipro,2024-11,fold3,2025,Seasonal naive (same month last year),200.0,423.0
+Wipro,2024-12,fold3,2025,Seasonal naive (same month last year),245.0,215.0
+Wipro,2025-01,fold3,2025,Seasonal naive (same month last year),265.0,191.0
+Wipro,2025-02,fold3,2025,Seasonal naive (same month last year),272.0,332.0
+Wipro,2025-03,fold3,2025,Seasonal naive (same month last year),278.0,320.0
+Wipro,2025-04,fold3,2025,Seasonal naive (same month last year),985.0,1244.0
+Wipro,2025-05,fold3,2025,Seasonal naive (same month last year),1177.0,640.0
+Wipro,2025-06,fold3,2025,Seasonal naive (same month last year),408.0,351.0
+Wipro,2025-07,fold3,2025,Seasonal naive (same month last year),400.0,359.0
+Wipro,2025-08,fold3,2025,Seasonal naive (same month last year),433.0,534.0
+Wipro,2025-09,fold3,2025,Seasonal naive (same month last year),319.0,295.0
+Wipro,2024-10,fold3,2025,3-month moving average,271.0,396.0
+Wipro,2024-11,fold3,2025,3-month moving average,200.0,366.6666666666667
+Wipro,2024-12,fold3,2025,3-month moving average,245.0,255.33333333333331
+Wipro,2025-01,fold3,2025,3-month moving average,265.0,238.66666666666663
+Wipro,2025-02,fold3,2025,3-month moving average,272.0,236.66666666666663
+Wipro,2025-03,fold3,2025,3-month moving average,278.0,260.6666666666667
+Wipro,2025-04,fold3,2025,3-month moving average,985.0,271.6666666666667
+Wipro,2025-05,fold3,2025,3-month moving average,1177.0,511.6666666666667
+Wipro,2025-06,fold3,2025,3-month moving average,408.0,813.3333333333334
+Wipro,2025-07,fold3,2025,3-month moving average,400.0,856.6666666666666
+Wipro,2025-08,fold3,2025,3-month moving average,433.0,661.6666666666666
+Wipro,2025-09,fold3,2025,3-month moving average,319.0,413.6666666666667

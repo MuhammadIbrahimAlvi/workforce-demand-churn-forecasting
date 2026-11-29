@@ -1,0 +1,11 @@
+Company,best_baseline,MAE,sMAPE,WAPE,MASE
+Infosys,Naive,1129.4167,56.3161,61.8375,0.2873
+Cognizant,Seasonal naive,229.9167,24.4099,24.3473,0.467
+Tata Consultancy Services,Seasonal naive,268.4167,31.8294,37.0958,0.5971
+Wipro,Naive,352.4444,44.8006,59.4806,0.5241
+Mastech Digital,Naive,73.8333,27.4179,29.9515,0.7208
+HCL America,Seasonal naive,104.6389,27.8571,40.522,0.1914
+Capgemini America,Seasonal naive,92.9167,38.5618,39.4062,0.5776
+Accenture,Seasonal naive,99.8333,33.2184,40.9524,0.6286
+Compunnel Software,Naive,21.5833,13.032,13.527,0.8118
+Tech Mahindra,Seasonal naive,41.1389,30.0961,40.3935,0.4949

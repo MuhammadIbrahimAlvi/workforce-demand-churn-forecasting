@@ -4,7 +4,7 @@
 
 This README is the project report. It is updated as the work progresses: methodology, process, results and challenges.
 
-> **Status:** data collection, cleaning, EDA and the modelling panels are done. Phase 1 (modelling panels and features) is done; modelling (Phases 2-9 in `PROJECT_PLAN.md`) has not started. Sections marked *(to be filled)* are completed as results arrive.
+> **Status:** data collection, cleaning, EDA and the modelling panels are done. Phases 1-2 (modelling panels and baselines) are done; learned models (Phases 3-9 in `PROJECT_PLAN.md`) have not started. Sections marked *(to be filled)* are completed as results arrive.
 
 ---
 
@@ -84,6 +84,11 @@ Modelling panels (Phase 1, `notebooks/01_build_panel.ipynb`):
 - Company series are lumpy (variation relative to the mean: Compunnel 0.2, Infosys 1.5, HCL America 2.8); about 38% of company-by-stack rows are zero, so Target A is judged on company totals.
 - Gap months (Oct 2025 to Jun 2026) are left out, never filled with zeros; 8 integrity and leakage tests pass (`tests/test_panels.py`).
 
+Baselines (Phase 2, `notebooks/02_baselines.ipynb`, walk-forward test years FY2023 to FY2025, one-step-ahead):
+- Naive (last month) is the best baseline on average: sMAPE 36.3%, MAE about 271 positions, 49% of months within 25%. Seasonal naive: 38.1% / 408. 3-month average: 41.8% / 295.
+- No single baseline wins everywhere: seasonal naive is best for 6 of the 10 companies, naive for 4; seasonal naive fails on burst filers (Infosys misses by about 2,750 positions a month).
+- Learned models in Phase 3 must beat the best baseline per company (`results/phase2/baseline_to_beat.csv`).
+
 Model results: *(to be filled)*
 
 ## 5. Challenges and how we handled them
@@ -109,8 +114,8 @@ data/processed/panels/ market_panel.csv, company_panel.csv (Phase 1)
 config.yaml          settings for the whole pipeline (top 10, folds, features)
 src/                 panel and feature code (panels.py)
 tests/               integrity and leakage tests
-notebooks/           00_eda.ipynb, 01_build_panel.ipynb
-results/             EDA_FINDINGS.md, raw_feature_profile.csv, eda/ and phase1/ charts
+notebooks/           00_eda.ipynb, 01_build_panel.ipynb, 02_baselines.ipynb
+results/             EDA_FINDINGS.md, raw_feature_profile.csv, eda/, phase1/, phase2/ (baseline scores, charts)
 PROJECT_PLAN.md      full plan, phases, decisions
 requirements.txt     Python dependencies
 ```

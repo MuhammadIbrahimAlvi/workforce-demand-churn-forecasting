@@ -1,0 +1,91 @@
+Company,fold,model,n,MAE,sMAPE,WAPE,MASE
+Accenture,fold1,Naive (last month),12,143.5,44.7921,58.1168,0.8889
+Accenture,fold1,Seasonal naive (same month last year),12,141.75,43.3784,57.408,0.8781
+Accenture,fold1,3-month moving average,12,132.2778,46.8233,53.5718,0.8194
+Capgemini America,fold1,Naive (last month),12,125.4167,35.5311,46.7827,0.7467
+Capgemini America,fold1,Seasonal naive (same month last year),12,118.75,39.1877,44.2959,0.707
+Capgemini America,fold1,3-month moving average,12,112.2222,36.0876,41.8609,0.6681
+Cognizant,fold1,Naive (last month),12,359.6667,31.4709,34.3193,0.6785
+Cognizant,fold1,Seasonal naive (same month last year),12,181.8333,15.5623,17.3505,0.343
+Cognizant,fold1,3-month moving average,12,324.25,29.1446,30.9399,0.6117
+Compunnel Software,fold1,Naive (last month),12,24.3333,14.2701,14.9132,0.8899
+Compunnel Software,fold1,Seasonal naive (same month last year),12,29.6667,17.2492,18.1818,1.085
+Compunnel Software,fold1,3-month moving average,12,26.1667,15.8691,16.0368,0.957
+HCL America,fold1,Naive (last month),12,97.3333,28.6456,34.2121,0.1369
+HCL America,fold1,Seasonal naive (same month last year),12,64.75,20.5103,22.7592,0.0911
+HCL America,fold1,3-month moving average,12,89.5278,27.5135,31.4685,0.1259
+Infosys,fold1,Naive (last month),12,1849.3333,64.8462,59.799,0.4124
+Infosys,fold1,Seasonal naive (same month last year),12,5204.0833,78.3305,168.2763,1.1605
+Infosys,fold1,3-month moving average,12,1985.5278,60.4261,64.2029,0.4428
+Mastech Digital,fold1,Naive (last month),12,84.5,28.7781,29.6491,0.7908
+Mastech Digital,fold1,Seasonal naive (same month last year),12,213.5,53.5399,74.9123,1.998
+Mastech Digital,fold1,3-month moving average,12,80.3333,27.0666,28.1871,0.7518
+Tata Consultancy Services,fold1,Naive (last month),12,194.3333,25.134,27.7058,0.3936
+Tata Consultancy Services,fold1,Seasonal naive (same month last year),12,284.0,33.9599,40.4895,0.5752
+Tata Consultancy Services,fold1,3-month moving average,12,229.5,30.3057,32.7195,0.4648
+Tech Mahindra,fold1,Naive (last month),12,50.1667,37.8719,48.1986,0.5523
+Tech Mahindra,fold1,Seasonal naive (same month last year),12,40.8333,35.8193,39.2314,0.4496
+Tech Mahindra,fold1,3-month moving average,12,48.4444,39.7739,46.5439,0.5334
+Wipro,fold1,Naive (last month),12,566.5833,55.6888,66.8666,0.8077
+Wipro,fold1,Seasonal naive (same month last year),12,399.3333,58.8978,47.1282,0.5692
+Wipro,fold1,3-month moving average,12,554.3333,57.7082,65.4209,0.7902
+Accenture,fold2,Naive (last month),12,154.0,41.0205,58.7599,0.9818
+Accenture,fold2,Seasonal naive (same month last year),12,75.0,29.1186,28.6169,0.4782
+Accenture,fold2,3-month moving average,12,150.8611,46.598,57.5623,0.9618
+Capgemini America,fold2,Naive (last month),12,145.25,58.1466,65.3054,0.9245
+Capgemini America,fold2,Seasonal naive (same month last year),12,85.8333,40.7054,38.5912,0.5463
+Capgemini America,fold2,3-month moving average,12,137.3056,59.7744,61.7335,0.874
+Cognizant,fold2,Naive (last month),12,396.4167,35.0485,43.6502,0.8147
+Cognizant,fold2,Seasonal naive (same month last year),12,332.5,37.7975,36.6122,0.6833
+Cognizant,fold2,3-month moving average,12,512.2778,51.6286,56.4079,1.0528
+Compunnel Software,fold2,Naive (last month),12,22.0833,14.9842,15.9159,0.831
+Compunnel Software,fold2,Seasonal naive (same month last year),12,26.5833,17.5046,19.1592,1.0003
+Compunnel Software,fold2,3-month moving average,12,22.9722,16.4422,16.5566,0.8644
+HCL America,fold2,Naive (last month),12,238.75,47.9496,78.2573,0.4307
+HCL America,fold2,Seasonal naive (same month last year),12,106.75,27.4689,34.9904,0.1926
+HCL America,fold2,3-month moving average,12,215.8333,50.8633,70.7457,0.3894
+Infosys,fold2,Naive (last month),12,670.0833,49.1435,52.2754,0.1758
+Infosys,fold2,Seasonal naive (same month last year),12,1855.9167,86.617,144.7861,0.4869
+Infosys,fold2,3-month moving average,12,1103.25,70.2952,86.0681,0.2894
+Mastech Digital,fold2,Naive (last month),12,85.0,28.7775,34.2052,0.8403
+Mastech Digital,fold2,Seasonal naive (same month last year),12,128.5,46.1474,51.7103,1.2704
+Mastech Digital,fold2,3-month moving average,12,99.0,34.852,39.839,0.9788
+Tata Consultancy Services,fold2,Naive (last month),12,528.25,50.3091,64.4469,1.2659
+Tata Consultancy Services,fold2,Seasonal naive (same month last year),12,251.75,29.0436,30.7137,0.6033
+Tata Consultancy Services,fold2,3-month moving average,12,469.9444,51.0205,57.3336,1.1262
+Tech Mahindra,fold2,Naive (last month),12,75.0,46.9944,68.7548,0.9323
+Tech Mahindra,fold2,Seasonal naive (same month last year),12,33.3333,24.2162,30.5577,0.4144
+Tech Mahindra,fold2,3-month moving average,12,77.1944,57.3409,70.7665,0.9596
+Wipro,fold2,Naive (last month),12,324.4167,50.508,73.5778,0.4863
+Wipro,fold2,Seasonal naive (same month last year),12,436.0833,56.4884,98.9038,0.6537
+Wipro,fold2,3-month moving average,12,332.1389,58.6327,75.3292,0.4979
+Accenture,fold3,Naive (last month),12,66.4167,28.5253,29.5623,0.425
+Accenture,fold3,Seasonal naive (same month last year),12,82.75,27.1582,36.8323,0.5295
+Accenture,fold3,3-month moving average,12,91.9167,36.6072,40.9125,0.5882
+Capgemini America,fold3,Naive (last month),12,63.8333,27.6037,30.4089,0.4126
+Capgemini America,fold3,Seasonal naive (same month last year),12,74.1667,35.7922,35.3315,0.4794
+Capgemini America,fold3,3-month moving average,12,80.2778,34.5073,38.2427,0.5189
+Cognizant,fold3,Naive (last month),12,231.1667,24.2196,25.1428,0.4937
+Cognizant,fold3,Seasonal naive (same month last year),12,175.4167,19.87,19.0791,0.3746
+Cognizant,fold3,3-month moving average,12,344.5,33.4835,37.4694,0.7357
+Compunnel Software,fold3,Naive (last month),12,18.3333,9.8417,9.7518,0.7144
+Compunnel Software,fold3,Seasonal naive (same month last year),12,49.25,29.9669,26.1968,1.9193
+Compunnel Software,fold3,3-month moving average,12,21.0,11.3766,11.1702,0.8184
+HCL America,fold3,Naive (last month),12,92.1667,31.3511,41.2995,0.188
+HCL America,fold3,Seasonal naive (same month last year),12,142.4167,35.5921,63.8163,0.2906
+HCL America,fold3,3-month moving average,12,129.7222,49.0872,58.128,0.2647
+Infosys,fold3,Naive (last month),12,868.8333,54.9585,73.4381,0.2738
+Infosys,fold3,Seasonal naive (same month last year),12,1198.0833,85.9991,101.2679,0.3776
+Infosys,fold3,3-month moving average,12,719.7778,53.8405,60.8391,0.2269
+Mastech Digital,fold3,Naive (last month),12,52.0,24.6982,26.0,0.5313
+Mastech Digital,fold3,Seasonal naive (same month last year),12,63.5,26.4469,31.75,0.6489
+Mastech Digital,fold3,3-month moving average,12,56.8333,27.5506,28.4167,0.5807
+Tata Consultancy Services,fold3,Naive (last month),12,373.75,36.3112,55.59,0.8497
+Tata Consultancy Services,fold3,Seasonal naive (same month last year),12,269.5,32.4848,40.0843,0.6127
+Tata Consultancy Services,fold3,3-month moving average,12,406.2778,45.3333,60.428,0.9236
+Tech Mahindra,fold3,Naive (last month),12,52.8333,34.0872,55.1304,0.6659
+Tech Mahindra,fold3,Seasonal naive (same month last year),12,49.25,30.2529,51.3913,0.6208
+Tech Mahindra,fold3,3-month moving average,12,58.9722,48.3768,61.5362,0.7433
+Wipro,fold3,Naive (last month),12,166.3333,28.205,37.9973,0.2784
+Wipro,fold3,Seasonal naive (same month last year),12,130.3333,26.9283,29.7735,0.2182
+Wipro,fold3,3-month moving average,12,245.4167,44.1852,56.0632,0.4108
