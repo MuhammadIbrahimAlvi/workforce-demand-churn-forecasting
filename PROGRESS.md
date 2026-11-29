@@ -17,7 +17,10 @@ Read this first, then `PROJECT_PLAN.md` (v3) and `README.md`.
 | Phase 1: panels and features (`config.yaml`, `src/panels.py`, `notebooks/01_build_panel.ipynb`, `tests/test_panels.py`) | Done 2026-11-29: `data/processed/panels/`, 8 tests pass |
 | Phase 2: baselines (`src/evaluate.py`, `notebooks/02_baselines.ipynb`, `results/phase2/`) | Done 2026-11-29: naive, seasonal naive, 3-month average on 3 walk-forward folds; best baseline sMAPE 36% |
 | Phases 3-4: learned models and walk-forward validation (`src/models.py`, `notebooks/03_models_walkforward.ipynb`, `results/phase3/`) | Done 2026-11-29: Ridge, Lasso, Gradient Boosting, ETS, SARIMA and an average, next-month and yearly-planning tasks, 3 folds. Ridge and the average of four beat all baselines |
-| **Phases 5-9** (2026 stress test, joint targets incl. Target B, dashboard, README, submission) | **Not started** |
+| Phase 5: 2026 stress test (`src/stress.py`, `notebooks/04_stress_test.ipynb`, `results/phase5/`) | Done 2026-11-29: Jul-Sep 2026 is 56% below Jul-Sep 2025; Ridge over-forecasts by 97%; two scenarios (22k to 44k for FY2026) |
+| Phase 6: joint targets (`src/targetb.py`, `split.py`, `churn.py`, `run_phase6.py`, `notebooks/05_joint_targets.ipynb`, `results/phase6/`) | Done 2026-11-29: Target B (27 labels), company-by-stack split, churn proxy, hire/hold/reskill rule table; 7 tests |
+| Phase 7: optional revenue (`src/revenue.py`, `data/external/revenue_annual.csv`, `notebooks/06_revenue.ipynb`, `results/phase7/`) | Done 2026-11-29: no gain from revenue (8 companies); not used in the final model |
+| **Phases 8-9** (dashboard, final README, submission) | **Not started** |
 | GitHub repo | Not created or pushed yet (team lead creates it; repo name: `workforce-demand-churn-forecasting`) |
 | Contribution documents (one per member, named by roll number) | Not written |
 
@@ -54,15 +57,16 @@ Read this first, then `PROJECT_PLAN.md` (v3) and `README.md`.
 2. ~~Phase 1: panels and features~~ Done (see `notebooks/01_build_panel.ipynb`). Panels: `data/processed/panels/market_panel.csv`, `company_panel.csv`. Settings in `config.yaml`.
 3. ~~Phase 2: baselines~~ Done. Bar to beat per company: `results/phase2/baseline_to_beat.csv`.
 4. ~~Phases 3-4: learned models and walk-forward validation~~ Done (`python -m src.run_models`, results in `results/phase3/`). Plan numbering: Phase 5 = 2026 stress test, Phase 6 = joint targets (Target A by stack group, Target B rising/declining stacks), Phase 7 = optional revenue, Phase 8 = dashboard, Phase 9 = final README and submission.
-   **Phase 5 next:** train on FY2020-FY2025, forecast Jul-Sep 2026 per company, compare with Jul-Sep 2025, add prediction intervals and two scenarios.
-5. Later: optional revenue (Phase 7), stakeholder dashboard (Phase 8), final README and submission (Phase 9).
-6. Fill the README "Key results" and "Challenges" tables as results arrive.
+5. ~~Phases 5-7: stress test, joint targets, revenue~~ Done (`python -m src.run_stress`, `python -m src.run_phase6`; revenue test runs inside `notebooks/06_revenue.ipynb`).
+   **Phase 8 next:** Streamlit dashboard (company forecast with intervals, stack calls, risk list).
+6. Later: stakeholder dashboard (Phase 8), final README and submission (Phase 9), contribution documents.
+7. Fill the README "Key results" and "Challenges" tables as results arrive.
 
 ## 6. Open decisions (need an answer from the team or advisor)
-- Revenue: add or skip (Phase 7)? If added, Compunnel needs a swap.
+- Revenue: tested, no gain (Phase 7); keep it out? (Compunnel and TCS have no usable series.)
 - Add earlier years (FY2018-19)?
 - How to group small stacks (`Dev-other`)?
-- Threshold for Declining (plan says +/-10%).
+- Threshold for Declining (plan says +/-10%); Phase 6 shows the best model changes with +-5% / +-15%.
 - Dashboard tool (Streamlit recommended).
 - Proposal items not yet in the plan: survival analysis (discrete-time hazard), MASE/WAPE/AUC/C-index, deep models (LSTM/DeepAR/PatchTST/TFT), layoffs data, organisation client data/bench. Which of these to add?
 

@@ -1,0 +1,271 @@
+Company,Month,h,model,yhat,lo,hi,actual,inside_80
+Infosys,2026-07,10,Naive,2973.0,1269.786,4534.358,162.0,False
+Infosys,2026-07,10,Seasonal naive,866.0,477.195,1544.041,162.0,False
+Infosys,2026-07,10,3-month average,1679.0,892.941,2640.939,162.0,False
+Infosys,2026-08,11,Naive,2973.0,1269.786,4534.358,264.0,False
+Infosys,2026-08,11,Seasonal naive,1198.0,660.31,2135.683,264.0,False
+Infosys,2026-08,11,3-month average,1679.0,892.941,2640.939,264.0,False
+Infosys,2026-09,12,Naive,2973.0,1269.786,4534.358,289.0,False
+Infosys,2026-09,12,Seasonal naive,2973.0,1639.314,5298.829,289.0,False
+Infosys,2026-09,12,3-month average,1679.0,892.941,2640.939,289.0,False
+Cognizant,2026-07,10,Naive,675.0,287.854,1029.902,556.0,True
+Cognizant,2026-07,10,Seasonal naive,961.0,529.593,1713.336,556.0,True
+Cognizant,2026-07,10,3-month average,809.333,430.185,1273.316,556.0,True
+Cognizant,2026-08,11,Naive,675.0,287.854,1029.902,363.0,True
+Cognizant,2026-08,11,Seasonal naive,792.0,436.38,1412.169,363.0,False
+Cognizant,2026-08,11,3-month average,809.333,430.185,1273.316,363.0,False
+Cognizant,2026-09,12,Naive,675.0,287.854,1029.902,332.0,True
+Cognizant,2026-09,12,Seasonal naive,675.0,371.849,1203.669,332.0,False
+Cognizant,2026-09,12,3-month average,809.333,430.185,1273.316,332.0,False
+Tata Consultancy Services,2026-07,10,Naive,355.0,151.118,541.901,480.0,True
+Tata Consultancy Services,2026-07,10,Seasonal naive,593.0,326.622,1057.54,480.0,True
+Tata Consultancy Services,2026-07,10,3-month average,431.667,229.225,679.404,480.0,True
+Tata Consultancy Services,2026-08,11,Naive,355.0,151.118,541.901,342.0,True
+Tata Consultancy Services,2026-08,11,Seasonal naive,347.0,190.94,619.155,342.0,True
+Tata Consultancy Services,2026-08,11,3-month average,431.667,229.225,679.404,342.0,True
+Tata Consultancy Services,2026-09,12,Naive,355.0,151.118,541.901,271.0,True
+Tata Consultancy Services,2026-09,12,Seasonal naive,355.0,195.352,633.411,271.0,True
+Tata Consultancy Services,2026-09,12,3-month average,431.667,229.225,679.404,271.0,True
+Wipro,2026-07,10,Naive,319.0,135.736,487.001,123.0,False
+Wipro,2026-07,10,Seasonal naive,400.0,220.172,713.604,123.0,False
+Wipro,2026-07,10,3-month average,384.0,203.862,604.444,123.0,False
+Wipro,2026-08,11,Naive,319.0,135.736,487.001,100.0,False
+Wipro,2026-08,11,Seasonal naive,433.0,238.373,772.411,100.0,False
+Wipro,2026-08,11,3-month average,384.0,203.862,604.444,100.0,False
+Wipro,2026-09,12,Naive,319.0,135.736,487.001,90.0,False
+Wipro,2026-09,12,Seasonal naive,319.0,175.496,569.257,90.0,False
+Wipro,2026-09,12,3-month average,384.0,203.862,604.444,90.0,False
+Mastech Digital,2026-07,10,Naive,132.0,55.831,201.825,120.0,True
+Mastech Digital,2026-07,10,Seasonal naive,204.0,112.068,364.321,120.0,True
+Mastech Digital,2026-07,10,3-month average,146.0,77.22,230.17,120.0,True
+Mastech Digital,2026-08,11,Naive,132.0,55.831,201.825,60.0,True
+Mastech Digital,2026-08,11,Seasonal naive,102.0,55.81,182.552,60.0,True
+Mastech Digital,2026-08,11,3-month average,146.0,77.22,230.17,60.0,False
+Mastech Digital,2026-09,12,Naive,132.0,55.831,201.825,60.0,True
+Mastech Digital,2026-09,12,Seasonal naive,132.0,72.356,236.013,60.0,False
+Mastech Digital,2026-09,12,3-month average,146.0,77.22,230.17,60.0,False
+HCL America,2026-07,10,Naive,200.0,84.887,305.526,186.0,True
+HCL America,2026-07,10,Seasonal naive,180.0,98.831,321.552,186.0,True
+HCL America,2026-07,10,3-month average,194.333,102.938,306.178,186.0,True
+HCL America,2026-08,11,Naive,200.0,84.887,305.526,156.0,True
+HCL America,2026-08,11,Seasonal naive,203.0,111.517,362.539,156.0,True
+HCL America,2026-08,11,3-month average,194.333,102.938,306.178,156.0,True
+HCL America,2026-09,12,Naive,200.0,84.887,305.526,115.0,True
+HCL America,2026-09,12,Seasonal naive,200.0,109.862,357.193,115.0,True
+HCL America,2026-09,12,3-month average,194.333,102.938,306.178,115.0,True
+Capgemini America,2026-07,10,Naive,209.0,88.733,319.251,113.0,True
+Capgemini America,2026-07,10,Seasonal naive,169.0,92.764,301.949,113.0,True
+Capgemini America,2026-07,10,3-month average,187.667,99.391,295.694,113.0,True
+Capgemini America,2026-08,11,Naive,209.0,88.733,319.251,131.0,True
+Capgemini America,2026-08,11,Seasonal naive,185.0,101.589,330.462,131.0,True
+Capgemini America,2026-08,11,3-month average,187.667,99.391,295.694,131.0,True
+Capgemini America,2026-09,12,Naive,209.0,88.733,319.251,134.0,True
+Capgemini America,2026-09,12,Seasonal naive,209.0,114.826,373.231,134.0,True
+Capgemini America,2026-09,12,3-month average,187.667,99.391,295.694,134.0,True
+Accenture,2026-07,10,Naive,171.0,72.495,261.3,215.0,True
+Accenture,2026-07,10,Seasonal naive,218.0,119.79,389.27,215.0,True
+Accenture,2026-07,10,3-month average,181.0,95.844,285.21,215.0,True
+Accenture,2026-08,11,Naive,171.0,72.495,261.3,159.0,True
+Accenture,2026-08,11,Seasonal naive,154.0,84.49,275.218,159.0,True
+Accenture,2026-08,11,3-month average,181.0,95.844,285.21,159.0,True
+Accenture,2026-09,12,Naive,171.0,72.495,261.3,157.0,True
+Accenture,2026-09,12,Seasonal naive,171.0,93.867,305.513,157.0,True
+Accenture,2026-09,12,3-month average,181.0,95.844,285.21,157.0,True
+Compunnel Software,2026-07,10,Naive,234.0,99.415,357.376,216.0,True
+Compunnel Software,2026-07,10,Seasonal naive,198.0,108.759,353.629,216.0,True
+Compunnel Software,2026-07,10,3-month average,212.667,112.694,335.008,216.0,True
+Compunnel Software,2026-08,11,Naive,234.0,99.415,357.376,193.0,True
+Compunnel Software,2026-08,11,Seasonal naive,206.0,113.171,367.885,193.0,True
+Compunnel Software,2026-08,11,3-month average,212.667,112.694,335.008,193.0,True
+Compunnel Software,2026-09,12,Naive,234.0,99.415,357.376,209.0,True
+Compunnel Software,2026-09,12,Seasonal naive,234.0,128.615,417.783,209.0,True
+Compunnel Software,2026-09,12,3-month average,212.667,112.694,335.008,209.0,True
+Tech Mahindra,2026-07,10,Naive,69.0,28.911,105.75,49.0,True
+Tech Mahindra,2026-07,10,Seasonal naive,78.0,42.573,139.782,49.0,True
+Tech Mahindra,2026-07,10,3-month average,72.333,38.021,114.323,49.0,True
+Tech Mahindra,2026-08,11,Naive,69.0,28.911,105.75,41.0,True
+Tech Mahindra,2026-08,11,Seasonal naive,70.0,38.16,125.526,41.0,True
+Tech Mahindra,2026-08,11,3-month average,72.333,38.021,114.323,41.0,True
+Tech Mahindra,2026-09,12,Naive,69.0,28.911,105.75,44.0,True
+Tech Mahindra,2026-09,12,Seasonal naive,69.0,37.609,123.744,44.0,True
+Tech Mahindra,2026-09,12,3-month average,72.333,38.021,114.323,44.0,True
+Infosys,2026-07,10,Ridge,1073.187,591.848,1767.515,162.0,False
+Cognizant,2026-07,10,Ridge,920.255,507.444,1515.731,556.0,True
+Tata Consultancy Services,2026-07,10,Ridge,636.136,350.638,1047.965,480.0,True
+Wipro,2026-07,10,Ridge,391.182,215.447,644.679,123.0,False
+Mastech Digital,2026-07,10,Ridge,221.942,122.042,366.046,120.0,False
+HCL America,2026-07,10,Ridge,221.865,122.0,365.919,186.0,True
+Capgemini America,2026-07,10,Ridge,218.739,120.275,360.772,113.0,False
+Accenture,2026-07,10,Ridge,228.322,125.563,376.549,215.0,True
+Compunnel Software,2026-07,10,Ridge,225.622,124.074,372.106,216.0,True
+Tech Mahindra,2026-07,10,Ridge,95.766,52.405,158.312,49.0,False
+Infosys,2026-08,11,Ridge,1039.531,573.273,1712.104,264.0,False
+Cognizant,2026-08,11,Ridge,785.437,433.038,1293.771,363.0,False
+Tata Consultancy Services,2026-08,11,Ridge,511.737,281.982,843.158,342.0,True
+Wipro,2026-08,11,Ridge,352.707,194.212,581.334,100.0,False
+Mastech Digital,2026-08,11,Ridge,172.708,94.87,284.989,60.0,False
+HCL America,2026-08,11,Ridge,190.95,104.938,315.021,156.0,True
+Capgemini America,2026-08,11,Ridge,199.812,109.829,329.611,131.0,True
+Accenture,2026-08,11,Ridge,190.641,104.767,314.513,159.0,True
+Compunnel Software,2026-08,11,Ridge,203.95,112.113,336.425,193.0,True
+Tech Mahindra,2026-08,11,Ridge,83.216,45.479,137.652,41.0,False
+Infosys,2026-09,12,Ridge,1004.096,553.717,1653.765,289.0,False
+Cognizant,2026-09,12,Ridge,663.739,365.872,1093.41,332.0,False
+Tata Consultancy Services,2026-09,12,Ridge,447.627,246.599,737.609,271.0,True
+Wipro,2026-09,12,Ridge,286.724,157.796,472.702,90.0,False
+Mastech Digital,2026-09,12,Ridge,155.915,85.602,257.341,60.0,False
+HCL America,2026-09,12,Ridge,166.274,91.319,274.397,115.0,True
+Capgemini America,2026-09,12,Ridge,177.739,97.647,293.272,134.0,True
+Accenture,2026-09,12,Ridge,168.794,92.71,278.544,157.0,True
+Compunnel Software,2026-09,12,Ridge,179.793,98.78,296.653,209.0,True
+Tech Mahindra,2026-09,12,Ridge,72.158,39.376,119.446,44.0,True
+Infosys,2026-07,10,Lasso,948.635,480.465,1510.664,162.0,False
+Cognizant,2026-07,10,Lasso,864.661,437.891,1376.991,556.0,True
+Tata Consultancy Services,2026-07,10,Lasso,569.686,288.338,907.44,480.0,True
+Wipro,2026-07,10,Lasso,376.834,190.562,600.451,123.0,False
+Mastech Digital,2026-07,10,Lasso,206.923,104.417,329.98,120.0,True
+HCL America,2026-07,10,Lasso,223.878,113.013,356.97,186.0,True
+Capgemini America,2026-07,10,Lasso,214.926,108.475,342.72,113.0,True
+Accenture,2026-07,10,Lasso,227.202,114.699,362.261,215.0,True
+Compunnel Software,2026-07,10,Lasso,216.03,109.034,344.476,216.0,True
+Tech Mahindra,2026-07,10,Lasso,94.029,47.18,150.271,49.0,True
+Infosys,2026-08,11,Lasso,945.607,478.93,1505.845,264.0,False
+Cognizant,2026-08,11,Lasso,749.177,379.34,1193.16,363.0,False
+Tata Consultancy Services,2026-08,11,Lasso,468.356,236.964,746.139,342.0,True
+Wipro,2026-08,11,Lasso,335.001,169.353,533.859,100.0,False
+Mastech Digital,2026-08,11,Lasso,167.366,84.362,267.012,60.0,False
+HCL America,2026-08,11,Lasso,194.154,97.943,309.654,156.0,True
+Capgemini America,2026-08,11,Lasso,195.573,98.663,311.912,131.0,True
+Accenture,2026-08,11,Lasso,192.982,97.349,307.789,159.0,True
+Compunnel Software,2026-08,11,Lasso,199.595,100.702,318.315,193.0,True
+Tech Mahindra,2026-08,11,Lasso,82.14,41.152,131.345,41.0,False
+Infosys,2026-09,12,Lasso,866.792,438.971,1380.384,289.0,False
+Cognizant,2026-09,12,Lasso,640.127,324.052,1019.571,332.0,True
+Tata Consultancy Services,2026-09,12,Lasso,412.902,208.849,657.865,271.0,True
+Wipro,2026-09,12,Lasso,277.467,140.183,442.274,90.0,False
+Mastech Digital,2026-09,12,Lasso,150.784,75.954,240.615,60.0,False
+HCL America,2026-09,12,Lasso,169.919,85.656,271.075,115.0,True
+Capgemini America,2026-09,12,Lasso,172.339,86.883,274.928,134.0,True
+Accenture,2026-09,12,Lasso,170.007,85.7,271.215,157.0,True
+Compunnel Software,2026-09,12,Lasso,173.98,87.715,277.54,209.0,True
+Tech Mahindra,2026-09,12,Lasso,71.477,35.746,114.371,44.0,True
+Infosys,2026-07,10,Gradient Boosting,1656.712,870.43,2887.683,162.0,False
+Cognizant,2026-07,10,Gradient Boosting,908.932,477.335,1584.622,556.0,True
+Tata Consultancy Services,2026-07,10,Gradient Boosting,566.524,297.337,987.952,480.0,True
+Wipro,2026-07,10,Gradient Boosting,326.953,171.399,570.481,123.0,False
+Mastech Digital,2026-07,10,Gradient Boosting,195.303,102.193,341.071,120.0,True
+HCL America,2026-07,10,Gradient Boosting,214.021,112.033,373.689,186.0,True
+Capgemini America,2026-07,10,Gradient Boosting,196.396,102.768,342.977,113.0,True
+Accenture,2026-07,10,Gradient Boosting,203.44,106.471,355.252,215.0,True
+Compunnel Software,2026-07,10,Gradient Boosting,199.48,104.389,348.351,216.0,True
+Tech Mahindra,2026-07,10,Gradient Boosting,90.155,46.918,157.844,49.0,True
+Infosys,2026-08,11,Gradient Boosting,1725.945,906.824,3008.327,264.0,False
+Cognizant,2026-08,11,Gradient Boosting,738.278,387.625,1287.245,363.0,False
+Tata Consultancy Services,2026-08,11,Gradient Boosting,428.778,224.926,747.919,342.0,True
+Wipro,2026-08,11,Gradient Boosting,312.5,163.801,545.296,100.0,False
+Mastech Digital,2026-08,11,Gradient Boosting,166.427,87.013,290.754,60.0,False
+HCL America,2026-08,11,Gradient Boosting,193.27,101.124,337.529,156.0,True
+Capgemini America,2026-08,11,Gradient Boosting,190.745,99.797,333.13,131.0,True
+Accenture,2026-08,11,Gradient Boosting,186.438,97.533,325.624,159.0,True
+Compunnel Software,2026-08,11,Gradient Boosting,191.447,100.166,334.352,193.0,True
+Tech Mahindra,2026-08,11,Gradient Boosting,84.703,44.052,148.344,41.0,False
+Infosys,2026-09,12,Gradient Boosting,1771.602,930.825,3087.887,289.0,False
+Cognizant,2026-09,12,Gradient Boosting,722.943,379.564,1260.523,332.0,False
+Tata Consultancy Services,2026-09,12,Gradient Boosting,387.256,203.099,675.565,271.0,True
+Wipro,2026-09,12,Gradient Boosting,269.319,141.102,470.05,90.0,False
+Mastech Digital,2026-09,12,Gradient Boosting,195.193,102.135,340.881,60.0,False
+HCL America,2026-09,12,Gradient Boosting,204.192,106.866,356.562,115.0,True
+Capgemini America,2026-09,12,Gradient Boosting,206.633,108.149,360.816,134.0,True
+Accenture,2026-09,12,Gradient Boosting,194.177,101.601,339.11,157.0,True
+Compunnel Software,2026-09,12,Gradient Boosting,201.365,105.379,351.635,209.0,True
+Tech Mahindra,2026-09,12,Gradient Boosting,88.286,45.936,154.588,44.0,False
+Infosys,2026-07,10,ETS,627.568,257.443,903.954,162.0,False
+Infosys,2026-08,11,ETS,1192.527,489.733,1717.329,264.0,False
+Infosys,2026-09,12,ETS,1400.057,575.061,2016.112,289.0,False
+Cognizant,2026-07,10,ETS,995.483,408.716,1433.643,556.0,True
+Cognizant,2026-08,11,ETS,1050.203,431.215,1512.424,363.0,False
+Cognizant,2026-09,12,ETS,1112.073,456.653,1601.499,332.0,False
+Tata Consultancy Services,2026-07,10,ETS,406.49,166.544,585.666,480.0,True
+Tata Consultancy Services,2026-08,11,ETS,331.532,135.724,477.748,342.0,True
+Tata Consultancy Services,2026-09,12,ETS,468.433,192.013,674.846,271.0,True
+Wipro,2026-07,10,ETS,407.381,166.911,586.949,123.0,False
+Wipro,2026-08,11,ETS,558.754,229.149,804.881,100.0,False
+Wipro,2026-09,12,ETS,575.297,235.951,828.699,90.0,False
+Mastech Digital,2026-07,10,ETS,127.29,51.748,183.7,120.0,True
+Mastech Digital,2026-08,11,ETS,126.923,51.597,183.172,60.0,True
+Mastech Digital,2026-09,12,ETS,120.988,49.157,174.627,60.0,True
+HCL America,2026-07,10,ETS,348.875,142.855,502.717,186.0,True
+HCL America,2026-08,11,ETS,197.64,80.673,284.983,156.0,True
+HCL America,2026-09,12,ETS,230.059,94.003,331.658,115.0,True
+Capgemini America,2026-07,10,ETS,156.645,63.818,225.963,113.0,True
+Capgemini America,2026-08,11,ETS,208.013,84.938,299.918,131.0,True
+Capgemini America,2026-09,12,ETS,203.697,83.164,293.704,134.0,True
+Accenture,2026-07,10,ETS,187.553,76.526,270.461,215.0,True
+Accenture,2026-08,11,ETS,232.011,94.805,334.467,159.0,True
+Accenture,2026-09,12,ETS,216.83,88.564,312.612,157.0,True
+Compunnel Software,2026-07,10,ETS,226.023,92.343,325.847,216.0,True
+Compunnel Software,2026-08,11,ETS,215.013,87.816,309.996,193.0,True
+Compunnel Software,2026-09,12,ETS,212.865,86.933,306.903,209.0,True
+Tech Mahindra,2026-07,10,ETS,72.365,29.165,104.624,49.0,True
+Tech Mahindra,2026-08,11,ETS,70.342,28.333,101.712,41.0,True
+Tech Mahindra,2026-09,12,ETS,97.068,39.322,140.189,44.0,True
+Infosys,2026-07,10,SARIMA,1570.444,813.26,1945.664,162.0,False
+Infosys,2026-08,11,SARIMA,1655.934,857.557,2051.566,264.0,False
+Infosys,2026-09,12,SARIMA,1921.621,995.226,2380.693,289.0,False
+Cognizant,2026-07,10,SARIMA,1054.594,545.967,1306.642,556.0,True
+Cognizant,2026-08,11,SARIMA,1000.234,517.8,1239.302,363.0,False
+Cognizant,2026-09,12,SARIMA,957.263,495.534,1186.072,332.0,False
+Tata Consultancy Services,2026-07,10,SARIMA,664.952,344.07,823.964,480.0,True
+Tata Consultancy Services,2026-08,11,SARIMA,586.47,303.403,726.742,342.0,True
+Tata Consultancy Services,2026-09,12,SARIMA,589.76,305.108,730.818,271.0,False
+Wipro,2026-07,10,SARIMA,424.944,219.707,526.649,123.0,False
+Wipro,2026-08,11,SARIMA,434.072,224.437,537.956,100.0,False
+Wipro,2026-09,12,SARIMA,399.94,206.751,495.674,90.0,False
+Mastech Digital,2026-07,10,SARIMA,295.18,152.469,365.9,120.0,False
+Mastech Digital,2026-08,11,SARIMA,260.555,134.527,323.008,60.0,False
+Mastech Digital,2026-09,12,SARIMA,278.638,143.897,345.408,60.0,False
+HCL America,2026-07,10,SARIMA,245.722,126.841,304.632,186.0,True
+HCL America,2026-08,11,SARIMA,251.92,130.053,312.311,156.0,True
+HCL America,2026-09,12,SARIMA,251.144,129.651,311.35,115.0,False
+Capgemini America,2026-07,10,SARIMA,220.43,113.736,273.301,113.0,False
+Capgemini America,2026-08,11,SARIMA,228.341,117.835,283.101,131.0,True
+Capgemini America,2026-09,12,SARIMA,239.451,123.592,296.865,134.0,True
+Accenture,2026-07,10,SARIMA,245.8,126.882,304.729,215.0,True
+Accenture,2026-08,11,SARIMA,219.714,113.365,272.415,159.0,True
+Accenture,2026-09,12,SARIMA,227.265,117.278,281.768,157.0,True
+Compunnel Software,2026-07,10,SARIMA,200.433,103.374,248.529,216.0,True
+Compunnel Software,2026-08,11,SARIMA,207.771,107.177,257.62,193.0,True
+Compunnel Software,2026-09,12,SARIMA,235.385,121.485,291.827,209.0,True
+Tech Mahindra,2026-07,10,SARIMA,90.324,46.321,112.13,49.0,True
+Tech Mahindra,2026-08,11,SARIMA,84.8,43.458,105.287,41.0,False
+Tech Mahindra,2026-09,12,SARIMA,84.092,43.091,104.41,44.0,True
+Accenture,2026-07,10,"Average of Ridge, GBM, ETS, SARIMA",215.121,111.977,306.655,215.0,True
+Accenture,2026-08,11,"Average of Ridge, GBM, ETS, SARIMA",206.318,107.375,294.125,159.0,True
+Accenture,2026-09,12,"Average of Ridge, GBM, ETS, SARIMA",200.478,104.322,285.81,157.0,True
+Capgemini America,2026-07,10,"Average of Ridge, GBM, ETS, SARIMA",196.261,102.117,279.807,113.0,True
+Capgemini America,2026-08,11,"Average of Ridge, GBM, ETS, SARIMA",206.273,107.351,294.059,131.0,True
+Capgemini America,2026-09,12,"Average of Ridge, GBM, ETS, SARIMA",205.735,107.07,293.294,134.0,True
+Cognizant,2026-07,10,"Average of Ridge, GBM, ETS, SARIMA",968.034,505.559,1378.451,556.0,True
+Cognizant,2026-08,11,"Average of Ridge, GBM, ETS, SARIMA",883.45,461.344,1258.044,363.0,False
+Cognizant,2026-09,12,"Average of Ridge, GBM, ETS, SARIMA",845.43,441.468,1203.92,332.0,False
+Compunnel Software,2026-07,10,"Average of Ridge, GBM, ETS, SARIMA",212.498,110.605,302.921,216.0,True
+Compunnel Software,2026-08,11,"Average of Ridge, GBM, ETS, SARIMA",204.365,106.354,291.344,193.0,True
+Compunnel Software,2026-09,12,"Average of Ridge, GBM, ETS, SARIMA",206.381,107.408,294.213,209.0,True
+HCL America,2026-07,10,"Average of Ridge, GBM, ETS, SARIMA",252.606,131.572,360.017,186.0,True
+HCL America,2026-08,11,"Average of Ridge, GBM, ETS, SARIMA",207.047,107.756,295.161,156.0,True
+HCL America,2026-09,12,"Average of Ridge, GBM, ETS, SARIMA",210.466,109.543,300.029,115.0,True
+Infosys,2026-07,10,"Average of Ridge, GBM, ETS, SARIMA",1150.622,601.007,1638.371,162.0,False
+Infosys,2026-08,11,"Average of Ridge, GBM, ETS, SARIMA",1371.991,716.726,1953.497,264.0,False
+Infosys,2026-09,12,"Average of Ridge, GBM, ETS, SARIMA",1479.103,772.719,2105.975,289.0,False
+Mastech Digital,2026-07,10,"Average of Ridge, GBM, ETS, SARIMA",200.937,104.562,286.464,120.0,True
+Mastech Digital,2026-08,11,"Average of Ridge, GBM, ETS, SARIMA",175.62,91.328,250.424,60.0,False
+Mastech Digital,2026-09,12,"Average of Ridge, GBM, ETS, SARIMA",179.018,93.104,255.261,60.0,False
+Tata Consultancy Services,2026-07,10,"Average of Ridge, GBM, ETS, SARIMA",558.686,291.574,795.73,480.0,True
+Tata Consultancy Services,2026-08,11,"Average of Ridge, GBM, ETS, SARIMA",454.501,237.112,647.42,342.0,True
+Tata Consultancy Services,2026-09,12,"Average of Ridge, GBM, ETS, SARIMA",467.81,244.069,666.367,271.0,True
+Tech Mahindra,2026-07,10,"Average of Ridge, GBM, ETS, SARIMA",86.679,44.834,123.813,49.0,True
+Tech Mahindra,2026-08,11,"Average of Ridge, GBM, ETS, SARIMA",80.528,41.619,115.058,41.0,False
+Tech Mahindra,2026-09,12,"Average of Ridge, GBM, ETS, SARIMA",84.924,43.917,121.316,44.0,True
+Wipro,2026-07,10,"Average of Ridge, GBM, ETS, SARIMA",385.749,201.172,549.55,123.0,False
+Wipro,2026-08,11,"Average of Ridge, GBM, ETS, SARIMA",404.378,210.91,576.068,100.0,False
+Wipro,2026-09,12,"Average of Ridge, GBM, ETS, SARIMA",365.138,190.397,520.209,90.0,False

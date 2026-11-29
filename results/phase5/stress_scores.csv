@@ -1,0 +1,91 @@
+Company,model,actual,forecast,MAE,sMAPE,error_%
+Accenture,3-month average,531.0,543.0,26.667,14.771,2.26
+Accenture,"Average of Ridge, GBM, ETS, SARIMA",531.0,621.917,30.306,16.762,17.122
+Accenture,ETS,531.0,636.394,53.429,27.664,19.848
+Accenture,Gradient Boosting,531.0,584.055,25.391,14.195,9.992
+Accenture,Lasso,531.0,590.191,19.73,10.928,11.147
+Accenture,Naive,531.0,513.0,23.333,12.869,-3.39
+Accenture,Ridge,531.0,587.756,18.919,10.45,10.689
+Accenture,SARIMA,531.0,692.779,53.926,27.334,30.467
+Accenture,Seasonal naive,531.0,543.0,7.333,4.372,2.26
+Capgemini America,3-month average,378.0,563.0,61.667,39.533,48.942
+Capgemini America,"Average of Ridge, GBM, ETS, SARIMA",378.0,608.268,76.756,46.904,60.918
+Capgemini America,ETS,378.0,568.356,63.452,39.695,50.359
+Capgemini America,Gradient Boosting,378.0,593.775,71.925,44.564,57.083
+Capgemini America,Lasso,378.0,582.838,68.279,42.247,54.19
+Capgemini America,Naive,378.0,627.0,83.0,49.747,65.873
+Capgemini America,Ridge,378.0,596.289,72.763,44.47,57.748
+Capgemini America,SARIMA,378.0,688.222,103.407,58.363,82.069
+Capgemini America,Seasonal naive,378.0,563.0,61.667,39.208,48.942
+Cognizant,3-month average,1251.0,2428.0,392.333,65.633,94.085
+Cognizant,"Average of Ridge, GBM, ETS, SARIMA",1251.0,2696.914,481.971,74.931,115.581
+Cognizant,ETS,1251.0,3157.758,635.586,87.315,152.419
+Cognizant,Gradient Boosting,1251.0,2370.153,373.051,63.485,89.461
+Cognizant,Lasso,1251.0,2253.965,334.322,58.764,80.173
+Cognizant,Naive,1251.0,2025.0,258.0,49.191,61.871
+Cognizant,Ridge,1251.0,2369.431,372.81,63.183,89.403
+Cognizant,SARIMA,1251.0,3012.092,587.031,84.133,140.775
+Cognizant,Seasonal naive,1251.0,2428.0,392.333,65.268,94.085
+Compunnel Software,3-month average,618.0,638.0,8.889,4.33,3.236
+Compunnel Software,"Average of Ridge, GBM, ETS, SARIMA",618.0,623.244,5.829,2.872,0.849
+Compunnel Software,ETS,618.0,653.901,11.967,5.719,5.809
+Compunnel Software,Gradient Boosting,618.0,592.291,8.57,4.161,-4.16
+Compunnel Software,Lasso,618.0,589.605,13.882,7.221,-4.595
+Compunnel Software,Naive,618.0,702.0,28.0,12.83,13.592
+Compunnel Software,Ridge,618.0,609.365,16.593,8.3,-1.397
+Compunnel Software,SARIMA,618.0,643.588,18.908,8.907,4.14
+Compunnel Software,Seasonal naive,618.0,638.0,18.667,8.833,3.236
+HCL America,3-month average,457.0,583.0,42.0,25.853,27.571
+HCL America,"Average of Ridge, GBM, ETS, SARIMA",457.0,670.119,71.04,39.052,46.634
+HCL America,ETS,457.0,776.574,106.525,50.38,69.929
+HCL America,Gradient Boosting,457.0,611.483,51.494,30.412,33.804
+HCL America,Lasso,457.0,587.951,43.65,26.275,28.655
+HCL America,Naive,457.0,600.0,47.667,28.647,31.291
+HCL America,Ridge,457.0,579.089,40.696,24.731,26.715
+HCL America,SARIMA,457.0,748.786,97.262,49.687,63.848
+HCL America,Seasonal naive,457.0,583.0,46.0,27.81,27.571
+Infosys,3-month average,715.0,5037.0,1440.667,150.571,604.476
+Infosys,"Average of Ridge, GBM, ETS, SARIMA",715.0,4001.717,1095.572,140.235,459.681
+Infosys,ETS,715.0,3220.152,835.051,125.663,350.371
+Infosys,Gradient Boosting,715.0,5154.259,1479.753,151.734,620.875
+Infosys,Lasso,715.0,2761.034,682.011,118.112,286.159
+Infosys,Naive,715.0,8919.0,2734.667,170.423,1147.413
+Infosys,Ridge,715.0,3116.814,800.605,125.71,335.918
+Infosys,SARIMA,715.0,5147.999,1477.666,151.767,620.0
+Infosys,Seasonal naive,715.0,5037.0,1440.667,143.099,604.476
+Mastech Digital,3-month average,240.0,438.0,66.0,62.18,82.5
+Mastech Digital,"Average of Ridge, GBM, ETS, SARIMA",240.0,555.575,105.192,82.723,131.49
+Mastech Digital,ETS,240.0,375.202,45.067,48.299,56.334
+Mastech Digital,Gradient Boosting,240.0,556.923,105.641,82.575,132.051
+Mastech Digital,Lasso,240.0,525.073,95.024,77.92,118.78
+Mastech Digital,Naive,240.0,396.0,52.0,53.175,65.0
+Mastech Digital,Ridge,240.0,550.565,103.522,81.779,129.402
+Mastech Digital,SARIMA,240.0,834.374,198.125,112.882,247.656
+Mastech Digital,Seasonal naive,240.0,438.0,66.0,59.568,82.5
+Tata Consultancy Services,3-month average,1093.0,1295.0,99.556,26.505,18.481
+Tata Consultancy Services,"Average of Ridge, GBM, ETS, SARIMA",1093.0,1480.997,129.332,32.226,35.498
+Tata Consultancy Services,ETS,1093.0,1206.454,93.804,24.365,10.38
+Tata Consultancy Services,Gradient Boosting,1093.0,1382.558,96.519,24.792,26.492
+Tata Consultancy Services,Lasso,1093.0,1450.945,119.315,29.924,32.749
+Tata Consultancy Services,Naive,1093.0,1065.0,74.0,20.169,-2.562
+Tata Consultancy Services,Ridge,1093.0,1595.501,167.5,38.966,45.974
+Tata Consultancy Services,SARIMA,1093.0,1841.182,249.394,53.011,68.452
+Tata Consultancy Services,Seasonal naive,1093.0,1295.0,67.333,16.45,18.481
+Tech Mahindra,3-month average,134.0,217.0,27.667,47.489,61.94
+Tech Mahindra,"Average of Ridge, GBM, ETS, SARIMA",134.0,252.131,39.377,61.359,88.157
+Tech Mahindra,ETS,134.0,239.775,35.258,55.483,78.937
+Tech Mahindra,Gradient Boosting,134.0,263.144,43.048,65.213,96.376
+Tech Mahindra,Lasso,134.0,247.645,37.882,59.124,84.81
+Tech Mahindra,Naive,134.0,207.0,24.333,43.018,54.478
+Tech Mahindra,Ridge,134.0,251.14,39.047,60.354,87.418
+Tech Mahindra,SARIMA,134.0,259.216,41.739,63.851,93.445
+Tech Mahindra,Seasonal naive,134.0,217.0,27.667,47.39,61.94
+Wipro,3-month average,313.0,1152.0,279.667,114.788,268.051
+Wipro,"Average of Ridge, GBM, ETS, SARIMA",313.0,1155.264,280.755,114.963,269.094
+Wipro,ETS,313.0,1541.432,409.477,130.802,392.47
+Wipro,Gradient Boosting,313.0,908.771,198.59,97.832,190.342
+Wipro,Lasso,313.0,989.302,225.434,103.882,216.071
+Wipro,Naive,313.0,957.0,214.667,101.734,205.751
+Wipro,Ridge,313.0,1030.613,239.204,106.799,229.269
+Wipro,SARIMA,313.0,1258.957,315.319,120.612,302.223
+Wipro,Seasonal naive,313.0,1152.0,279.667,114.287,268.051

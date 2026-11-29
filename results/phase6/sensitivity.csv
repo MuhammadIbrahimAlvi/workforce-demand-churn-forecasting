@@ -1,0 +1,22 @@
+threshold,model,n,accuracy,macro_F1,Declining_precision,Declining_recall
++-5%,Logistic regression,27,0.4444,0.4333,0.4615,0.5455
++-5%,"Average of Ridge, GBM, ETS, SARIMA",27,0.4815,0.4329,0.5455,0.5455
++-5%,Ridge,27,0.4074,0.3796,0.3846,0.4545
++-5%,Trend same as last year,27,0.3704,0.3685,0.4545,0.4545
++-5%,Random forest,27,0.2593,0.2462,0.3636,0.3636
++-5%,Naive,27,0.2963,0.1616,0.3636,0.7273
++-5%,Always Stable,27,0.2593,0.1373,,0.0
++-10%,Logistic regression,27,0.5556,0.3891,0.5,0.4286
++-10%,Ridge,27,0.4815,0.3838,0.75,0.4286
++-10%,"Average of Ridge, GBM, ETS, SARIMA",27,0.5185,0.3495,0.6667,0.2857
++-10%,Trend same as last year,27,0.4444,0.3324,0.3333,0.2857
++-10%,Naive,27,0.4074,0.328,0.2857,0.8571
++-10%,Random forest,27,0.4444,0.2889,0.3333,0.1429
++-10%,Always Stable,27,0.4815,0.2167,,0.0
++-15%,Logistic regression,27,0.6296,0.4205,0.4286,0.5
++-15%,Random forest,27,0.5556,0.3889,0.3333,0.1667
++-15%,Trend same as last year,27,0.5556,0.3761,0.4,0.3333
++-15%,Ridge,27,0.5926,0.3391,1.0,0.1667
++-15%,Naive,27,0.3704,0.2778,0.2222,0.6667
++-15%,Always Stable,27,0.5556,0.2381,,0.0
++-15%,"Average of Ridge, GBM, ETS, SARIMA",27,0.5556,0.2381,,0.0

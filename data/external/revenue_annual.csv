@@ -1,0 +1,70 @@
+Company,fiscal_year_end,unit,revenue,source,note
+Infosys,2018-03,USD bn,10.94,https://ycharts.com/companies/INFY/revenues_annual,"SEC-based, via ycharts"
+Infosys,2019-03,USD bn,11.8,https://ycharts.com/companies/INFY/revenues_annual,"SEC-based, via ycharts"
+Infosys,2020-03,USD bn,12.78,https://ycharts.com/companies/INFY/revenues_annual,"SEC-based, via ycharts"
+Infosys,2021-03,USD bn,13.56,https://ycharts.com/companies/INFY/revenues_annual,"SEC-based, via ycharts"
+Infosys,2022-03,USD bn,16.311,https://www.infosys.com/investors/reports-filings/annual-report/annual/documents/2025-26/business-highlights.pdf,company annual report highlights
+Infosys,2023-03,USD bn,18.212,https://www.infosys.com/investors/reports-filings/annual-report/annual/documents/2025-26/business-highlights.pdf,company annual report highlights
+Infosys,2024-03,USD bn,18.562,https://www.infosys.com/investors/reports-filings/annual-report/annual/documents/2025-26/business-highlights.pdf,company annual report highlights
+Infosys,2025-03,USD bn,19.277,https://www.infosys.com/investors/reports-filings/annual-report/annual/documents/2025-26/business-highlights.pdf,company annual report highlights
+Cognizant,2017-12,USD bn,14.81,https://stockanalysis.com/quote/vie/CTSH/revenue,
+Cognizant,2018-12,USD bn,16.13,https://stockanalysis.com/quote/vie/CTSH/revenue,
+Cognizant,2019-12,USD bn,16.78,https://stockanalysis.com/quote/vie/CTSH/revenue,
+Cognizant,2020-12,USD bn,16.65,https://stockanalysis.com/quote/vie/CTSH/revenue,
+Cognizant,2021-12,USD bn,18.51,https://stockanalysis.com/quote/vie/CTSH/revenue,
+Cognizant,2022-12,USD bn,19.43,https://stockanalysis.com/quote/vie/CTSH/revenue,
+Cognizant,2023-12,USD bn,19.35,https://stockanalysis.com/quote/vie/CTSH/revenue,
+Cognizant,2024-12,USD bn,19.74,https://stockanalysis.com/quote/vie/CTSH/revenue,
+Wipro,2018-03,USD bn,8.368,https://macrotrends.net/stocks/charts/WIT/wipro/revenue (2022-2025 also companiesmarketcap/macrotrends pages),macrotrends year = fiscal year ending March
+Wipro,2019-03,USD bn,8.471,https://macrotrends.net/stocks/charts/WIT/wipro/revenue (2022-2025 also companiesmarketcap/macrotrends pages),macrotrends year = fiscal year ending March
+Wipro,2020-03,USD bn,8.094,https://macrotrends.net/stocks/charts/WIT/wipro/revenue (2022-2025 also companiesmarketcap/macrotrends pages),macrotrends year = fiscal year ending March
+Wipro,2021-03,USD bn,8.469,https://macrotrends.net/stocks/charts/WIT/wipro/revenue (2022-2025 also companiesmarketcap/macrotrends pages),macrotrends year = fiscal year ending March
+Wipro,2022-03,USD bn,10.425,https://macrotrends.net/stocks/charts/WIT/wipro/revenue (2022-2025 also companiesmarketcap/macrotrends pages),macrotrends year = fiscal year ending March
+Wipro,2023-03,USD bn,11.011,https://macrotrends.net/stocks/charts/WIT/wipro/revenue (2022-2025 also companiesmarketcap/macrotrends pages),macrotrends year = fiscal year ending March
+Wipro,2024-03,USD bn,10.77,https://macrotrends.net/stocks/charts/WIT/wipro/revenue (2022-2025 also companiesmarketcap/macrotrends pages),macrotrends year = fiscal year ending March
+Wipro,2025-03,USD bn,10.428,https://macrotrends.net/stocks/charts/WIT/wipro/revenue (2022-2025 also companiesmarketcap/macrotrends pages),macrotrends year = fiscal year ending March
+HCL America,2018-03,INR bn (parent HCLTech),505.69,https://www.tipranks.com/stocks/in:hcltech/revenue,FY2023-25 built from the year-on-year changes shown on the page
+HCL America,2019-03,INR bn (parent HCLTech),604.27,https://www.tipranks.com/stocks/in:hcltech/revenue,FY2023-25 built from the year-on-year changes shown on the page
+HCL America,2020-03,INR bn (parent HCLTech),706.76,https://www.tipranks.com/stocks/in:hcltech/revenue,FY2023-25 built from the year-on-year changes shown on the page
+HCL America,2021-03,INR bn (parent HCLTech),753.79,https://www.tipranks.com/stocks/in:hcltech/revenue,FY2023-25 built from the year-on-year changes shown on the page
+HCL America,2022-03,INR bn (parent HCLTech),856.51,https://www.tipranks.com/stocks/in:hcltech/revenue,FY2023-25 built from the year-on-year changes shown on the page
+HCL America,2023-03,INR bn (parent HCLTech),1014.56,https://www.tipranks.com/stocks/in:hcltech/revenue,FY2023-25 built from the year-on-year changes shown on the page
+HCL America,2024-03,INR bn (parent HCLTech),1099.13,https://www.tipranks.com/stocks/in:hcltech/revenue,FY2023-25 built from the year-on-year changes shown on the page
+HCL America,2025-03,INR bn (parent HCLTech),1170.55,https://www.tipranks.com/stocks/in:hcltech/revenue,FY2023-25 built from the year-on-year changes shown on the page
+Mastech Digital,2017-12,USD bn,0.14788,https://stockanalysis.com/quote/fra/MS4A/revenue and https://stockanalysis.com/stocks/mhh/revenue/,
+Mastech Digital,2018-12,USD bn,0.17716,https://stockanalysis.com/quote/fra/MS4A/revenue and https://stockanalysis.com/stocks/mhh/revenue/,
+Mastech Digital,2019-12,USD bn,0.19357,https://stockanalysis.com/quote/fra/MS4A/revenue and https://stockanalysis.com/stocks/mhh/revenue/,
+Mastech Digital,2020-12,USD bn,0.1941,https://stockanalysis.com/quote/fra/MS4A/revenue and https://stockanalysis.com/stocks/mhh/revenue/,
+Mastech Digital,2021-12,USD bn,0.22201,https://stockanalysis.com/quote/fra/MS4A/revenue and https://stockanalysis.com/stocks/mhh/revenue/,
+Mastech Digital,2022-12,USD bn,0.24224,https://stockanalysis.com/quote/fra/MS4A/revenue and https://stockanalysis.com/stocks/mhh/revenue/,
+Mastech Digital,2023-12,USD bn,0.2011,https://stockanalysis.com/quote/fra/MS4A/revenue and https://stockanalysis.com/stocks/mhh/revenue/,
+Mastech Digital,2024-12,USD bn,0.19894,https://stockanalysis.com/quote/fra/MS4A/revenue and https://stockanalysis.com/stocks/mhh/revenue/,
+Capgemini America,2017-12,EUR bn (parent Capgemini SE),12.79,https://www.tipranks.com/stocks/cgemy/revenue,
+Capgemini America,2018-12,EUR bn (parent Capgemini SE),13.2,https://www.tipranks.com/stocks/cgemy/revenue,
+Capgemini America,2019-12,EUR bn (parent Capgemini SE),14.13,https://www.tipranks.com/stocks/cgemy/revenue,
+Capgemini America,2020-12,EUR bn (parent Capgemini SE),15.85,https://www.tipranks.com/stocks/cgemy/revenue,
+Capgemini America,2021-12,EUR bn (parent Capgemini SE),18.16,https://www.tipranks.com/stocks/cgemy/revenue,
+Capgemini America,2022-12,EUR bn (parent Capgemini SE),22.0,https://www.tipranks.com/stocks/cgemy/revenue,
+Capgemini America,2023-12,EUR bn (parent Capgemini SE),22.52,https://www.tipranks.com/stocks/cgemy/revenue,
+Capgemini America,2024-12,EUR bn (parent Capgemini SE),22.1,https://www.tipranks.com/stocks/cgemy/revenue,
+Accenture,2017-08,USD bn,36.177,https://ycharts.com/companies/ACN/revenues_annual and https://m.macrotrends.net/stocks/charts/ACN/accenture/revenue,fiscal year ends August
+Accenture,2018-08,USD bn,40.993,https://ycharts.com/companies/ACN/revenues_annual and https://m.macrotrends.net/stocks/charts/ACN/accenture/revenue,fiscal year ends August
+Accenture,2019-08,USD bn,43.215,https://ycharts.com/companies/ACN/revenues_annual and https://m.macrotrends.net/stocks/charts/ACN/accenture/revenue,fiscal year ends August
+Accenture,2020-08,USD bn,44.327,https://ycharts.com/companies/ACN/revenues_annual and https://m.macrotrends.net/stocks/charts/ACN/accenture/revenue,fiscal year ends August
+Accenture,2021-08,USD bn,50.533,https://ycharts.com/companies/ACN/revenues_annual and https://m.macrotrends.net/stocks/charts/ACN/accenture/revenue,fiscal year ends August
+Accenture,2022-08,USD bn,61.594,https://ycharts.com/companies/ACN/revenues_annual and https://m.macrotrends.net/stocks/charts/ACN/accenture/revenue,fiscal year ends August
+Accenture,2023-08,USD bn,64.112,https://ycharts.com/companies/ACN/revenues_annual and https://m.macrotrends.net/stocks/charts/ACN/accenture/revenue,fiscal year ends August
+Accenture,2024-08,USD bn,64.896,https://ycharts.com/companies/ACN/revenues_annual and https://m.macrotrends.net/stocks/charts/ACN/accenture/revenue,fiscal year ends August
+Tech Mahindra,2018-03,INR bn (parent Tech Mahindra Ltd),307.73,https://www.tipranks.com/stocks/in:techm/revenue and https://stockanalysis.com/quote/bom/532755/revenue/,
+Tech Mahindra,2019-03,INR bn (parent Tech Mahindra Ltd),347.42,https://www.tipranks.com/stocks/in:techm/revenue and https://stockanalysis.com/quote/bom/532755/revenue/,
+Tech Mahindra,2020-03,INR bn (parent Tech Mahindra Ltd),368.68,https://www.tipranks.com/stocks/in:techm/revenue and https://stockanalysis.com/quote/bom/532755/revenue/,
+Tech Mahindra,2021-03,INR bn (parent Tech Mahindra Ltd),378.55,https://www.tipranks.com/stocks/in:techm/revenue and https://stockanalysis.com/quote/bom/532755/revenue/,
+Tech Mahindra,2022-03,INR bn (parent Tech Mahindra Ltd),446.46,https://www.tipranks.com/stocks/in:techm/revenue and https://stockanalysis.com/quote/bom/532755/revenue/,
+Tech Mahindra,2023-03,INR bn (parent Tech Mahindra Ltd),532.9,https://www.tipranks.com/stocks/in:techm/revenue and https://stockanalysis.com/quote/bom/532755/revenue/,
+Tech Mahindra,2024-03,INR bn (parent Tech Mahindra Ltd),519.96,https://www.tipranks.com/stocks/in:techm/revenue and https://stockanalysis.com/quote/bom/532755/revenue/,
+Tech Mahindra,2025-03,INR bn (parent Tech Mahindra Ltd),529.88,https://www.tipranks.com/stocks/in:techm/revenue and https://stockanalysis.com/quote/bom/532755/revenue/,
+Tata Consultancy Services,2021-03,INR bn,1641.77,https://stockanalysis.com/quote/bom/532540/revenue/,"FY2019-FY2020 not found on a free page, so TCS is left out of the test"
+Tata Consultancy Services,2022-03,INR bn,1917.54,https://stockanalysis.com/quote/bom/532540/revenue/,"FY2019-FY2020 not found on a free page, so TCS is left out of the test"
+Tata Consultancy Services,2023-03,INR bn,2254.58,https://stockanalysis.com/quote/bom/532540/revenue/,"FY2019-FY2020 not found on a free page, so TCS is left out of the test"
+Tata Consultancy Services,2024-03,INR bn,2408.93,https://stockanalysis.com/quote/bom/532540/revenue/,"FY2019-FY2020 not found on a free page, so TCS is left out of the test"
+Tata Consultancy Services,2025-03,INR bn,2553.24,https://stockanalysis.com/quote/bom/532540/revenue/,"FY2019-FY2020 not found on a free page, so TCS is left out of the test"

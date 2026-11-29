@@ -4,7 +4,7 @@
 
 This README is the project report. It is updated as the work progresses: methodology, process, results and challenges.
 
-> **Status:** data collection, cleaning, EDA and the modelling panels are done. Phases 1-4 (modelling panels, baselines, learned models and walk-forward validation) are done; the 2026 stress test, Target B and the dashboard (Phases 5-9 in `PROJECT_PLAN.md`) have not started. Sections marked *(to be filled)* are completed as results arrive.
+> **Status:** data collection, cleaning, EDA and modelling are done. Phases 1-7 (panels, baselines, learned models, walk-forward validation, 2026 stress test, joint targets incl. Target B and the churn proxy, optional revenue test) are done; the dashboard (Phase 8) and final write-up (Phase 9) are next. Sections marked *(to be filled)* are completed as results arrive.
 
 ---
 
@@ -63,7 +63,7 @@ The notebook has 13 numbered sections in two parts, each with a question, a char
 
 Conventions: features are understood before cleaning, and each cleaning rule points back to the feature behind it; one colour theme (blue = demand, grey = missing or out of scope, ordered levels on a blue ramp, one fixed colour per stack); every chart title states the finding. Written findings: [`results/EDA_FINDINGS.md`](results/EDA_FINDINGS.md); charts: `results/eda/`.
 
-### 3.4 Modelling plan *(not started)*
+### 3.4 Modelling plan *(Phases 1-7 done; results in section 4)*
 - **Validation:** walk-forward (expanding window). Train FY2020-2022, predict 2023; add 2023, predict 2024; and so on. Never k-fold, because it would use the future to predict the past.
 - **Features:** lag 1, 3 and 12, rolling mean, month of year, level and stack mix, `post_sep_2025` policy flag.
 - **Baselines:** naive, seasonal naive, moving average.
@@ -94,7 +94,18 @@ Learned models (Phases 3-4, `notebooks/03_models_walkforward.ipynb`, same three 
 - **Yearly planning (12 months ahead from September, summed to the fiscal year):** Ridge 34.4% and the average 33.7% against 45.8% (naive) and 38.1% (seasonal naive). Yearly company totals are off by 19% on average (median 12 to 16%); for the 10-company total Ridge is within 3% in FY2023 and FY2024 and 22% too low in FY2025.
 - Simple linear models win: Gradient Boosting does not beat Ridge, and ETS and SARIMA do not beat naive clearly. Baselines still win for Compunnel, Mastech Digital, HCL America and Tech Mahindra (Ridge); Infosys stays the hardest (46 to 51% at best).
 
-Model results: *(to be filled)*
+2026 stress test (Phase 5, `notebooks/04_stress_test.ipynb`, train FY2020-FY2025, forecast Jul-Sep 2026):
+- The 10 consultancies filed 5,730 positions in Jul-Sep 2026 against 12,894 in Jul-Sep 2025 (-56%). Ridge forecast 11,287, **97% too high** (normal error is 20-30%); every model was too high, by 85% (Lasso) to 179% (naive). The drop is uneven: Infosys -86%, Wipro -73%, Cognizant -48%, Accenture -2%, Compunnel -3%.
+- Intervals fitted on normal years (80%) are too narrow in a regime change. Two FY2026 scenarios (hiring recovers vs drop persists) give a 10-company range of about 22k to 44k positions against 52k in FY2025.
+
+Joint targets (Phase 6, `notebooks/05_joint_targets.ipynb`, 3 origins, so only **27 Target B labels**: treat as indicative):
+- **Target B** (Rising / Stable / Declining stack, +-10%): 7 Declining, 13 Stable, 7 Rising. Macro-F1: logistic regression 0.39, Ridge 0.38, average of four 0.35, "trend same as last year" 0.33, always Stable 0.22. Learned models are only slightly ahead of last year's trend, and the order of models changes with the threshold (+-5% / +-15%). Routes (a) forecast-then-label and (b) direct classifier agree on 20 of 27 labels (60% right when they agree, 29% when they disagree), so disagreement is flagged "Uncertain".
+- **Partial check on Jul-Sep 2026:** the one firm FY2026 Declining call (Data-AI) is contradicted (Data-AI +58% vs Jul-Sep 2025); only 3 of the 6 firm calls match the quarter.
+- **Company by stack** (top-down, adds up to the company total): beats "same as last year" per cell in FY2023 (31% vs 96% WAPE) and FY2024 (46% vs 78%) but not FY2025 (29% vs 18%); it fails when a company's mix moves (Cognizant FY2024).
+- **Churn proxy** (client with 10+ positions drops to half or less next year; 18-32% of clients per year): AUC 0.68-0.74 and top-10% precision 52-59% (base rate 22-32%), against AUC 0.38-0.49 for simple baselines. Name changes count as churn (limit).
+- **Hire / hold / reskill** is a rule table on the Target B call, not a validated prediction.
+
+Revenue (Phase 7, optional, `notebooks/06_revenue.ipynb`, 8 companies with public revenue): adding parent-company annual revenue to Ridge does **not** help (next month MAE 221 to 226, p = 0.21; yearly planning 238 to 284, p = 0.018 worse). Revenue is not used in the final model.
 
 ## 5. Challenges and how we handled them
 | Challenge | What happened | Fix |
@@ -108,7 +119,10 @@ Model results: *(to be filled)*
 | File size limits | GitHub allows 100 MB per file | Outputs split by year or gzipped; raw files excluded |
 | Split company names | Amazon appears under 6+ keys | Merge names before choosing the top 10 |
 | Product vs consulting companies | Ranking by size picks Amazon, Qualcomm, ServiceNow | Top 10 chosen from IT consultancies only |
-| Policy shift in 2026 | New H-1B fee changes demand | Flag feature, intervals, separate stress test |
+| Policy shift in 2026 | New H-1B fee changes demand | Flag feature, intervals, separate stress test (it shows normal-year models over-forecast by 97%) |
+| Few Target B labels | 9 stacks x 3 origins = 27 labels | Report as indicative, show threshold sensitivity, two routes plus an "Uncertain" flag |
+| Label leakage in a direct classifier | A 12-month label looks into the test year | Purge: train only on origins whose label window ends before the test origin; tested |
+| Churn is not observed | No contract data | Proxy (drop to half or less); name changes counted as churn and stated as a limit |
 | Level is a proxy | Architect wage is below Senior | Report level as a title/wage proxy, not true seniority |
 
 ## 6. Repository layout
@@ -117,10 +131,11 @@ combiner/            Java combiner, how-to, synthetic tests
 data/processed/h1b/  clean tables + combine_report.txt (audit trail)
 data/processed/panels/ market_panel.csv, company_panel.csv (Phase 1)
 config.yaml          settings for the whole pipeline (top 10, folds, features)
-src/                 panels.py (panels), evaluate.py (baselines, metrics), models.py and run_models.py (learned models, walk-forward)
+src/                 panels.py, evaluate.py, models.py + run_models.py, stress.py + run_stress.py, targetb.py + split.py + churn.py + run_phase6.py, revenue.py
 tests/               integrity and leakage tests
-notebooks/           00_eda.ipynb, 01_build_panel.ipynb, 02_baselines.ipynb, 03_models_walkforward.ipynb
-results/             EDA_FINDINGS.md, raw_feature_profile.csv, eda/, phase1/, phase2/ (baseline scores), phase3/ (model scores, charts)
+notebooks/           00_eda ... 03_models_walkforward, 04_stress_test, 05_joint_targets, 06_revenue (.ipynb)
+results/             EDA_FINDINGS.md, raw_feature_profile.csv, eda/, phase1/ ... phase3/, phase5/ (stress test), phase6/ (Target B, split, churn), phase7/ (revenue)
+data/external/       revenue_annual.csv (public revenue figures with source URLs)
 PROJECT_PLAN.md      full plan, phases, decisions
 requirements.txt     Python dependencies
 ```
@@ -134,7 +149,7 @@ requirements.txt     Python dependencies
 - Counts are H-1B certified worker positions, a proxy for hiring demand and not total hiring.
 - Stack and level come from keyword rules; about 59-70% of positions have generic titles (`Software-Other`).
 - FY2020 and FY2022 are incomplete until the two files are re-downloaded; FY2026 covers Jul-Sep only.
-- Yearly revenue is not available from this source.
+- Yearly revenue is not in this source; the optional revenue test (Phase 7) uses public figures for 8 of 10 companies and finds no gain.
 
 ## 9. References
 - US Department of Labor, Office of Foreign Labor Certification, LCA Programs disclosure data: https://www.dol.gov/agencies/eta/foreign-labor/performance

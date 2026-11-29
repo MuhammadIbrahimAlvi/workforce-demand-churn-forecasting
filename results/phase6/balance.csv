@@ -1,0 +1,4 @@
+threshold,Declining,Stable,Rising,n,trend_same_as_last_year_acc
++-5%,11,7,9,27,0.37
++-10%,7,13,7,27,0.444
++-15%,6,15,6,27,0.556

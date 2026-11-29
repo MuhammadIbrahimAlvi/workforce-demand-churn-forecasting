@@ -1,0 +1,46 @@
+stack,model,yhat,trailing12,pred_growth,pred_label,route
+Data-AI,"Average of Ridge, GBM, ETS, SARIMA",50914.6938,59775.0,-0.1482,Declining,a
+Data-AI,Naive,41592.0,59775.0,-0.3042,Declining,a
+Data-AI,Ridge,57745.5772,59775.0,-0.034,Stable,a
+Data-Eng,"Average of Ridge, GBM, ETS, SARIMA",23241.8862,24190.0,-0.0392,Stable,a
+Data-Eng,Naive,20124.0,24190.0,-0.1681,Declining,a
+Data-Eng,Ridge,23980.4828,24190.0,-0.0087,Stable,a
+Dev-other,"Average of Ridge, GBM, ETS, SARIMA",14219.213,14271.0,-0.0036,Stable,a
+Dev-other,Naive,11112.0,14271.0,-0.2214,Declining,a
+Dev-other,Ridge,13870.2463,14271.0,-0.0281,Stable,a
+DevOps,"Average of Ridge, GBM, ETS, SARIMA",9636.1044,9156.0,0.0524,Stable,a
+DevOps,Naive,11592.0,9156.0,0.2661,Rising,a
+DevOps,Ridge,9867.263,9156.0,0.0777,Stable,a
+ERP-CRM,"Average of Ridge, GBM, ETS, SARIMA",7060.026,7056.0,0.0006,Stable,a
+ERP-CRM,Naive,5712.0,7056.0,-0.1905,Declining,a
+ERP-CRM,Ridge,6847.5071,7056.0,-0.0295,Stable,a
+IT-Analyst,"Average of Ridge, GBM, ETS, SARIMA",13387.2005,14742.0,-0.0919,Stable,a
+IT-Analyst,Naive,11388.0,14742.0,-0.2275,Declining,a
+IT-Analyst,Ridge,12580.1355,14742.0,-0.1466,Declining,a
+IT-Ops,"Average of Ridge, GBM, ETS, SARIMA",33921.5168,36198.0,-0.0629,Stable,a
+IT-Ops,Naive,39312.0,36198.0,0.086,Stable,a
+IT-Ops,Ridge,36072.0178,36198.0,-0.0035,Stable,a
+QA,"Average of Ridge, GBM, ETS, SARIMA",28148.2856,29305.0,-0.0395,Stable,a
+QA,Naive,25740.0,29305.0,-0.1217,Declining,a
+QA,Ridge,28794.3775,29305.0,-0.0174,Stable,a
+Security,"Average of Ridge, GBM, ETS, SARIMA",8342.8415,10034.0,-0.1685,Declining,a
+Security,Naive,5280.0,10034.0,-0.4738,Declining,a
+Security,Ridge,8732.4688,10034.0,-0.1297,Declining,a
+Data-AI,Logistic regression,,,,Declining,b
+Data-Eng,Logistic regression,,,,Stable,b
+Dev-other,Logistic regression,,,,Stable,b
+DevOps,Logistic regression,,,,Stable,b
+ERP-CRM,Logistic regression,,,,Stable,b
+IT-Analyst,Logistic regression,,,,Stable,b
+IT-Ops,Logistic regression,,,,Declining,b
+QA,Logistic regression,,,,Declining,b
+Security,Logistic regression,,,,Stable,b
+Data-AI,Random forest,,,,Declining,b
+Data-Eng,Random forest,,,,Rising,b
+Dev-other,Random forest,,,,Stable,b
+DevOps,Random forest,,,,Stable,b
+ERP-CRM,Random forest,,,,Stable,b
+IT-Analyst,Random forest,,,,Stable,b
+IT-Ops,Random forest,,,,Declining,b
+QA,Random forest,,,,Stable,b
+Security,Random forest,,,,Stable,b

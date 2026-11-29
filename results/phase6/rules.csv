@@ -1,0 +1,5 @@
+market_call,action,what_it_means
+Rising,Hire,Open requisitions and recruit; plan training for the extra headcount.
+Stable,Hold,Keep headcount; replace leavers only.
+Declining,Reskill,Move people toward Rising stacks; do not add headcount.
+Uncertain,Hold and review,The two routes disagree: keep current staffing and re-check next quarter.

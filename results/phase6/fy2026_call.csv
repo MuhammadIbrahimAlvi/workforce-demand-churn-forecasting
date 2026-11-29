@@ -1,0 +1,10 @@
+stack,A,B,call,actual_JulSep_2026_vs_2025,ridge_forecast_JulSep_2026_vs_2025,actual_quarter_label
+Data-AI,Declining,Declining,Declining,0.5754,0.1618,Rising
+Data-Eng,Stable,Stable,Stable,0.1572,0.0695,Rising
+Dev-other,Stable,Stable,Stable,-0.0604,0.0474,Stable
+DevOps,Stable,Stable,Stable,0.0291,0.0476,Stable
+ERP-CRM,Stable,Stable,Stable,0.0691,0.0153,Stable
+IT-Analyst,Stable,Stable,Stable,0.2722,-0.0582,Rising
+IT-Ops,Stable,Declining,Uncertain,-0.1369,-0.0383,Declining
+QA,Stable,Declining,Uncertain,-0.0895,0.0762,Stable
+Security,Declining,Stable,Uncertain,0.0237,0.2225,Stable

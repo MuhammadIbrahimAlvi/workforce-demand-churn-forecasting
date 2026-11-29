@@ -1,0 +1,13 @@
+test_year,label_year,model,n_clients,base_rate,n_train,AUC,precision_top10pct,recall_top10pct
+2022,2023,Last year's decline (baseline),4999,0.3191,4345,0.4141,0.222,0.0696
+2022,2023,Low second-half share (baseline),4999,0.3191,4345,0.49,0.502,0.1574
+2022,2023,Logistic regression,4999,0.3191,4345,0.6765,0.594,0.1862
+2022,2023,Random forest,4999,0.3191,4345,0.6756,0.59,0.185
+2023,2024,Last year's decline (baseline),4524,0.2235,9344,0.3788,0.1947,0.087
+2023,2024,Low second-half share (baseline),4524,0.2235,9344,0.491,0.4049,0.181
+2023,2024,Logistic regression,4524,0.2235,9344,0.7055,0.5221,0.2334
+2023,2024,Random forest,4524,0.2235,9344,0.727,0.5774,0.2582
+2024,2025,Last year's decline (baseline),4696,0.243,13868,0.4008,0.1745,0.0719
+2024,2025,Low second-half share (baseline),4696,0.243,13868,0.457,0.3319,0.1367
+2024,2025,Logistic regression,4696,0.243,13868,0.722,0.5638,0.2323
+2024,2025,Random forest,4696,0.243,13868,0.7351,0.5809,0.2393

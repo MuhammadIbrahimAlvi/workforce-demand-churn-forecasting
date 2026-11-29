@@ -1,0 +1,1153 @@
+Company,Month,fold,task,horizon,y,yhat,model
+Infosys,2022-10,fold1,12-step,1,3191.0,1812.239,Ridge (same companies)
+Cognizant,2022-10,fold1,12-step,1,1026.0,565.179,Ridge (same companies)
+Wipro,2022-10,fold1,12-step,1,247.0,305.354,Ridge (same companies)
+Mastech Digital,2022-10,fold1,12-step,1,288.0,287.352,Ridge (same companies)
+HCL America,2022-10,fold1,12-step,1,205.0,178.69,Ridge (same companies)
+Capgemini America,2022-10,fold1,12-step,1,163.0,194.307,Ridge (same companies)
+Accenture,2022-10,fold1,12-step,1,187.0,146.09,Ridge (same companies)
+Tech Mahindra,2022-10,fold1,12-step,1,63.0,80.885,Ridge (same companies)
+Infosys,2022-10,fold1,1-step,1,3191.0,1812.239,Ridge (same companies)
+Infosys,2022-11,fold1,1-step,1,2420.0,2082.636,Ridge (same companies)
+Infosys,2022-12,fold1,1-step,1,2370.0,2165.319,Ridge (same companies)
+Infosys,2023-01,fold1,1-step,1,427.0,2365.855,Ridge (same companies)
+Infosys,2023-02,fold1,1-step,1,2213.0,1921.683,Ridge (same companies)
+Infosys,2023-03,fold1,1-step,1,3881.0,2582.054,Ridge (same companies)
+Infosys,2023-04,fold1,1-step,1,8561.0,3608.488,Ridge (same companies)
+Infosys,2023-05,fold1,1-step,1,6066.0,3538.114,Ridge (same companies)
+Infosys,2023-06,fold1,1-step,1,1694.0,2872.772,Ridge (same companies)
+Infosys,2023-07,fold1,1-step,1,1200.0,1696.6,Ridge (same companies)
+Infosys,2023-08,fold1,1-step,1,3274.0,1623.271,Ridge (same companies)
+Infosys,2023-09,fold1,1-step,1,1814.0,1361.349,Ridge (same companies)
+Cognizant,2022-10,fold1,1-step,1,1026.0,565.179,Ridge (same companies)
+Cognizant,2022-11,fold1,1-step,1,848.0,565.448,Ridge (same companies)
+Cognizant,2022-12,fold1,1-step,1,592.0,589.434,Ridge (same companies)
+Cognizant,2023-01,fold1,1-step,1,844.0,637.735,Ridge (same companies)
+Cognizant,2023-02,fold1,1-step,1,895.0,725.889,Ridge (same companies)
+Cognizant,2023-03,fold1,1-step,1,1148.0,830.44,Ridge (same companies)
+Cognizant,2023-04,fold1,1-step,1,884.0,962.22,Ridge (same companies)
+Cognizant,2023-05,fold1,1-step,1,2063.0,1046.428,Ridge (same companies)
+Cognizant,2023-06,fold1,1-step,1,1126.0,1096.13,Ridge (same companies)
+Cognizant,2023-07,fold1,1-step,1,784.0,801.093,Ridge (same companies)
+Cognizant,2023-08,fold1,1-step,1,982.0,702.043,Ridge (same companies)
+Cognizant,2023-09,fold1,1-step,1,1384.0,589.722,Ridge (same companies)
+Wipro,2022-10,fold1,1-step,1,247.0,305.354,Ridge (same companies)
+Wipro,2022-11,fold1,1-step,1,391.0,267.892,Ridge (same companies)
+Wipro,2022-12,fold1,1-step,1,481.0,368.834,Ridge (same companies)
+Wipro,2023-01,fold1,1-step,1,648.0,313.232,Ridge (same companies)
+Wipro,2023-02,fold1,1-step,1,636.0,435.166,Ridge (same companies)
+Wipro,2023-03,fold1,1-step,1,486.0,613.72,Ridge (same companies)
+Wipro,2023-04,fold1,1-step,1,2763.0,796.664,Ridge (same companies)
+Wipro,2023-05,fold1,1-step,1,1218.0,934.353,Ridge (same companies)
+Wipro,2023-06,fold1,1-step,1,351.0,719.08,Ridge (same companies)
+Wipro,2023-07,fold1,1-step,1,353.0,552.48,Ridge (same companies)
+Wipro,2023-08,fold1,1-step,1,974.0,361.655,Ridge (same companies)
+Wipro,2023-09,fold1,1-step,1,1620.0,403.214,Ridge (same companies)
+Mastech Digital,2022-10,fold1,1-step,1,288.0,287.352,Ridge (same companies)
+Mastech Digital,2022-11,fold1,1-step,1,336.0,263.908,Ridge (same companies)
+Mastech Digital,2022-12,fold1,1-step,1,228.0,289.981,Ridge (same companies)
+Mastech Digital,2023-01,fold1,1-step,1,366.0,322.334,Ridge (same companies)
+Mastech Digital,2023-02,fold1,1-step,1,354.0,396.107,Ridge (same companies)
+Mastech Digital,2023-03,fold1,1-step,1,258.0,436.013,Ridge (same companies)
+Mastech Digital,2023-04,fold1,1-step,1,168.0,440.406,Ridge (same companies)
+Mastech Digital,2023-05,fold1,1-step,1,204.0,363.46,Ridge (same companies)
+Mastech Digital,2023-06,fold1,1-step,1,210.0,301.166,Ridge (same companies)
+Mastech Digital,2023-07,fold1,1-step,1,186.0,262.901,Ridge (same companies)
+Mastech Digital,2023-08,fold1,1-step,1,462.0,222.946,Ridge (same companies)
+Mastech Digital,2023-09,fold1,1-step,1,360.0,238.841,Ridge (same companies)
+HCL America,2022-10,fold1,1-step,1,205.0,178.69,Ridge (same companies)
+HCL America,2022-11,fold1,1-step,1,219.0,179.993,Ridge (same companies)
+HCL America,2022-12,fold1,1-step,1,207.0,198.367,Ridge (same companies)
+HCL America,2023-01,fold1,1-step,1,246.0,228.473,Ridge (same companies)
+HCL America,2023-02,fold1,1-step,1,218.0,262.377,Ridge (same companies)
+HCL America,2023-03,fold1,1-step,1,308.0,294.679,Ridge (same companies)
+HCL America,2023-04,fold1,1-step,1,271.0,324.197,Ridge (same companies)
+HCL America,2023-05,fold1,1-step,1,603.0,374.154,Ridge (same companies)
+HCL America,2023-06,fold1,1-step,1,262.0,369.41,Ridge (same companies)
+HCL America,2023-07,fold1,1-step,1,201.0,280.153,Ridge (same companies)
+HCL America,2023-08,fold1,1-step,1,269.0,231.793,Ridge (same companies)
+HCL America,2023-09,fold1,1-step,1,405.0,193.003,Ridge (same companies)
+Capgemini America,2022-10,fold1,1-step,1,163.0,194.307,Ridge (same companies)
+Capgemini America,2022-11,fold1,1-step,1,163.0,186.089,Ridge (same companies)
+Capgemini America,2022-12,fold1,1-step,1,182.0,189.258,Ridge (same companies)
+Capgemini America,2023-01,fold1,1-step,1,172.0,212.641,Ridge (same companies)
+Capgemini America,2023-02,fold1,1-step,1,148.0,242.694,Ridge (same companies)
+Capgemini America,2023-03,fold1,1-step,1,317.0,270.82,Ridge (same companies)
+Capgemini America,2023-04,fold1,1-step,1,335.0,321.261,Ridge (same companies)
+Capgemini America,2023-05,fold1,1-step,1,287.0,362.891,Ridge (same companies)
+Capgemini America,2023-06,fold1,1-step,1,731.0,378.924,Ridge (same companies)
+Capgemini America,2023-07,fold1,1-step,1,163.0,317.269,Ridge (same companies)
+Capgemini America,2023-08,fold1,1-step,1,210.0,232.757,Ridge (same companies)
+Capgemini America,2023-09,fold1,1-step,1,346.0,203.556,Ridge (same companies)
+Accenture,2022-10,fold1,1-step,1,187.0,146.09,Ridge (same companies)
+Accenture,2022-11,fold1,1-step,1,181.0,148.937,Ridge (same companies)
+Accenture,2022-12,fold1,1-step,1,142.0,169.602,Ridge (same companies)
+Accenture,2023-01,fold1,1-step,1,117.0,183.449,Ridge (same companies)
+Accenture,2023-02,fold1,1-step,1,168.0,201.217,Ridge (same companies)
+Accenture,2023-03,fold1,1-step,1,227.0,227.008,Ridge (same companies)
+Accenture,2023-04,fold1,1-step,1,677.0,270.853,Ridge (same companies)
+Accenture,2023-05,fold1,1-step,1,212.0,422.545,Ridge (same companies)
+Accenture,2023-06,fold1,1-step,1,186.0,269.084,Ridge (same companies)
+Accenture,2023-07,fold1,1-step,1,147.0,234.113,Ridge (same companies)
+Accenture,2023-08,fold1,1-step,1,463.0,165.685,Ridge (same companies)
+Accenture,2023-09,fold1,1-step,1,256.0,189.198,Ridge (same companies)
+Tech Mahindra,2022-10,fold1,1-step,1,63.0,80.885,Ridge (same companies)
+Tech Mahindra,2022-11,fold1,1-step,1,50.0,76.275,Ridge (same companies)
+Tech Mahindra,2022-12,fold1,1-step,1,55.0,76.191,Ridge (same companies)
+Tech Mahindra,2023-01,fold1,1-step,1,50.0,87.173,Ridge (same companies)
+Tech Mahindra,2023-02,fold1,1-step,1,75.0,90.525,Ridge (same companies)
+Tech Mahindra,2023-03,fold1,1-step,1,68.0,117.704,Ridge (same companies)
+Tech Mahindra,2023-04,fold1,1-step,1,93.0,123.33,Ridge (same companies)
+Tech Mahindra,2023-05,fold1,1-step,1,273.0,162.269,Ridge (same companies)
+Tech Mahindra,2023-06,fold1,1-step,1,141.0,168.023,Ridge (same companies)
+Tech Mahindra,2023-07,fold1,1-step,1,86.0,125.686,Ridge (same companies)
+Tech Mahindra,2023-08,fold1,1-step,1,82.0,107.701,Ridge (same companies)
+Tech Mahindra,2023-09,fold1,1-step,1,213.0,87.116,Ridge (same companies)
+Infosys,2022-11,fold1,12-step,2,2420.0,1484.332,Ridge (same companies)
+Cognizant,2022-11,fold1,12-step,2,848.0,486.394,Ridge (same companies)
+Wipro,2022-11,fold1,12-step,2,391.0,264.694,Ridge (same companies)
+Mastech Digital,2022-11,fold1,12-step,2,336.0,253.945,Ridge (same companies)
+HCL America,2022-11,fold1,12-step,2,219.0,168.343,Ridge (same companies)
+Capgemini America,2022-11,fold1,12-step,2,163.0,177.088,Ridge (same companies)
+Accenture,2022-11,fold1,12-step,2,181.0,129.869,Ridge (same companies)
+Tech Mahindra,2022-11,fold1,12-step,2,50.0,71.013,Ridge (same companies)
+Infosys,2022-12,fold1,12-step,3,2370.0,2488.037,Ridge (same companies)
+Cognizant,2022-12,fold1,12-step,3,592.0,646.507,Ridge (same companies)
+Wipro,2022-12,fold1,12-step,3,481.0,395.238,Ridge (same companies)
+Mastech Digital,2022-12,fold1,12-step,3,228.0,334.609,Ridge (same companies)
+HCL America,2022-12,fold1,12-step,3,207.0,220.178,Ridge (same companies)
+Capgemini America,2022-12,fold1,12-step,3,182.0,237.825,Ridge (same companies)
+Accenture,2022-12,fold1,12-step,3,142.0,175.386,Ridge (same companies)
+Tech Mahindra,2022-12,fold1,12-step,3,55.0,88.535,Ridge (same companies)
+Infosys,2023-01,fold1,12-step,4,427.0,2625.531,Ridge (same companies)
+Cognizant,2023-01,fold1,12-step,4,844.0,725.805,Ridge (same companies)
+Wipro,2023-01,fold1,12-step,4,648.0,333.038,Ridge (same companies)
+Mastech Digital,2023-01,fold1,12-step,4,366.0,390.489,Ridge (same companies)
+HCL America,2023-01,fold1,12-step,4,246.0,246.163,Ridge (same companies)
+Capgemini America,2023-01,fold1,12-step,4,172.0,250.346,Ridge (same companies)
+Accenture,2023-01,fold1,12-step,4,117.0,185.337,Ridge (same companies)
+Tech Mahindra,2023-01,fold1,12-step,4,50.0,100.298,Ridge (same companies)
+Infosys,2023-02,fold1,12-step,5,2213.0,2611.342,Ridge (same companies)
+Cognizant,2023-02,fold1,12-step,5,895.0,762.606,Ridge (same companies)
+Wipro,2023-02,fold1,12-step,5,636.0,368.227,Ridge (same companies)
+Mastech Digital,2023-02,fold1,12-step,5,354.0,425.476,Ridge (same companies)
+HCL America,2023-02,fold1,12-step,5,218.0,258.674,Ridge (same companies)
+Capgemini America,2023-02,fold1,12-step,5,148.0,269.478,Ridge (same companies)
+Accenture,2023-02,fold1,12-step,5,168.0,202.005,Ridge (same companies)
+Tech Mahindra,2023-02,fold1,12-step,5,75.0,98.569,Ridge (same companies)
+Infosys,2023-03,fold1,12-step,6,3881.0,4896.852,Ridge (same companies)
+Cognizant,2023-03,fold1,12-step,6,1148.0,884.117,Ridge (same companies)
+Wipro,2023-03,fold1,12-step,6,486.0,443.965,Ridge (same companies)
+Mastech Digital,2023-03,fold1,12-step,6,258.0,444.788,Ridge (same companies)
+HCL America,2023-03,fold1,12-step,6,308.0,249.781,Ridge (same companies)
+Capgemini America,2023-03,fold1,12-step,6,317.0,299.478,Ridge (same companies)
+Accenture,2023-03,fold1,12-step,6,227.0,182.559,Ridge (same companies)
+Tech Mahindra,2023-03,fold1,12-step,6,68.0,93.033,Ridge (same companies)
+Infosys,2023-04,fold1,12-step,7,8561.0,7946.735,Ridge (same companies)
+Cognizant,2023-04,fold1,12-step,7,884.0,1057.802,Ridge (same companies)
+Wipro,2023-04,fold1,12-step,7,2763.0,703.578,Ridge (same companies)
+Mastech Digital,2023-04,fold1,12-step,7,168.0,513.825,Ridge (same companies)
+HCL America,2023-04,fold1,12-step,7,271.0,287.064,Ridge (same companies)
+Capgemini America,2023-04,fold1,12-step,7,335.0,345.385,Ridge (same companies)
+Accenture,2023-04,fold1,12-step,7,677.0,227.129,Ridge (same companies)
+Tech Mahindra,2023-04,fold1,12-step,7,93.0,112.911,Ridge (same companies)
+Infosys,2023-05,fold1,12-step,8,6066.0,5872.107,Ridge (same companies)
+Cognizant,2023-05,fold1,12-step,8,2063.0,1158.65,Ridge (same companies)
+Wipro,2023-05,fold1,12-step,8,1218.0,605.059,Ridge (same companies)
+Mastech Digital,2023-05,fold1,12-step,8,204.0,508.519,Ridge (same companies)
+HCL America,2023-05,fold1,12-step,8,603.0,344.382,Ridge (same companies)
+Capgemini America,2023-05,fold1,12-step,8,287.0,375.64,Ridge (same companies)
+Accenture,2023-05,fold1,12-step,8,212.0,252.063,Ridge (same companies)
+Tech Mahindra,2023-05,fold1,12-step,8,273.0,137.27,Ridge (same companies)
+Infosys,2023-06,fold1,12-step,9,1694.0,4953.008,Ridge (same companies)
+Cognizant,2023-06,fold1,12-step,9,1126.0,974.957,Ridge (same companies)
+Wipro,2023-06,fold1,12-step,9,351.0,443.971,Ridge (same companies)
+Mastech Digital,2023-06,fold1,12-step,9,210.0,452.781,Ridge (same companies)
+HCL America,2023-06,fold1,12-step,9,262.0,289.939,Ridge (same companies)
+Capgemini America,2023-06,fold1,12-step,9,731.0,380.562,Ridge (same companies)
+Accenture,2023-06,fold1,12-step,9,186.0,197.663,Ridge (same companies)
+Tech Mahindra,2023-06,fold1,12-step,9,141.0,108.946,Ridge (same companies)
+Infosys,2023-07,fold1,12-step,10,1200.0,4334.685,Ridge (same companies)
+Cognizant,2023-07,fold1,12-step,10,784.0,820.779,Ridge (same companies)
+Wipro,2023-07,fold1,12-step,10,353.0,426.723,Ridge (same companies)
+Mastech Digital,2023-07,fold1,12-step,10,186.0,420.286,Ridge (same companies)
+HCL America,2023-07,fold1,12-step,10,201.0,259.216,Ridge (same companies)
+Capgemini America,2023-07,fold1,12-step,10,163.0,294.502,Ridge (same companies)
+Accenture,2023-07,fold1,12-step,10,147.0,181.648,Ridge (same companies)
+Tech Mahindra,2023-07,fold1,12-step,10,86.0,91.196,Ridge (same companies)
+Infosys,2023-08,fold1,12-step,11,3274.0,4452.432,Ridge (same companies)
+Cognizant,2023-08,fold1,12-step,11,982.0,713.243,Ridge (same companies)
+Wipro,2023-08,fold1,12-step,11,974.0,363.663,Ridge (same companies)
+Mastech Digital,2023-08,fold1,12-step,11,462.0,355.175,Ridge (same companies)
+HCL America,2023-08,fold1,12-step,11,269.0,194.297,Ridge (same companies)
+Capgemini America,2023-08,fold1,12-step,11,210.0,263.015,Ridge (same companies)
+Accenture,2023-08,fold1,12-step,11,463.0,153.65,Ridge (same companies)
+Tech Mahindra,2023-08,fold1,12-step,11,82.0,78.376,Ridge (same companies)
+Infosys,2023-09,fold1,12-step,12,1814.0,3314.62,Ridge (same companies)
+Cognizant,2023-09,fold1,12-step,12,1384.0,606.597,Ridge (same companies)
+Wipro,2023-09,fold1,12-step,12,1620.0,329.245,Ridge (same companies)
+Mastech Digital,2023-09,fold1,12-step,12,360.0,300.625,Ridge (same companies)
+HCL America,2023-09,fold1,12-step,12,405.0,172.913,Ridge (same companies)
+Capgemini America,2023-09,fold1,12-step,12,346.0,218.147,Ridge (same companies)
+Accenture,2023-09,fold1,12-step,12,256.0,127.278,Ridge (same companies)
+Tech Mahindra,2023-09,fold1,12-step,12,213.0,65.133,Ridge (same companies)
+Infosys,2023-10,fold2,12-step,1,1198.0,1463.914,Ridge (same companies)
+Cognizant,2023-10,fold2,12-step,1,624.0,661.365,Ridge (same companies)
+Wipro,2023-10,fold2,12-step,1,387.0,422.911,Ridge (same companies)
+Mastech Digital,2023-10,fold2,12-step,1,570.0,207.275,Ridge (same companies)
+HCL America,2023-10,fold2,12-step,1,178.0,184.542,Ridge (same companies)
+Capgemini America,2023-10,fold2,12-step,1,284.0,174.026,Ridge (same companies)
+Accenture,2023-10,fold2,12-step,1,110.0,154.478,Ridge (same companies)
+Tech Mahindra,2023-10,fold2,12-step,1,83.0,80.838,Ridge (same companies)
+Infosys,2023-10,fold2,1-step,1,1198.0,1463.914,Ridge (same companies)
+Infosys,2023-11,fold2,1-step,1,1003.0,1291.491,Ridge (same companies)
+Infosys,2023-12,fold2,1-step,1,508.0,1260.782,Ridge (same companies)
+Infosys,2024-01,fold2,1-step,1,698.0,993.301,Ridge (same companies)
+Infosys,2024-02,fold2,1-step,1,826.0,1543.625,Ridge (same companies)
+Infosys,2024-03,fold2,1-step,1,1224.0,1890.208,Ridge (same companies)
+Infosys,2024-04,fold2,1-step,1,3448.0,2432.012,Ridge (same companies)
+Infosys,2024-05,fold2,1-step,1,3622.0,2798.533,Ridge (same companies)
+Infosys,2024-06,fold2,1-step,1,1249.0,2092.591,Ridge (same companies)
+Infosys,2024-07,fold2,1-step,1,488.0,1483.503,Ridge (same companies)
+Infosys,2024-08,fold2,1-step,1,373.0,1301.505,Ridge (same companies)
+Infosys,2024-09,fold2,1-step,1,745.0,885.445,Ridge (same companies)
+Cognizant,2023-10,fold2,1-step,1,624.0,661.365,Ridge (same companies)
+Cognizant,2023-11,fold2,1-step,1,502.0,522.27,Ridge (same companies)
+Cognizant,2023-12,fold2,1-step,1,376.0,523.816,Ridge (same companies)
+Cognizant,2024-01,fold2,1-step,1,409.0,558.126,Ridge (same companies)
+Cognizant,2024-02,fold2,1-step,1,532.0,661.669,Ridge (same companies)
+Cognizant,2024-03,fold2,1-step,1,747.0,820.673,Ridge (same companies)
+Cognizant,2024-04,fold2,1-step,1,1006.0,935.234,Ridge (same companies)
+Cognizant,2024-05,fold2,1-step,1,2449.0,1142.507,Ridge (same companies)
+Cognizant,2024-06,fold2,1-step,1,1631.0,1253.053,Ridge (same companies)
+Cognizant,2024-07,fold2,1-step,1,927.0,959.228,Ridge (same companies)
+Cognizant,2024-08,fold2,1-step,1,922.0,794.072,Ridge (same companies)
+Cognizant,2024-09,fold2,1-step,1,773.0,705.21,Ridge (same companies)
+Wipro,2023-10,fold2,1-step,1,387.0,422.911,Ridge (same companies)
+Wipro,2023-11,fold2,1-step,1,423.0,327.498,Ridge (same companies)
+Wipro,2023-12,fold2,1-step,1,215.0,393.262,Ridge (same companies)
+Wipro,2024-01,fold2,1-step,1,191.0,362.899,Ridge (same companies)
+Wipro,2024-02,fold2,1-step,1,332.0,423.534,Ridge (same companies)
+Wipro,2024-03,fold2,1-step,1,320.0,515.856,Ridge (same companies)
+Wipro,2024-04,fold2,1-step,1,1244.0,685.037,Ridge (same companies)
+Wipro,2024-05,fold2,1-step,1,640.0,828.238,Ridge (same companies)
+Wipro,2024-06,fold2,1-step,1,351.0,538.024,Ridge (same companies)
+Wipro,2024-07,fold2,1-step,1,359.0,455.634,Ridge (same companies)
+Wipro,2024-08,fold2,1-step,1,534.0,434.036,Ridge (same companies)
+Wipro,2024-09,fold2,1-step,1,295.0,402.278,Ridge (same companies)
+Mastech Digital,2023-10,fold2,1-step,1,570.0,207.275,Ridge (same companies)
+Mastech Digital,2023-11,fold2,1-step,1,222.0,233.783,Ridge (same companies)
+Mastech Digital,2023-12,fold2,1-step,1,144.0,189.14,Ridge (same companies)
+Mastech Digital,2024-01,fold2,1-step,1,144.0,222.343,Ridge (same companies)
+Mastech Digital,2024-02,fold2,1-step,1,186.0,241.702,Ridge (same companies)
+Mastech Digital,2024-03,fold2,1-step,1,156.0,276.198,Ridge (same companies)
+Mastech Digital,2024-04,fold2,1-step,1,204.0,278.304,Ridge (same companies)
+Mastech Digital,2024-05,fold2,1-step,1,276.0,319.778,Ridge (same companies)
+Mastech Digital,2024-06,fold2,1-step,1,240.0,325.428,Ridge (same companies)
+Mastech Digital,2024-07,fold2,1-step,1,318.0,275.963,Ridge (same companies)
+Mastech Digital,2024-08,fold2,1-step,1,282.0,285.592,Ridge (same companies)
+Mastech Digital,2024-09,fold2,1-step,1,240.0,221.219,Ridge (same companies)
+HCL America,2023-10,fold2,1-step,1,178.0,184.542,Ridge (same companies)
+HCL America,2023-11,fold2,1-step,1,243.0,150.529,Ridge (same companies)
+HCL America,2023-12,fold2,1-step,1,151.0,174.407,Ridge (same companies)
+HCL America,2024-01,fold2,1-step,1,177.0,173.172,Ridge (same companies)
+HCL America,2024-02,fold2,1-step,1,156.0,211.069,Ridge (same companies)
+HCL America,2024-03,fold2,1-step,1,210.0,244.128,Ridge (same companies)
+HCL America,2024-04,fold2,1-step,1,166.0,285.9,Ridge (same companies)
+HCL America,2024-05,fold2,1-step,1,1304.0,304.773,Ridge (same companies)
+HCL America,2024-06,fold2,1-step,1,225.0,488.997,Ridge (same companies)
+HCL America,2024-07,fold2,1-step,1,224.0,270.779,Ridge (same companies)
+HCL America,2024-08,fold2,1-step,1,285.0,270.007,Ridge (same companies)
+HCL America,2024-09,fold2,1-step,1,342.0,219.617,Ridge (same companies)
+Capgemini America,2023-10,fold2,1-step,1,284.0,174.026,Ridge (same companies)
+Capgemini America,2023-11,fold2,1-step,1,163.0,159.185,Ridge (same companies)
+Capgemini America,2023-12,fold2,1-step,1,152.0,155.912,Ridge (same companies)
+Capgemini America,2024-01,fold2,1-step,1,114.0,174.246,Ridge (same companies)
+Capgemini America,2024-02,fold2,1-step,1,202.0,185.137,Ridge (same companies)
+Capgemini America,2024-03,fold2,1-step,1,77.0,271.631,Ridge (same companies)
+Capgemini America,2024-04,fold2,1-step,1,56.0,243.09,Ridge (same companies)
+Capgemini America,2024-05,fold2,1-step,1,278.0,243.899,Ridge (same companies)
+Capgemini America,2024-06,fold2,1-step,1,665.0,358.085,Ridge (same companies)
+Capgemini America,2024-07,fold2,1-step,1,147.0,299.478,Ridge (same companies)
+Capgemini America,2024-08,fold2,1-step,1,276.0,186.377,Ridge (same companies)
+Capgemini America,2024-09,fold2,1-step,1,255.0,210.565,Ridge (same companies)
+Accenture,2023-10,fold2,1-step,1,110.0,154.478,Ridge (same companies)
+Accenture,2023-11,fold2,1-step,1,124.0,133.217,Ridge (same companies)
+Accenture,2023-12,fold2,1-step,1,139.0,136.793,Ridge (same companies)
+Accenture,2024-01,fold2,1-step,1,163.0,146.51,Ridge (same companies)
+Accenture,2024-02,fold2,1-step,1,193.0,186.295,Ridge (same companies)
+Accenture,2024-03,fold2,1-step,1,164.0,234.487,Ridge (same companies)
+Accenture,2024-04,fold2,1-step,1,896.0,287.718,Ridge (same companies)
+Accenture,2024-05,fold2,1-step,1,344.0,409.14,Ridge (same companies)
+Accenture,2024-06,fold2,1-step,1,242.0,296.228,Ridge (same companies)
+Accenture,2024-07,fold2,1-step,1,210.0,259.541,Ridge (same companies)
+Accenture,2024-08,fold2,1-step,1,314.0,237.651,Ridge (same companies)
+Accenture,2024-09,fold2,1-step,1,246.0,198.201,Ridge (same companies)
+Tech Mahindra,2023-10,fold2,1-step,1,83.0,80.838,Ridge (same companies)
+Tech Mahindra,2023-11,fold2,1-step,1,49.0,60.493,Ridge (same companies)
+Tech Mahindra,2023-12,fold2,1-step,1,43.0,63.184,Ridge (same companies)
+Tech Mahindra,2024-01,fold2,1-step,1,55.0,65.644,Ridge (same companies)
+Tech Mahindra,2024-02,fold2,1-step,1,57.0,83.503,Ridge (same companies)
+Tech Mahindra,2024-03,fold2,1-step,1,78.0,95.787,Ridge (same companies)
+Tech Mahindra,2024-04,fold2,1-step,1,103.0,120.097,Ridge (same companies)
+Tech Mahindra,2024-05,fold2,1-step,1,405.0,149.751,Ridge (same companies)
+Tech Mahindra,2024-06,fold2,1-step,1,194.0,190.7,Ridge (same companies)
+Tech Mahindra,2024-07,fold2,1-step,1,75.0,129.642,Ridge (same companies)
+Tech Mahindra,2024-08,fold2,1-step,1,68.0,99.692,Ridge (same companies)
+Tech Mahindra,2024-09,fold2,1-step,1,99.0,92.62,Ridge (same companies)
+Infosys,2023-11,fold2,12-step,2,1003.0,1140.805,Ridge (same companies)
+Cognizant,2023-11,fold2,12-step,2,502.0,499.508,Ridge (same companies)
+Wipro,2023-11,fold2,12-step,2,423.0,302.65,Ridge (same companies)
+Mastech Digital,2023-11,fold2,12-step,2,222.0,164.455,Ridge (same companies)
+HCL America,2023-11,fold2,12-step,2,243.0,138.12,Ridge (same companies)
+Capgemini America,2023-11,fold2,12-step,2,163.0,131.998,Ridge (same companies)
+Accenture,2023-11,fold2,12-step,2,124.0,126.124,Ridge (same companies)
+Tech Mahindra,2023-11,fold2,12-step,2,49.0,57.477,Ridge (same companies)
+Infosys,2023-12,fold2,12-step,3,508.0,1501.556,Ridge (same companies)
+Cognizant,2023-12,fold2,12-step,3,376.0,629.545,Ridge (same companies)
+Wipro,2023-12,fold2,12-step,3,215.0,545.357,Ridge (same companies)
+Mastech Digital,2023-12,fold2,12-step,3,144.0,238.522,Ridge (same companies)
+HCL America,2023-12,fold2,12-step,3,151.0,217.169,Ridge (same companies)
+Capgemini America,2023-12,fold2,12-step,3,152.0,197.924,Ridge (same companies)
+Accenture,2023-12,fold2,12-step,3,139.0,197.994,Ridge (same companies)
+Tech Mahindra,2023-12,fold2,12-step,3,43.0,92.622,Ridge (same companies)
+Infosys,2024-01,fold2,12-step,4,698.0,1187.707,Ridge (same companies)
+Cognizant,2024-01,fold2,12-step,4,409.0,716.843,Ridge (same companies)
+Wipro,2024-01,fold2,12-step,4,191.0,617.091,Ridge (same companies)
+Mastech Digital,2024-01,fold2,12-step,4,144.0,266.21,Ridge (same companies)
+HCL America,2024-01,fold2,12-step,4,177.0,241.037,Ridge (same companies)
+Capgemini America,2024-01,fold2,12-step,4,114.0,212.859,Ridge (same companies)
+Accenture,2024-01,fold2,12-step,4,163.0,195.35,Ridge (same companies)
+Tech Mahindra,2024-01,fold2,12-step,4,55.0,101.878,Ridge (same companies)
+Infosys,2024-02,fold2,12-step,5,826.0,1606.649,Ridge (same companies)
+Cognizant,2024-02,fold2,12-step,5,532.0,760.379,Ridge (same companies)
+Wipro,2024-02,fold2,12-step,5,332.0,628.623,Ridge (same companies)
+Mastech Digital,2024-02,fold2,12-step,5,186.0,278.772,Ridge (same companies)
+HCL America,2024-02,fold2,12-step,5,156.0,247.022,Ridge (same companies)
+Capgemini America,2024-02,fold2,12-step,5,202.0,215.395,Ridge (same companies)
+Accenture,2024-02,fold2,12-step,5,193.0,219.584,Ridge (same companies)
+Tech Mahindra,2024-02,fold2,12-step,5,57.0,111.769,Ridge (same companies)
+Infosys,2024-03,fold2,12-step,6,1224.0,1949.661,Ridge (same companies)
+Cognizant,2024-03,fold2,12-step,6,747.0,874.188,Ridge (same companies)
+Wipro,2024-03,fold2,12-step,6,320.0,673.03,Ridge (same companies)
+Mastech Digital,2024-03,fold2,12-step,6,156.0,296.407,Ridge (same companies)
+HCL America,2024-03,fold2,12-step,6,210.0,289.327,Ridge (same companies)
+Capgemini America,2024-03,fold2,12-step,6,77.0,268.859,Ridge (same companies)
+Accenture,2024-03,fold2,12-step,6,164.0,260.209,Ridge (same companies)
+Tech Mahindra,2024-03,fold2,12-step,6,78.0,120.565,Ridge (same companies)
+Infosys,2024-04,fold2,12-step,7,3448.0,2377.37,Ridge (same companies)
+Cognizant,2024-04,fold2,12-step,7,1006.0,928.533,Ridge (same companies)
+Wipro,2024-04,fold2,12-step,7,1244.0,1019.737,Ridge (same companies)
+Mastech Digital,2024-04,fold2,12-step,7,204.0,308.486,Ridge (same companies)
+HCL America,2024-04,fold2,12-step,7,166.0,321.455,Ridge (same companies)
+Capgemini America,2024-04,fold2,12-step,7,56.0,309.327,Ridge (same companies)
+Accenture,2024-04,fold2,12-step,7,896.0,345.063,Ridge (same companies)
+Tech Mahindra,2024-04,fold2,12-step,7,103.0,146.664,Ridge (same companies)
+Infosys,2024-05,fold2,12-step,8,3622.0,2117.986,Ridge (same companies)
+Cognizant,2024-05,fold2,12-step,8,2449.0,1052.128,Ridge (same companies)
+Wipro,2024-05,fold2,12-step,8,640.0,846.22,Ridge (same companies)
+Mastech Digital,2024-05,fold2,12-step,8,276.0,314.908,Ridge (same companies)
+HCL America,2024-05,fold2,12-step,8,1304.0,367.64,Ridge (same companies)
+Capgemini America,2024-05,fold2,12-step,8,278.0,305.374,Ridge (same companies)
+Accenture,2024-05,fold2,12-step,8,344.0,278.272,Ridge (same companies)
+Tech Mahindra,2024-05,fold2,12-step,8,405.0,179.14,Ridge (same companies)
+Infosys,2024-06,fold2,12-step,9,1249.0,1649.077,Ridge (same companies)
+Cognizant,2024-06,fold2,12-step,9,1631.0,891.337,Ridge (same companies)
+Wipro,2024-06,fold2,12-step,9,351.0,646.784,Ridge (same companies)
+Mastech Digital,2024-06,fold2,12-step,9,240.0,308.142,Ridge (same companies)
+HCL America,2024-06,fold2,12-step,9,225.0,305.91,Ridge (same companies)
+Capgemini America,2024-06,fold2,12-step,9,665.0,330.022,Ridge (same companies)
+Accenture,2024-06,fold2,12-step,9,242.0,269.24,Ridge (same companies)
+Tech Mahindra,2024-06,fold2,12-step,9,194.0,150.152,Ridge (same companies)
+Infosys,2024-07,fold2,12-step,10,488.0,1516.557,Ridge (same companies)
+Cognizant,2024-07,fold2,12-step,10,927.0,812.897,Ridge (same companies)
+Wipro,2024-07,fold2,12-step,10,359.0,655.739,Ridge (same companies)
+Mastech Digital,2024-07,fold2,12-step,10,318.0,299.556,Ridge (same companies)
+HCL America,2024-07,fold2,12-step,10,224.0,287.617,Ridge (same companies)
+Capgemini America,2024-07,fold2,12-step,10,147.0,260.408,Ridge (same companies)
+Accenture,2024-07,fold2,12-step,10,210.0,259.051,Ridge (same companies)
+Tech Mahindra,2024-07,fold2,12-step,10,75.0,138.037,Ridge (same companies)
+Infosys,2024-08,fold2,12-step,11,373.0,1496.743,Ridge (same companies)
+Cognizant,2024-08,fold2,12-step,11,922.0,754.018,Ridge (same companies)
+Wipro,2024-08,fold2,12-step,11,534.0,666.883,Ridge (same companies)
+Mastech Digital,2024-08,fold2,12-step,11,282.0,297.146,Ridge (same companies)
+HCL America,2024-08,fold2,12-step,11,285.0,263.489,Ridge (same companies)
+Capgemini America,2024-08,fold2,12-step,11,276.0,246.206,Ridge (same companies)
+Accenture,2024-08,fold2,12-step,11,314.0,262.598,Ridge (same companies)
+Tech Mahindra,2024-08,fold2,12-step,11,68.0,127.274,Ridge (same companies)
+Infosys,2024-09,fold2,12-step,12,745.0,1233.45,Ridge (same companies)
+Cognizant,2024-09,fold2,12-step,12,773.0,695.264,Ridge (same companies)
+Wipro,2024-09,fold2,12-step,12,295.0,610.119,Ridge (same companies)
+Mastech Digital,2024-09,fold2,12-step,12,240.0,257.51,Ridge (same companies)
+HCL America,2024-09,fold2,12-step,12,342.0,247.474,Ridge (same companies)
+Capgemini America,2024-09,fold2,12-step,12,255.0,234.131,Ridge (same companies)
+Accenture,2024-09,fold2,12-step,12,246.0,219.593,Ridge (same companies)
+Tech Mahindra,2024-09,fold2,12-step,12,99.0,126.991,Ridge (same companies)
+Infosys,2024-10,fold3,12-step,1,520.0,588.325,Ridge (same companies)
+Cognizant,2024-10,fold3,12-step,1,858.0,511.728,Ridge (same companies)
+Wipro,2024-10,fold3,12-step,1,271.0,264.523,Ridge (same companies)
+Mastech Digital,2024-10,fold3,12-step,1,342.0,220.266,Ridge (same companies)
+HCL America,2024-10,fold3,12-step,1,180.0,198.349,Ridge (same companies)
+Capgemini America,2024-10,fold3,12-step,1,237.0,175.921,Ridge (same companies)
+Accenture,2024-10,fold3,12-step,1,217.0,161.607,Ridge (same companies)
+Tech Mahindra,2024-10,fold3,12-step,1,110.0,79.401,Ridge (same companies)
+Infosys,2024-10,fold3,1-step,1,520.0,588.325,Ridge (same companies)
+Infosys,2024-11,fold3,1-step,1,335.0,520.919,Ridge (same companies)
+Infosys,2024-12,fold3,1-step,1,399.0,455.227,Ridge (same companies)
+Infosys,2025-01,fold3,1-step,1,258.0,518.695,Ridge (same companies)
+Infosys,2025-02,fold3,1-step,1,382.0,529.482,Ridge (same companies)
+Infosys,2025-03,fold3,1-step,1,697.0,678.119,Ridge (same companies)
+Infosys,2025-04,fold3,1-step,1,774.0,975.187,Ridge (same companies)
+Infosys,2025-05,fold3,1-step,1,1381.0,1008.252,Ridge (same companies)
+Infosys,2025-06,fold3,1-step,1,4414.0,891.041,Ridge (same companies)
+Infosys,2025-07,fold3,1-step,1,866.0,1050.597,Ridge (same companies)
+Infosys,2025-08,fold3,1-step,1,1198.0,699.691,Ridge (same companies)
+Infosys,2025-09,fold3,1-step,1,2973.0,781.86,Ridge (same companies)
+Cognizant,2024-10,fold3,1-step,1,858.0,511.728,Ridge (same companies)
+Cognizant,2024-11,fold3,1-step,1,570.0,495.462,Ridge (same companies)
+Cognizant,2024-12,fold3,1-step,1,610.0,450.948,Ridge (same companies)
+Cognizant,2025-01,fold3,1-step,1,691.0,509.206,Ridge (same companies)
+Cognizant,2025-02,fold3,1-step,1,560.0,602.55,Ridge (same companies)
+Cognizant,2025-03,fold3,1-step,1,764.0,691.697,Ridge (same companies)
+Cognizant,2025-04,fold3,1-step,1,1193.0,837.764,Ridge (same companies)
+Cognizant,2025-05,fold3,1-step,1,1692.0,1099.498,Ridge (same companies)
+Cognizant,2025-06,fold3,1-step,1,1667.0,1085.669,Ridge (same companies)
+Cognizant,2025-07,fold3,1-step,1,961.0,934.948,Ridge (same companies)
+Cognizant,2025-08,fold3,1-step,1,792.0,758.181,Ridge (same companies)
+Cognizant,2025-09,fold3,1-step,1,675.0,612.23,Ridge (same companies)
+Wipro,2024-10,fold3,1-step,1,271.0,264.523,Ridge (same companies)
+Wipro,2024-11,fold3,1-step,1,200.0,259.713,Ridge (same companies)
+Wipro,2024-12,fold3,1-step,1,245.0,211.898,Ridge (same companies)
+Wipro,2025-01,fold3,1-step,1,265.0,234.361,Ridge (same companies)
+Wipro,2025-02,fold3,1-step,1,272.0,292.899,Ridge (same companies)
+Wipro,2025-03,fold3,1-step,1,278.0,333.046,Ridge (same companies)
+Wipro,2025-04,fold3,1-step,1,985.0,456.427,Ridge (same companies)
+Wipro,2025-05,fold3,1-step,1,1177.0,554.138,Ridge (same companies)
+Wipro,2025-06,fold3,1-step,1,408.0,543.05,Ridge (same companies)
+Wipro,2025-07,fold3,1-step,1,400.0,435.748,Ridge (same companies)
+Wipro,2025-08,fold3,1-step,1,433.0,398.729,Ridge (same companies)
+Wipro,2025-09,fold3,1-step,1,319.0,291.484,Ridge (same companies)
+Mastech Digital,2024-10,fold3,1-step,1,342.0,220.266,Ridge (same companies)
+Mastech Digital,2024-11,fold3,1-step,1,234.0,191.712,Ridge (same companies)
+Mastech Digital,2024-12,fold3,1-step,1,186.0,173.481,Ridge (same companies)
+Mastech Digital,2025-01,fold3,1-step,1,156.0,185.352,Ridge (same companies)
+Mastech Digital,2025-02,fold3,1-step,1,168.0,201.485,Ridge (same companies)
+Mastech Digital,2025-03,fold3,1-step,1,168.0,215.564,Ridge (same companies)
+Mastech Digital,2025-04,fold3,1-step,1,210.0,240.476,Ridge (same companies)
+Mastech Digital,2025-05,fold3,1-step,1,282.0,271.469,Ridge (same companies)
+Mastech Digital,2025-06,fold3,1-step,1,216.0,272.981,Ridge (same companies)
+Mastech Digital,2025-07,fold3,1-step,1,204.0,252.092,Ridge (same companies)
+Mastech Digital,2025-08,fold3,1-step,1,102.0,215.658,Ridge (same companies)
+Mastech Digital,2025-09,fold3,1-step,1,132.0,155.482,Ridge (same companies)
+HCL America,2024-10,fold3,1-step,1,180.0,198.349,Ridge (same companies)
+HCL America,2024-11,fold3,1-step,1,171.0,185.505,Ridge (same companies)
+HCL America,2024-12,fold3,1-step,1,117.0,174.057,Ridge (same companies)
+HCL America,2025-01,fold3,1-step,1,119.0,170.703,Ridge (same companies)
+HCL America,2025-02,fold3,1-step,1,153.0,184.202,Ridge (same companies)
+HCL America,2025-03,fold3,1-step,1,165.0,221.862,Ridge (same companies)
+HCL America,2025-04,fold3,1-step,1,176.0,235.659,Ridge (same companies)
+HCL America,2025-05,fold3,1-step,1,438.0,352.978,Ridge (same companies)
+HCL America,2025-06,fold3,1-step,1,576.0,286.997,Ridge (same companies)
+HCL America,2025-07,fold3,1-step,1,180.0,301.195,Ridge (same companies)
+HCL America,2025-08,fold3,1-step,1,203.0,234.996,Ridge (same companies)
+HCL America,2025-09,fold3,1-step,1,200.0,213.767,Ridge (same companies)
+Capgemini America,2024-10,fold3,1-step,1,237.0,175.921,Ridge (same companies)
+Capgemini America,2024-11,fold3,1-step,1,133.0,161.107,Ridge (same companies)
+Capgemini America,2024-12,fold3,1-step,1,170.0,146.536,Ridge (same companies)
+Capgemini America,2025-01,fold3,1-step,1,132.0,156.778,Ridge (same companies)
+Capgemini America,2025-02,fold3,1-step,1,146.0,178.39,Ridge (same companies)
+Capgemini America,2025-03,fold3,1-step,1,184.0,173.379,Ridge (same companies)
+Capgemini America,2025-04,fold3,1-step,1,191.0,185.232,Ridge (same companies)
+Capgemini America,2025-05,fold3,1-step,1,348.0,257.11,Ridge (same companies)
+Capgemini America,2025-06,fold3,1-step,1,415.0,334.62,Ridge (same companies)
+Capgemini America,2025-07,fold3,1-step,1,169.0,245.59,Ridge (same companies)
+Capgemini America,2025-08,fold3,1-step,1,185.0,212.408,Ridge (same companies)
+Capgemini America,2025-09,fold3,1-step,1,209.0,183.689,Ridge (same companies)
+Accenture,2024-10,fold3,1-step,1,217.0,161.607,Ridge (same companies)
+Accenture,2024-11,fold3,1-step,1,107.0,163.052,Ridge (same companies)
+Accenture,2024-12,fold3,1-step,1,165.0,146.994,Ridge (same companies)
+Accenture,2025-01,fold3,1-step,1,159.0,174.589,Ridge (same companies)
+Accenture,2025-02,fold3,1-step,1,183.0,193.594,Ridge (same companies)
+Accenture,2025-03,fold3,1-step,1,179.0,223.908,Ridge (same companies)
+Accenture,2025-04,fold3,1-step,1,441.0,322.252,Ridge (same companies)
+Accenture,2025-05,fold3,1-step,1,413.0,331.469,Ridge (same companies)
+Accenture,2025-06,fold3,1-step,1,289.0,307.428,Ridge (same companies)
+Accenture,2025-07,fold3,1-step,1,218.0,268.712,Ridge (same companies)
+Accenture,2025-08,fold3,1-step,1,154.0,234.956,Ridge (same companies)
+Accenture,2025-09,fold3,1-step,1,171.0,175.892,Ridge (same companies)
+Tech Mahindra,2024-10,fold3,1-step,1,110.0,79.401,Ridge (same companies)
+Tech Mahindra,2024-11,fold3,1-step,1,61.0,74.553,Ridge (same companies)
+Tech Mahindra,2024-12,fold3,1-step,1,68.0,70.248,Ridge (same companies)
+Tech Mahindra,2025-01,fold3,1-step,1,59.0,81.547,Ridge (same companies)
+Tech Mahindra,2025-02,fold3,1-step,1,53.0,85.856,Ridge (same companies)
+Tech Mahindra,2025-03,fold3,1-step,1,69.0,99.299,Ridge (same companies)
+Tech Mahindra,2025-04,fold3,1-step,1,86.0,116.394,Ridge (same companies)
+Tech Mahindra,2025-05,fold3,1-step,1,90.0,156.937,Ridge (same companies)
+Tech Mahindra,2025-06,fold3,1-step,1,337.0,127.236,Ridge (same companies)
+Tech Mahindra,2025-07,fold3,1-step,1,78.0,142.825,Ridge (same companies)
+Tech Mahindra,2025-08,fold3,1-step,1,70.0,97.596,Ridge (same companies)
+Tech Mahindra,2025-09,fold3,1-step,1,69.0,94.578,Ridge (same companies)
+Infosys,2024-11,fold3,12-step,2,335.0,489.134,Ridge (same companies)
+Cognizant,2024-11,fold3,12-step,2,570.0,442.271,Ridge (same companies)
+Wipro,2024-11,fold3,12-step,2,200.0,248.142,Ridge (same companies)
+Mastech Digital,2024-11,fold3,12-step,2,234.0,170.715,Ridge (same companies)
+HCL America,2024-11,fold3,12-step,2,171.0,178.819,Ridge (same companies)
+Capgemini America,2024-11,fold3,12-step,2,133.0,137.935,Ridge (same companies)
+Accenture,2024-11,fold3,12-step,2,107.0,145.957,Ridge (same companies)
+Tech Mahindra,2024-11,fold3,12-step,2,61.0,63.922,Ridge (same companies)
+Infosys,2024-12,fold3,12-step,3,399.0,499.462,Ridge (same companies)
+Cognizant,2024-12,fold3,12-step,3,610.0,477.944,Ridge (same companies)
+Wipro,2024-12,fold3,12-step,3,245.0,262.843,Ridge (same companies)
+Mastech Digital,2024-12,fold3,12-step,3,186.0,176.709,Ridge (same companies)
+HCL America,2024-12,fold3,12-step,3,117.0,187.251,Ridge (same companies)
+Capgemini America,2024-12,fold3,12-step,3,170.0,159.761,Ridge (same companies)
+Accenture,2024-12,fold3,12-step,3,165.0,171.857,Ridge (same companies)
+Tech Mahindra,2024-12,fold3,12-step,3,68.0,69.283,Ridge (same companies)
+Infosys,2025-01,fold3,12-step,4,258.0,570.392,Ridge (same companies)
+Cognizant,2025-01,fold3,12-step,4,691.0,508.631,Ridge (same companies)
+Wipro,2025-01,fold3,12-step,4,265.0,263.173,Ridge (same companies)
+Mastech Digital,2025-01,fold3,12-step,4,156.0,185.624,Ridge (same companies)
+HCL America,2025-01,fold3,12-step,4,119.0,204.38,Ridge (same companies)
+Capgemini America,2025-01,fold3,12-step,4,132.0,158.575,Ridge (same companies)
+Accenture,2025-01,fold3,12-step,4,159.0,182.958,Ridge (same companies)
+Tech Mahindra,2025-01,fold3,12-step,4,59.0,77.688,Ridge (same companies)
+Infosys,2025-02,fold3,12-step,5,382.0,599.694,Ridge (same companies)
+Cognizant,2025-02,fold3,12-step,5,560.0,580.177,Ridge (same companies)
+Wipro,2025-02,fold3,12-step,5,272.0,319.295,Ridge (same companies)
+Mastech Digital,2025-02,fold3,12-step,5,168.0,211.254,Ridge (same companies)
+HCL America,2025-02,fold3,12-step,5,153.0,212.304,Ridge (same companies)
+Capgemini America,2025-02,fold3,12-step,5,146.0,186.364,Ridge (same companies)
+Accenture,2025-02,fold3,12-step,5,183.0,203.785,Ridge (same companies)
+Tech Mahindra,2025-02,fold3,12-step,5,53.0,82.883,Ridge (same companies)
+Infosys,2025-03,fold3,12-step,6,697.0,687.923,Ridge (same companies)
+Cognizant,2025-03,fold3,12-step,6,764.0,689.586,Ridge (same companies)
+Wipro,2025-03,fold3,12-step,6,278.0,350.625,Ridge (same companies)
+Mastech Digital,2025-03,fold3,12-step,6,168.0,226.52,Ridge (same companies)
+HCL America,2025-03,fold3,12-step,6,165.0,251.575,Ridge (same companies)
+Capgemini America,2025-03,fold3,12-step,6,184.0,177.292,Ridge (same companies)
+Accenture,2025-03,fold3,12-step,6,179.0,222.227,Ridge (same companies)
+Tech Mahindra,2025-03,fold3,12-step,6,69.0,96.347,Ridge (same companies)
+Infosys,2025-04,fold3,12-step,7,774.0,945.801,Ridge (same companies)
+Cognizant,2025-04,fold3,12-step,7,1193.0,806.625,Ridge (same companies)
+Wipro,2025-04,fold3,12-step,7,985.0,500.075,Ridge (same companies)
+Mastech Digital,2025-04,fold3,12-step,7,210.0,264.081,Ridge (same companies)
+HCL America,2025-04,fold3,12-step,7,176.0,278.29,Ridge (same companies)
+Capgemini America,2025-04,fold3,12-step,7,191.0,194.517,Ridge (same companies)
+Accenture,2025-04,fold3,12-step,7,441.0,344.058,Ridge (same companies)
+Tech Mahindra,2025-04,fold3,12-step,7,86.0,117.367,Ridge (same companies)
+Infosys,2025-05,fold3,12-step,8,1381.0,1011.452,Ridge (same companies)
+Cognizant,2025-05,fold3,12-step,8,1692.0,979.148,Ridge (same companies)
+Wipro,2025-05,fold3,12-step,8,1177.0,451.572,Ridge (same companies)
+Mastech Digital,2025-05,fold3,12-step,8,282.0,294.62,Ridge (same companies)
+HCL America,2025-05,fold3,12-step,8,438.0,423.574,Ridge (same companies)
+Capgemini America,2025-05,fold3,12-step,8,348.0,270.149,Ridge (same companies)
+Accenture,2025-05,fold3,12-step,8,413.0,298.854,Ridge (same companies)
+Tech Mahindra,2025-05,fold3,12-step,8,90.0,163.028,Ridge (same companies)
+Infosys,2025-06,fold3,12-step,9,4414.0,781.72,Ridge (same companies)
+Cognizant,2025-06,fold3,12-step,9,1667.0,880.65,Ridge (same companies)
+Wipro,2025-06,fold3,12-step,9,408.0,402.024,Ridge (same companies)
+Mastech Digital,2025-06,fold3,12-step,9,216.0,286.237,Ridge (same companies)
+HCL America,2025-06,fold3,12-step,9,576.0,300.634,Ridge (same companies)
+Capgemini America,2025-06,fold3,12-step,9,415.0,305.483,Ridge (same companies)
+Accenture,2025-06,fold3,12-step,9,289.0,277.57,Ridge (same companies)
+Tech Mahindra,2025-06,fold3,12-step,9,337.0,138.992,Ridge (same companies)
+Infosys,2025-07,fold3,12-step,10,866.0,626.974,Ridge (same companies)
+Cognizant,2025-07,fold3,12-step,10,961.0,750.693,Ridge (same companies)
+Wipro,2025-07,fold3,12-step,10,400.0,389.347,Ridge (same companies)
+Mastech Digital,2025-07,fold3,12-step,10,204.0,285.119,Ridge (same companies)
+HCL America,2025-07,fold3,12-step,10,180.0,290.157,Ridge (same companies)
+Capgemini America,2025-07,fold3,12-step,10,169.0,232.16,Ridge (same companies)
+Accenture,2025-07,fold3,12-step,10,218.0,263.698,Ridge (same companies)
+Tech Mahindra,2025-07,fold3,12-step,10,78.0,114.392,Ridge (same companies)
+Infosys,2025-08,fold3,12-step,11,1198.0,547.522,Ridge (same companies)
+Cognizant,2025-08,fold3,12-step,11,792.0,671.07,Ridge (same companies)
+Wipro,2025-08,fold3,12-step,11,433.0,367.482,Ridge (same companies)
+Mastech Digital,2025-08,fold3,12-step,11,102.0,252.6,Ridge (same companies)
+HCL America,2025-08,fold3,12-step,11,203.0,266.048,Ridge (same companies)
+Capgemini America,2025-08,fold3,12-step,11,185.0,229.866,Ridge (same companies)
+Accenture,2025-08,fold3,12-step,11,154.0,250.671,Ridge (same companies)
+Tech Mahindra,2025-08,fold3,12-step,11,70.0,103.9,Ridge (same companies)
+Infosys,2025-09,fold3,12-step,12,2973.0,529.414,Ridge (same companies)
+Cognizant,2025-09,fold3,12-step,12,675.0,580.641,Ridge (same companies)
+Wipro,2025-09,fold3,12-step,12,319.0,301.911,Ridge (same companies)
+Mastech Digital,2025-09,fold3,12-step,12,132.0,221.319,Ridge (same companies)
+HCL America,2025-09,fold3,12-step,12,200.0,243.089,Ridge (same companies)
+Capgemini America,2025-09,fold3,12-step,12,209.0,202.756,Ridge (same companies)
+Accenture,2025-09,fold3,12-step,12,171.0,216.312,Ridge (same companies)
+Tech Mahindra,2025-09,fold3,12-step,12,69.0,98.699,Ridge (same companies)
+Infosys,2022-10,fold1,12-step,1,3191.0,1674.705,Ridge + revenue
+Cognizant,2022-10,fold1,12-step,1,1026.0,550.034,Ridge + revenue
+Wipro,2022-10,fold1,12-step,1,247.0,290.214,Ridge + revenue
+Mastech Digital,2022-10,fold1,12-step,1,288.0,309.978,Ridge + revenue
+HCL America,2022-10,fold1,12-step,1,205.0,162.542,Ridge + revenue
+Capgemini America,2022-10,fold1,12-step,1,163.0,191.686,Ridge + revenue
+Accenture,2022-10,fold1,12-step,1,187.0,141.748,Ridge + revenue
+Tech Mahindra,2022-10,fold1,12-step,1,63.0,74.023,Ridge + revenue
+Infosys,2022-10,fold1,1-step,1,3191.0,1674.705,Ridge + revenue
+Infosys,2022-11,fold1,1-step,1,2420.0,1907.429,Ridge + revenue
+Infosys,2022-12,fold1,1-step,1,2370.0,1976.535,Ridge + revenue
+Infosys,2023-01,fold1,1-step,1,427.0,2159.263,Ridge + revenue
+Infosys,2023-02,fold1,1-step,1,2213.0,1772.749,Ridge + revenue
+Infosys,2023-03,fold1,1-step,1,3881.0,2387.529,Ridge + revenue
+Infosys,2023-04,fold1,1-step,1,8561.0,3317.663,Ridge + revenue
+Infosys,2023-05,fold1,1-step,1,6066.0,3260.108,Ridge + revenue
+Infosys,2023-06,fold1,1-step,1,1694.0,2662.486,Ridge + revenue
+Infosys,2023-07,fold1,1-step,1,1200.0,1649.277,Ridge + revenue
+Infosys,2023-08,fold1,1-step,1,3274.0,1574.296,Ridge + revenue
+Infosys,2023-09,fold1,1-step,1,1814.0,1319.004,Ridge + revenue
+Cognizant,2022-10,fold1,1-step,1,1026.0,550.034,Ridge + revenue
+Cognizant,2022-11,fold1,1-step,1,848.0,547.551,Ridge + revenue
+Cognizant,2022-12,fold1,1-step,1,592.0,569.127,Ridge + revenue
+Cognizant,2023-01,fold1,1-step,1,844.0,615.757,Ridge + revenue
+Cognizant,2023-02,fold1,1-step,1,895.0,702.682,Ridge + revenue
+Cognizant,2023-03,fold1,1-step,1,1148.0,806.134,Ridge + revenue
+Cognizant,2023-04,fold1,1-step,1,884.0,962.747,Ridge + revenue
+Cognizant,2023-05,fold1,1-step,1,2063.0,1048.822,Ridge + revenue
+Cognizant,2023-06,fold1,1-step,1,1126.0,1099.926,Ridge + revenue
+Cognizant,2023-07,fold1,1-step,1,784.0,807.984,Ridge + revenue
+Cognizant,2023-08,fold1,1-step,1,982.0,707.458,Ridge + revenue
+Cognizant,2023-09,fold1,1-step,1,1384.0,593.455,Ridge + revenue
+Wipro,2022-10,fold1,1-step,1,247.0,290.214,Ridge + revenue
+Wipro,2022-11,fold1,1-step,1,391.0,253.701,Ridge + revenue
+Wipro,2022-12,fold1,1-step,1,481.0,345.894,Ridge + revenue
+Wipro,2023-01,fold1,1-step,1,648.0,295.732,Ridge + revenue
+Wipro,2023-02,fold1,1-step,1,636.0,409.121,Ridge + revenue
+Wipro,2023-03,fold1,1-step,1,486.0,574.99,Ridge + revenue
+Wipro,2023-04,fold1,1-step,1,2763.0,745.504,Ridge + revenue
+Wipro,2023-05,fold1,1-step,1,1218.0,875.993,Ridge + revenue
+Wipro,2023-06,fold1,1-step,1,351.0,678.194,Ridge + revenue
+Wipro,2023-07,fold1,1-step,1,353.0,565.262,Ridge + revenue
+Wipro,2023-08,fold1,1-step,1,974.0,373.542,Ridge + revenue
+Wipro,2023-09,fold1,1-step,1,1620.0,412.466,Ridge + revenue
+Mastech Digital,2022-10,fold1,1-step,1,288.0,309.978,Ridge + revenue
+Mastech Digital,2022-11,fold1,1-step,1,336.0,283.955,Ridge + revenue
+Mastech Digital,2022-12,fold1,1-step,1,228.0,310.786,Ridge + revenue
+Mastech Digital,2023-01,fold1,1-step,1,366.0,344.908,Ridge + revenue
+Mastech Digital,2023-02,fold1,1-step,1,354.0,423.89,Ridge + revenue
+Mastech Digital,2023-03,fold1,1-step,1,258.0,468.153,Ridge + revenue
+Mastech Digital,2023-04,fold1,1-step,1,168.0,485.998,Ridge + revenue
+Mastech Digital,2023-05,fold1,1-step,1,204.0,405.379,Ridge + revenue
+Mastech Digital,2023-06,fold1,1-step,1,210.0,338.551,Ridge + revenue
+Mastech Digital,2023-07,fold1,1-step,1,186.0,295.923,Ridge + revenue
+Mastech Digital,2023-08,fold1,1-step,1,462.0,250.684,Ridge + revenue
+Mastech Digital,2023-09,fold1,1-step,1,360.0,266.294,Ridge + revenue
+HCL America,2022-10,fold1,1-step,1,205.0,162.542,Ridge + revenue
+HCL America,2022-11,fold1,1-step,1,219.0,162.876,Ridge + revenue
+HCL America,2022-12,fold1,1-step,1,207.0,178.723,Ridge + revenue
+HCL America,2023-01,fold1,1-step,1,246.0,205.415,Ridge + revenue
+HCL America,2023-02,fold1,1-step,1,218.0,236.291,Ridge + revenue
+HCL America,2023-03,fold1,1-step,1,308.0,266.31,Ridge + revenue
+HCL America,2023-04,fold1,1-step,1,271.0,294.415,Ridge + revenue
+HCL America,2023-05,fold1,1-step,1,603.0,339.774,Ridge + revenue
+HCL America,2023-06,fold1,1-step,1,262.0,336.344,Ridge + revenue
+HCL America,2023-07,fold1,1-step,1,201.0,249.574,Ridge + revenue
+HCL America,2023-08,fold1,1-step,1,269.0,206.746,Ridge + revenue
+HCL America,2023-09,fold1,1-step,1,405.0,171.926,Ridge + revenue
+Capgemini America,2022-10,fold1,1-step,1,163.0,191.686,Ridge + revenue
+Capgemini America,2022-11,fold1,1-step,1,163.0,182.968,Ridge + revenue
+Capgemini America,2022-12,fold1,1-step,1,182.0,185.71,Ridge + revenue
+Capgemini America,2023-01,fold1,1-step,1,172.0,208.406,Ridge + revenue
+Capgemini America,2023-02,fold1,1-step,1,148.0,238.17,Ridge + revenue
+Capgemini America,2023-03,fold1,1-step,1,317.0,266.812,Ridge + revenue
+Capgemini America,2023-04,fold1,1-step,1,335.0,307.0,Ridge + revenue
+Capgemini America,2023-05,fold1,1-step,1,287.0,346.82,Ridge + revenue
+Capgemini America,2023-06,fold1,1-step,1,731.0,361.975,Ridge + revenue
+Capgemini America,2023-07,fold1,1-step,1,163.0,304.222,Ridge + revenue
+Capgemini America,2023-08,fold1,1-step,1,210.0,223.417,Ridge + revenue
+Capgemini America,2023-09,fold1,1-step,1,346.0,195.269,Ridge + revenue
+Accenture,2022-10,fold1,1-step,1,187.0,141.748,Ridge + revenue
+Accenture,2022-11,fold1,1-step,1,181.0,143.714,Ridge + revenue
+Accenture,2022-12,fold1,1-step,1,142.0,156.414,Ridge + revenue
+Accenture,2023-01,fold1,1-step,1,117.0,169.144,Ridge + revenue
+Accenture,2023-02,fold1,1-step,1,168.0,186.089,Ridge + revenue
+Accenture,2023-03,fold1,1-step,1,227.0,210.852,Ridge + revenue
+Accenture,2023-04,fold1,1-step,1,677.0,251.959,Ridge + revenue
+Accenture,2023-05,fold1,1-step,1,212.0,390.179,Ridge + revenue
+Accenture,2023-06,fold1,1-step,1,186.0,251.332,Ridge + revenue
+Accenture,2023-07,fold1,1-step,1,147.0,219.505,Ridge + revenue
+Accenture,2023-08,fold1,1-step,1,463.0,156.075,Ridge + revenue
+Accenture,2023-09,fold1,1-step,1,256.0,176.554,Ridge + revenue
+Tech Mahindra,2022-10,fold1,1-step,1,63.0,74.023,Ridge + revenue
+Tech Mahindra,2022-11,fold1,1-step,1,50.0,69.517,Ridge + revenue
+Tech Mahindra,2022-12,fold1,1-step,1,55.0,69.35,Ridge + revenue
+Tech Mahindra,2023-01,fold1,1-step,1,50.0,79.254,Ridge + revenue
+Tech Mahindra,2023-02,fold1,1-step,1,75.0,82.654,Ridge + revenue
+Tech Mahindra,2023-03,fold1,1-step,1,68.0,107.493,Ridge + revenue
+Tech Mahindra,2023-04,fold1,1-step,1,93.0,113.196,Ridge + revenue
+Tech Mahindra,2023-05,fold1,1-step,1,273.0,148.508,Ridge + revenue
+Tech Mahindra,2023-06,fold1,1-step,1,141.0,153.857,Ridge + revenue
+Tech Mahindra,2023-07,fold1,1-step,1,86.0,114.25,Ridge + revenue
+Tech Mahindra,2023-08,fold1,1-step,1,82.0,97.877,Ridge + revenue
+Tech Mahindra,2023-09,fold1,1-step,1,213.0,79.138,Ridge + revenue
+Infosys,2022-11,fold1,12-step,2,2420.0,1464.415,Ridge + revenue
+Cognizant,2022-11,fold1,12-step,2,848.0,485.529,Ridge + revenue
+Wipro,2022-11,fold1,12-step,2,391.0,272.649,Ridge + revenue
+Mastech Digital,2022-11,fold1,12-step,2,336.0,287.015,Ridge + revenue
+HCL America,2022-11,fold1,12-step,2,219.0,155.893,Ridge + revenue
+Capgemini America,2022-11,fold1,12-step,2,163.0,180.457,Ridge + revenue
+Accenture,2022-11,fold1,12-step,2,181.0,130.055,Ridge + revenue
+Tech Mahindra,2022-11,fold1,12-step,2,50.0,68.108,Ridge + revenue
+Infosys,2022-12,fold1,12-step,3,2370.0,2328.087,Ridge + revenue
+Cognizant,2022-12,fold1,12-step,3,592.0,632.393,Ridge + revenue
+Wipro,2022-12,fold1,12-step,3,481.0,386.24,Ridge + revenue
+Mastech Digital,2022-12,fold1,12-step,3,228.0,381.135,Ridge + revenue
+HCL America,2022-12,fold1,12-step,3,207.0,195.017,Ridge + revenue
+Capgemini America,2022-12,fold1,12-step,3,182.0,237.813,Ridge + revenue
+Accenture,2022-12,fold1,12-step,3,142.0,171.092,Ridge + revenue
+Tech Mahindra,2022-12,fold1,12-step,3,55.0,80.919,Ridge + revenue
+Infosys,2023-01,fold1,12-step,4,427.0,2615.81,Ridge + revenue
+Cognizant,2023-01,fold1,12-step,4,844.0,728.07,Ridge + revenue
+Wipro,2023-01,fold1,12-step,4,648.0,354.935,Ridge + revenue
+Mastech Digital,2023-01,fold1,12-step,4,366.0,459.515,Ridge + revenue
+HCL America,2023-01,fold1,12-step,4,246.0,224.192,Ridge + revenue
+Capgemini America,2023-01,fold1,12-step,4,172.0,258.74,Ridge + revenue
+Accenture,2023-01,fold1,12-step,4,117.0,187.058,Ridge + revenue
+Tech Mahindra,2023-01,fold1,12-step,4,50.0,96.189,Ridge + revenue
+Infosys,2023-02,fold1,12-step,5,2213.0,2637.914,Ridge + revenue
+Cognizant,2023-02,fold1,12-step,5,895.0,770.983,Ridge + revenue
+Wipro,2023-02,fold1,12-step,5,636.0,396.41,Ridge + revenue
+Mastech Digital,2023-02,fold1,12-step,5,354.0,500.282,Ridge + revenue
+HCL America,2023-02,fold1,12-step,5,218.0,239.071,Ridge + revenue
+Capgemini America,2023-02,fold1,12-step,5,148.0,280.218,Ridge + revenue
+Accenture,2023-02,fold1,12-step,5,168.0,205.31,Ridge + revenue
+Tech Mahindra,2023-02,fold1,12-step,5,75.0,96.111,Ridge + revenue
+Infosys,2023-03,fold1,12-step,6,3881.0,5738.981,Ridge + revenue
+Cognizant,2023-03,fold1,12-step,6,1148.0,984.155,Ridge + revenue
+Wipro,2023-03,fold1,12-step,6,486.0,577.48,Ridge + revenue
+Mastech Digital,2023-03,fold1,12-step,6,258.0,556.773,Ridge + revenue
+HCL America,2023-03,fold1,12-step,6,308.0,246.311,Ridge + revenue
+Capgemini America,2023-03,fold1,12-step,6,317.0,325.893,Ridge + revenue
+Accenture,2023-03,fold1,12-step,6,227.0,203.53,Ridge + revenue
+Tech Mahindra,2023-03,fold1,12-step,6,68.0,104.705,Ridge + revenue
+Infosys,2023-04,fold1,12-step,7,8561.0,8706.199,Ridge + revenue
+Cognizant,2023-04,fold1,12-step,7,884.0,1144.934,Ridge + revenue
+Wipro,2023-04,fold1,12-step,7,2763.0,842.328,Ridge + revenue
+Mastech Digital,2023-04,fold1,12-step,7,168.0,625.096,Ridge + revenue
+HCL America,2023-04,fold1,12-step,7,271.0,279.069,Ridge + revenue
+Capgemini America,2023-04,fold1,12-step,7,335.0,369.053,Ridge + revenue
+Accenture,2023-04,fold1,12-step,7,677.0,245.797,Ridge + revenue
+Tech Mahindra,2023-04,fold1,12-step,7,93.0,121.413,Ridge + revenue
+Infosys,2023-05,fold1,12-step,8,6066.0,7887.099,Ridge + revenue
+Cognizant,2023-05,fold1,12-step,8,2063.0,1408.52,Ridge + revenue
+Wipro,2023-05,fold1,12-step,8,1218.0,981.046,Ridge + revenue
+Mastech Digital,2023-05,fold1,12-step,8,204.0,731.202,Ridge + revenue
+HCL America,2023-05,fold1,12-step,8,603.0,344.48,Ridge + revenue
+Capgemini America,2023-05,fold1,12-step,8,287.0,436.594,Ridge + revenue
+Accenture,2023-05,fold1,12-step,8,212.0,306.282,Ridge + revenue
+Tech Mahindra,2023-05,fold1,12-step,8,273.0,172.238,Ridge + revenue
+Infosys,2023-06,fold1,12-step,9,1694.0,7633.93,Ridge + revenue
+Cognizant,2023-06,fold1,12-step,9,1126.0,1292.275,Ridge + revenue
+Wipro,2023-06,fold1,12-step,9,351.0,891.383,Ridge + revenue
+Mastech Digital,2023-06,fold1,12-step,9,210.0,730.725,Ridge + revenue
+HCL America,2023-06,fold1,12-step,9,262.0,299.053,Ridge + revenue
+Capgemini America,2023-06,fold1,12-step,9,731.0,467.452,Ridge + revenue
+Accenture,2023-06,fold1,12-step,9,186.0,268.314,Ridge + revenue
+Tech Mahindra,2023-06,fold1,12-step,9,141.0,154.269,Ridge + revenue
+Infosys,2023-07,fold1,12-step,10,1200.0,6473.458,Ridge + revenue
+Cognizant,2023-07,fold1,12-step,10,784.0,1078.195,Ridge + revenue
+Wipro,2023-07,fold1,12-step,10,353.0,837.494,Ridge + revenue
+Mastech Digital,2023-07,fold1,12-step,10,186.0,668.252,Ridge + revenue
+HCL America,2023-07,fold1,12-step,10,201.0,264.063,Ridge + revenue
+Capgemini America,2023-07,fold1,12-step,10,163.0,364.086,Ridge + revenue
+Accenture,2023-07,fold1,12-step,10,147.0,245.32,Ridge + revenue
+Tech Mahindra,2023-07,fold1,12-step,10,86.0,127.19,Ridge + revenue
+Infosys,2023-08,fold1,12-step,11,3274.0,5253.317,Ridge + revenue
+Cognizant,2023-08,fold1,12-step,11,982.0,818.237,Ridge + revenue
+Wipro,2023-08,fold1,12-step,11,974.0,519.505,Ridge + revenue
+Mastech Digital,2023-08,fold1,12-step,11,462.0,489.952,Ridge + revenue
+HCL America,2023-08,fold1,12-step,11,269.0,185.495,Ridge + revenue
+Capgemini America,2023-08,fold1,12-step,11,210.0,296.034,Ridge + revenue
+Accenture,2023-08,fold1,12-step,11,463.0,180.88,Ridge + revenue
+Tech Mahindra,2023-08,fold1,12-step,11,82.0,90.163,Ridge + revenue
+Infosys,2023-09,fold1,12-step,12,1814.0,4151.948,Ridge + revenue
+Cognizant,2023-09,fold1,12-step,12,1384.0,723.029,Ridge + revenue
+Wipro,2023-09,fold1,12-step,12,1620.0,525.26,Ridge + revenue
+Mastech Digital,2023-09,fold1,12-step,12,360.0,432.65,Ridge + revenue
+HCL America,2023-09,fold1,12-step,12,405.0,166.619,Ridge + revenue
+Capgemini America,2023-09,fold1,12-step,12,346.0,253.729,Ridge + revenue
+Accenture,2023-09,fold1,12-step,12,256.0,157.035,Ridge + revenue
+Tech Mahindra,2023-09,fold1,12-step,12,213.0,79.715,Ridge + revenue
+Infosys,2023-10,fold2,12-step,1,1198.0,1460.292,Ridge + revenue
+Cognizant,2023-10,fold2,12-step,1,624.0,660.114,Ridge + revenue
+Wipro,2023-10,fold2,12-step,1,387.0,422.754,Ridge + revenue
+Mastech Digital,2023-10,fold2,12-step,1,570.0,216.093,Ridge + revenue
+HCL America,2023-10,fold2,12-step,1,178.0,178.075,Ridge + revenue
+Capgemini America,2023-10,fold2,12-step,1,284.0,172.642,Ridge + revenue
+Accenture,2023-10,fold2,12-step,1,110.0,151.618,Ridge + revenue
+Tech Mahindra,2023-10,fold2,12-step,1,83.0,78.172,Ridge + revenue
+Infosys,2023-10,fold2,1-step,1,1198.0,1460.292,Ridge + revenue
+Infosys,2023-11,fold2,1-step,1,1003.0,1285.588,Ridge + revenue
+Infosys,2023-12,fold2,1-step,1,508.0,1258.329,Ridge + revenue
+Infosys,2024-01,fold2,1-step,1,698.0,1000.09,Ridge + revenue
+Infosys,2024-02,fold2,1-step,1,826.0,1551.23,Ridge + revenue
+Infosys,2024-03,fold2,1-step,1,1224.0,1904.109,Ridge + revenue
+Infosys,2024-04,fold2,1-step,1,3448.0,2446.972,Ridge + revenue
+Infosys,2024-05,fold2,1-step,1,3622.0,2812.988,Ridge + revenue
+Infosys,2024-06,fold2,1-step,1,1249.0,2109.233,Ridge + revenue
+Infosys,2024-07,fold2,1-step,1,488.0,1513.466,Ridge + revenue
+Infosys,2024-08,fold2,1-step,1,373.0,1329.286,Ridge + revenue
+Infosys,2024-09,fold2,1-step,1,745.0,912.635,Ridge + revenue
+Cognizant,2023-10,fold2,1-step,1,624.0,660.114,Ridge + revenue
+Cognizant,2023-11,fold2,1-step,1,502.0,520.724,Ridge + revenue
+Cognizant,2023-12,fold2,1-step,1,376.0,522.557,Ridge + revenue
+Cognizant,2024-01,fold2,1-step,1,409.0,558.868,Ridge + revenue
+Cognizant,2024-02,fold2,1-step,1,532.0,664.292,Ridge + revenue
+Cognizant,2024-03,fold2,1-step,1,747.0,825.474,Ridge + revenue
+Cognizant,2024-04,fold2,1-step,1,1006.0,948.435,Ridge + revenue
+Cognizant,2024-05,fold2,1-step,1,2449.0,1155.962,Ridge + revenue
+Cognizant,2024-06,fold2,1-step,1,1631.0,1264.299,Ridge + revenue
+Cognizant,2024-07,fold2,1-step,1,927.0,967.573,Ridge + revenue
+Cognizant,2024-08,fold2,1-step,1,922.0,799.537,Ridge + revenue
+Cognizant,2024-09,fold2,1-step,1,773.0,709.988,Ridge + revenue
+Wipro,2023-10,fold2,1-step,1,387.0,422.754,Ridge + revenue
+Wipro,2023-11,fold2,1-step,1,423.0,326.174,Ridge + revenue
+Wipro,2023-12,fold2,1-step,1,215.0,391.099,Ridge + revenue
+Wipro,2024-01,fold2,1-step,1,191.0,363.673,Ridge + revenue
+Wipro,2024-02,fold2,1-step,1,332.0,425.863,Ridge + revenue
+Wipro,2024-03,fold2,1-step,1,320.0,520.942,Ridge + revenue
+Wipro,2024-04,fold2,1-step,1,1244.0,690.271,Ridge + revenue
+Wipro,2024-05,fold2,1-step,1,640.0,833.325,Ridge + revenue
+Wipro,2024-06,fold2,1-step,1,351.0,544.366,Ridge + revenue
+Wipro,2024-07,fold2,1-step,1,359.0,465.589,Ridge + revenue
+Wipro,2024-08,fold2,1-step,1,534.0,443.823,Ridge + revenue
+Wipro,2024-09,fold2,1-step,1,295.0,410.313,Ridge + revenue
+Mastech Digital,2023-10,fold2,1-step,1,570.0,216.093,Ridge + revenue
+Mastech Digital,2023-11,fold2,1-step,1,222.0,241.788,Ridge + revenue
+Mastech Digital,2023-12,fold2,1-step,1,144.0,196.024,Ridge + revenue
+Mastech Digital,2024-01,fold2,1-step,1,144.0,230.483,Ridge + revenue
+Mastech Digital,2024-02,fold2,1-step,1,186.0,252.4,Ridge + revenue
+Mastech Digital,2024-03,fold2,1-step,1,156.0,289.7,Ridge + revenue
+Mastech Digital,2024-04,fold2,1-step,1,204.0,305.025,Ridge + revenue
+Mastech Digital,2024-05,fold2,1-step,1,276.0,350.8,Ridge + revenue
+Mastech Digital,2024-06,fold2,1-step,1,240.0,357.119,Ridge + revenue
+Mastech Digital,2024-07,fold2,1-step,1,318.0,302.762,Ridge + revenue
+Mastech Digital,2024-08,fold2,1-step,1,282.0,311.563,Ridge + revenue
+Mastech Digital,2024-09,fold2,1-step,1,240.0,241.09,Ridge + revenue
+HCL America,2023-10,fold2,1-step,1,178.0,178.075,Ridge + revenue
+HCL America,2023-11,fold2,1-step,1,243.0,144.926,Ridge + revenue
+HCL America,2023-12,fold2,1-step,1,151.0,167.521,Ridge + revenue
+HCL America,2024-01,fold2,1-step,1,177.0,166.881,Ridge + revenue
+HCL America,2024-02,fold2,1-step,1,156.0,203.659,Ridge + revenue
+HCL America,2024-03,fold2,1-step,1,210.0,236.405,Ridge + revenue
+HCL America,2024-04,fold2,1-step,1,166.0,277.53,Ridge + revenue
+HCL America,2024-05,fold2,1-step,1,1304.0,296.362,Ridge + revenue
+HCL America,2024-06,fold2,1-step,1,225.0,471.165,Ridge + revenue
+HCL America,2024-07,fold2,1-step,1,224.0,263.791,Ridge + revenue
+HCL America,2024-08,fold2,1-step,1,285.0,262.011,Ridge + revenue
+HCL America,2024-09,fold2,1-step,1,342.0,214.044,Ridge + revenue
+Capgemini America,2023-10,fold2,1-step,1,284.0,172.642,Ridge + revenue
+Capgemini America,2023-11,fold2,1-step,1,163.0,157.196,Ridge + revenue
+Capgemini America,2023-12,fold2,1-step,1,152.0,153.708,Ridge + revenue
+Capgemini America,2024-01,fold2,1-step,1,114.0,172.159,Ridge + revenue
+Capgemini America,2024-02,fold2,1-step,1,202.0,183.856,Ridge + revenue
+Capgemini America,2024-03,fold2,1-step,1,77.0,269.499,Ridge + revenue
+Capgemini America,2024-04,fold2,1-step,1,56.0,247.439,Ridge + revenue
+Capgemini America,2024-05,fold2,1-step,1,278.0,249.622,Ridge + revenue
+Capgemini America,2024-06,fold2,1-step,1,665.0,365.389,Ridge + revenue
+Capgemini America,2024-07,fold2,1-step,1,147.0,304.678,Ridge + revenue
+Capgemini America,2024-08,fold2,1-step,1,276.0,189.213,Ridge + revenue
+Capgemini America,2024-09,fold2,1-step,1,255.0,212.614,Ridge + revenue
+Accenture,2023-10,fold2,1-step,1,110.0,151.618,Ridge + revenue
+Accenture,2023-11,fold2,1-step,1,124.0,130.446,Ridge + revenue
+Accenture,2023-12,fold2,1-step,1,139.0,136.749,Ridge + revenue
+Accenture,2024-01,fold2,1-step,1,163.0,146.86,Ridge + revenue
+Accenture,2024-02,fold2,1-step,1,193.0,186.496,Ridge + revenue
+Accenture,2024-03,fold2,1-step,1,164.0,234.77,Ridge + revenue
+Accenture,2024-04,fold2,1-step,1,896.0,288.101,Ridge + revenue
+Accenture,2024-05,fold2,1-step,1,344.0,408.247,Ridge + revenue
+Accenture,2024-06,fold2,1-step,1,242.0,296.245,Ridge + revenue
+Accenture,2024-07,fold2,1-step,1,210.0,259.435,Ridge + revenue
+Accenture,2024-08,fold2,1-step,1,314.0,237.911,Ridge + revenue
+Accenture,2024-09,fold2,1-step,1,246.0,198.352,Ridge + revenue
+Tech Mahindra,2023-10,fold2,1-step,1,83.0,78.172,Ridge + revenue
+Tech Mahindra,2023-11,fold2,1-step,1,49.0,58.407,Ridge + revenue
+Tech Mahindra,2023-12,fold2,1-step,1,43.0,60.899,Ridge + revenue
+Tech Mahindra,2024-01,fold2,1-step,1,55.0,63.659,Ridge + revenue
+Tech Mahindra,2024-02,fold2,1-step,1,57.0,81.112,Ridge + revenue
+Tech Mahindra,2024-03,fold2,1-step,1,78.0,93.285,Ridge + revenue
+Tech Mahindra,2024-04,fold2,1-step,1,103.0,116.981,Ridge + revenue
+Tech Mahindra,2024-05,fold2,1-step,1,405.0,145.577,Ridge + revenue
+Tech Mahindra,2024-06,fold2,1-step,1,194.0,184.291,Ridge + revenue
+Tech Mahindra,2024-07,fold2,1-step,1,75.0,128.523,Ridge + revenue
+Tech Mahindra,2024-08,fold2,1-step,1,68.0,98.765,Ridge + revenue
+Tech Mahindra,2024-09,fold2,1-step,1,99.0,91.875,Ridge + revenue
+Infosys,2023-11,fold2,12-step,2,1003.0,1134.681,Ridge + revenue
+Cognizant,2023-11,fold2,12-step,2,502.0,496.58,Ridge + revenue
+Wipro,2023-11,fold2,12-step,2,423.0,298.833,Ridge + revenue
+Mastech Digital,2023-11,fold2,12-step,2,222.0,171.653,Ridge + revenue
+HCL America,2023-11,fold2,12-step,2,243.0,136.141,Ridge + revenue
+Capgemini America,2023-11,fold2,12-step,2,163.0,135.465,Ridge + revenue
+Accenture,2023-11,fold2,12-step,2,124.0,129.273,Ridge + revenue
+Tech Mahindra,2023-11,fold2,12-step,2,49.0,57.819,Ridge + revenue
+Infosys,2023-12,fold2,12-step,3,508.0,1469.18,Ridge + revenue
+Cognizant,2023-12,fold2,12-step,3,376.0,633.165,Ridge + revenue
+Wipro,2023-12,fold2,12-step,3,215.0,555.086,Ridge + revenue
+Mastech Digital,2023-12,fold2,12-step,3,144.0,264.107,Ridge + revenue
+HCL America,2023-12,fold2,12-step,3,151.0,197.566,Ridge + revenue
+Capgemini America,2023-12,fold2,12-step,3,152.0,193.627,Ridge + revenue
+Accenture,2023-12,fold2,12-step,3,139.0,188.978,Ridge + revenue
+Tech Mahindra,2023-12,fold2,12-step,3,43.0,86.106,Ridge + revenue
+Infosys,2024-01,fold2,12-step,4,698.0,1175.798,Ridge + revenue
+Cognizant,2024-01,fold2,12-step,4,409.0,717.453,Ridge + revenue
+Wipro,2024-01,fold2,12-step,4,191.0,624.99,Ridge + revenue
+Mastech Digital,2024-01,fold2,12-step,4,144.0,293.134,Ridge + revenue
+HCL America,2024-01,fold2,12-step,4,177.0,221.854,Ridge + revenue
+Capgemini America,2024-01,fold2,12-step,4,114.0,210.958,Ridge + revenue
+Accenture,2024-01,fold2,12-step,4,163.0,189.401,Ridge + revenue
+Tech Mahindra,2024-01,fold2,12-step,4,55.0,96.023,Ridge + revenue
+Infosys,2024-02,fold2,12-step,5,826.0,1583.869,Ridge + revenue
+Cognizant,2024-02,fold2,12-step,5,532.0,759.535,Ridge + revenue
+Wipro,2024-02,fold2,12-step,5,332.0,634.676,Ridge + revenue
+Mastech Digital,2024-02,fold2,12-step,5,186.0,304.648,Ridge + revenue
+HCL America,2024-02,fold2,12-step,5,156.0,230.357,Ridge + revenue
+Capgemini America,2024-02,fold2,12-step,5,202.0,215.325,Ridge + revenue
+Accenture,2024-02,fold2,12-step,5,193.0,214.772,Ridge + revenue
+Tech Mahindra,2024-02,fold2,12-step,5,57.0,106.384,Ridge + revenue
+Infosys,2024-03,fold2,12-step,6,1224.0,1933.778,Ridge + revenue
+Cognizant,2024-03,fold2,12-step,6,747.0,867.138,Ridge + revenue
+Wipro,2024-03,fold2,12-step,6,320.0,675.345,Ridge + revenue
+Mastech Digital,2024-03,fold2,12-step,6,156.0,321.879,Ridge + revenue
+HCL America,2024-03,fold2,12-step,6,210.0,276.275,Ridge + revenue
+Capgemini America,2024-03,fold2,12-step,6,77.0,274.514,Ridge + revenue
+Accenture,2024-03,fold2,12-step,6,164.0,261.706,Ridge + revenue
+Tech Mahindra,2024-03,fold2,12-step,6,78.0,117.784,Ridge + revenue
+Infosys,2024-04,fold2,12-step,7,3448.0,6852.336,Ridge + revenue
+Cognizant,2024-04,fold2,12-step,7,1006.0,1394.641,Ridge + revenue
+Wipro,2024-04,fold2,12-step,7,1244.0,945.645,Ridge + revenue
+Mastech Digital,2024-04,fold2,12-step,7,204.0,552.921,Ridge + revenue
+HCL America,2024-04,fold2,12-step,7,166.0,438.714,Ridge + revenue
+Capgemini America,2024-04,fold2,12-step,7,56.0,332.014,Ridge + revenue
+Accenture,2024-04,fold2,12-step,7,896.0,304.729,Ridge + revenue
+Tech Mahindra,2024-04,fold2,12-step,7,103.0,121.123,Ridge + revenue
+Infosys,2024-05,fold2,12-step,8,3622.0,2117.393,Ridge + revenue
+Cognizant,2024-05,fold2,12-step,8,2449.0,1028.152,Ridge + revenue
+Wipro,2024-05,fold2,12-step,8,640.0,838.653,Ridge + revenue
+Mastech Digital,2024-05,fold2,12-step,8,276.0,346.084,Ridge + revenue
+HCL America,2024-05,fold2,12-step,8,1304.0,358.944,Ridge + revenue
+Capgemini America,2024-05,fold2,12-step,8,278.0,325.629,Ridge + revenue
+Accenture,2024-05,fold2,12-step,8,344.0,293.181,Ridge + revenue
+Tech Mahindra,2024-05,fold2,12-step,8,405.0,180.01,Ridge + revenue
+Infosys,2024-06,fold2,12-step,9,1249.0,1666.172,Ridge + revenue
+Cognizant,2024-06,fold2,12-step,9,1631.0,864.048,Ridge + revenue
+Wipro,2024-06,fold2,12-step,9,351.0,639.073,Ridge + revenue
+Mastech Digital,2024-06,fold2,12-step,9,240.0,341.543,Ridge + revenue
+HCL America,2024-06,fold2,12-step,9,225.0,304.224,Ridge + revenue
+Capgemini America,2024-06,fold2,12-step,9,665.0,361.231,Ridge + revenue
+Accenture,2024-06,fold2,12-step,9,242.0,293.051,Ridge + revenue
+Tech Mahindra,2024-06,fold2,12-step,9,194.0,154.589,Ridge + revenue
+Infosys,2024-07,fold2,12-step,10,488.0,1540.847,Ridge + revenue
+Cognizant,2024-07,fold2,12-step,10,927.0,786.081,Ridge + revenue
+Wipro,2024-07,fold2,12-step,10,359.0,646.538,Ridge + revenue
+Mastech Digital,2024-07,fold2,12-step,10,318.0,335.359,Ridge + revenue
+HCL America,2024-07,fold2,12-step,10,224.0,287.935,Ridge + revenue
+Capgemini America,2024-07,fold2,12-step,10,147.0,291.319,Ridge + revenue
+Accenture,2024-07,fold2,12-step,10,210.0,286.97,Ridge + revenue
+Tech Mahindra,2024-07,fold2,12-step,10,75.0,143.771,Ridge + revenue
+Infosys,2024-08,fold2,12-step,11,373.0,1498.425,Ridge + revenue
+Cognizant,2024-08,fold2,12-step,11,922.0,740.514,Ridge + revenue
+Wipro,2024-08,fold2,12-step,11,534.0,667.302,Ridge + revenue
+Mastech Digital,2024-08,fold2,12-step,11,282.0,340.922,Ridge + revenue
+HCL America,2024-08,fold2,12-step,11,285.0,249.686,Ridge + revenue
+Capgemini America,2024-08,fold2,12-step,11,276.0,262.839,Ridge + revenue
+Accenture,2024-08,fold2,12-step,11,314.0,273.836,Ridge + revenue
+Tech Mahindra,2024-08,fold2,12-step,11,68.0,125.317,Ridge + revenue
+Infosys,2024-09,fold2,12-step,12,745.0,1236.764,Ridge + revenue
+Cognizant,2024-09,fold2,12-step,12,773.0,685.268,Ridge + revenue
+Wipro,2024-09,fold2,12-step,12,295.0,612.706,Ridge + revenue
+Mastech Digital,2024-09,fold2,12-step,12,240.0,296.118,Ridge + revenue
+HCL America,2024-09,fold2,12-step,12,342.0,233.713,Ridge + revenue
+Capgemini America,2024-09,fold2,12-step,12,255.0,248.68,Ridge + revenue
+Accenture,2024-09,fold2,12-step,12,246.0,227.961,Ridge + revenue
+Tech Mahindra,2024-09,fold2,12-step,12,99.0,124.411,Ridge + revenue
+Infosys,2024-10,fold3,12-step,1,520.0,596.1,Ridge + revenue
+Cognizant,2024-10,fold3,12-step,1,858.0,516.342,Ridge + revenue
+Wipro,2024-10,fold3,12-step,1,271.0,271.308,Ridge + revenue
+Mastech Digital,2024-10,fold3,12-step,1,342.0,242.093,Ridge + revenue
+HCL America,2024-10,fold3,12-step,1,180.0,191.022,Ridge + revenue
+Capgemini America,2024-10,fold3,12-step,1,237.0,178.803,Ridge + revenue
+Accenture,2024-10,fold3,12-step,1,217.0,161.963,Ridge + revenue
+Tech Mahindra,2024-10,fold3,12-step,1,110.0,78.857,Ridge + revenue
+Infosys,2024-10,fold3,1-step,1,520.0,596.1,Ridge + revenue
+Infosys,2024-11,fold3,1-step,1,335.0,527.743,Ridge + revenue
+Infosys,2024-12,fold3,1-step,1,399.0,461.908,Ridge + revenue
+Infosys,2025-01,fold3,1-step,1,258.0,526.466,Ridge + revenue
+Infosys,2025-02,fold3,1-step,1,382.0,538.246,Ridge + revenue
+Infosys,2025-03,fold3,1-step,1,697.0,688.767,Ridge + revenue
+Infosys,2025-04,fold3,1-step,1,774.0,987.272,Ridge + revenue
+Infosys,2025-05,fold3,1-step,1,1381.0,1019.846,Ridge + revenue
+Infosys,2025-06,fold3,1-step,1,4414.0,902.673,Ridge + revenue
+Infosys,2025-07,fold3,1-step,1,866.0,1058.492,Ridge + revenue
+Infosys,2025-08,fold3,1-step,1,1198.0,705.245,Ridge + revenue
+Infosys,2025-09,fold3,1-step,1,2973.0,785.526,Ridge + revenue
+Cognizant,2024-10,fold3,1-step,1,858.0,516.342,Ridge + revenue
+Cognizant,2024-11,fold3,1-step,1,570.0,499.859,Ridge + revenue
+Cognizant,2024-12,fold3,1-step,1,610.0,455.56,Ridge + revenue
+Cognizant,2025-01,fold3,1-step,1,691.0,514.366,Ridge + revenue
+Cognizant,2025-02,fold3,1-step,1,560.0,608.67,Ridge + revenue
+Cognizant,2025-03,fold3,1-step,1,764.0,698.525,Ridge + revenue
+Cognizant,2025-04,fold3,1-step,1,1193.0,842.666,Ridge + revenue
+Cognizant,2025-05,fold3,1-step,1,1692.0,1102.624,Ridge + revenue
+Cognizant,2025-06,fold3,1-step,1,1667.0,1088.298,Ridge + revenue
+Cognizant,2025-07,fold3,1-step,1,961.0,937.395,Ridge + revenue
+Cognizant,2025-08,fold3,1-step,1,792.0,760.253,Ridge + revenue
+Cognizant,2025-09,fold3,1-step,1,675.0,614.763,Ridge + revenue
+Wipro,2024-10,fold3,1-step,1,271.0,271.308,Ridge + revenue
+Wipro,2024-11,fold3,1-step,1,200.0,266.196,Ridge + revenue
+Wipro,2024-12,fold3,1-step,1,245.0,218.03,Ridge + revenue
+Wipro,2025-01,fold3,1-step,1,265.0,241.261,Ridge + revenue
+Wipro,2025-02,fold3,1-step,1,272.0,301.143,Ridge + revenue
+Wipro,2025-03,fold3,1-step,1,278.0,342.458,Ridge + revenue
+Wipro,2025-04,fold3,1-step,1,985.0,467.732,Ridge + revenue
+Wipro,2025-05,fold3,1-step,1,1177.0,567.666,Ridge + revenue
+Wipro,2025-06,fold3,1-step,1,408.0,555.843,Ridge + revenue
+Wipro,2025-07,fold3,1-step,1,400.0,446.498,Ridge + revenue
+Wipro,2025-08,fold3,1-step,1,433.0,408.632,Ridge + revenue
+Wipro,2025-09,fold3,1-step,1,319.0,299.865,Ridge + revenue
+Mastech Digital,2024-10,fold3,1-step,1,342.0,242.093,Ridge + revenue
+Mastech Digital,2024-11,fold3,1-step,1,234.0,211.136,Ridge + revenue
+Mastech Digital,2024-12,fold3,1-step,1,186.0,191.293,Ridge + revenue
+Mastech Digital,2025-01,fold3,1-step,1,156.0,204.408,Ridge + revenue
+Mastech Digital,2025-02,fold3,1-step,1,168.0,222.48,Ridge + revenue
+Mastech Digital,2025-03,fold3,1-step,1,168.0,238.483,Ridge + revenue
+Mastech Digital,2025-04,fold3,1-step,1,210.0,260.315,Ridge + revenue
+Mastech Digital,2025-05,fold3,1-step,1,282.0,293.642,Ridge + revenue
+Mastech Digital,2025-06,fold3,1-step,1,216.0,295.24,Ridge + revenue
+Mastech Digital,2025-07,fold3,1-step,1,204.0,272.351,Ridge + revenue
+Mastech Digital,2025-08,fold3,1-step,1,102.0,233.033,Ridge + revenue
+Mastech Digital,2025-09,fold3,1-step,1,132.0,168.404,Ridge + revenue
+HCL America,2024-10,fold3,1-step,1,180.0,191.022,Ridge + revenue
+HCL America,2024-11,fold3,1-step,1,171.0,178.415,Ridge + revenue
+HCL America,2024-12,fold3,1-step,1,117.0,167.699,Ridge + revenue
+HCL America,2025-01,fold3,1-step,1,119.0,164.782,Ridge + revenue
+HCL America,2025-02,fold3,1-step,1,153.0,178.089,Ridge + revenue
+HCL America,2025-03,fold3,1-step,1,165.0,214.532,Ridge + revenue
+HCL America,2025-04,fold3,1-step,1,176.0,228.081,Ridge + revenue
+HCL America,2025-05,fold3,1-step,1,438.0,339.567,Ridge + revenue
+HCL America,2025-06,fold3,1-step,1,576.0,277.208,Ridge + revenue
+HCL America,2025-07,fold3,1-step,1,180.0,290.44,Ridge + revenue
+HCL America,2025-08,fold3,1-step,1,203.0,226.356,Ridge + revenue
+HCL America,2025-09,fold3,1-step,1,200.0,205.941,Ridge + revenue
+Capgemini America,2024-10,fold3,1-step,1,237.0,178.803,Ridge + revenue
+Capgemini America,2024-11,fold3,1-step,1,133.0,163.701,Ridge + revenue
+Capgemini America,2024-12,fold3,1-step,1,170.0,149.073,Ridge + revenue
+Capgemini America,2025-01,fold3,1-step,1,132.0,159.72,Ridge + revenue
+Capgemini America,2025-02,fold3,1-step,1,146.0,181.748,Ridge + revenue
+Capgemini America,2025-03,fold3,1-step,1,184.0,177.218,Ridge + revenue
+Capgemini America,2025-04,fold3,1-step,1,191.0,190.714,Ridge + revenue
+Capgemini America,2025-05,fold3,1-step,1,348.0,263.453,Ridge + revenue
+Capgemini America,2025-06,fold3,1-step,1,415.0,341.476,Ridge + revenue
+Capgemini America,2025-07,fold3,1-step,1,169.0,251.433,Ridge + revenue
+Capgemini America,2025-08,fold3,1-step,1,185.0,217.037,Ridge + revenue
+Capgemini America,2025-09,fold3,1-step,1,209.0,187.842,Ridge + revenue
+Accenture,2024-10,fold3,1-step,1,217.0,161.963,Ridge + revenue
+Accenture,2024-11,fold3,1-step,1,107.0,163.167,Ridge + revenue
+Accenture,2024-12,fold3,1-step,1,165.0,147.795,Ridge + revenue
+Accenture,2025-01,fold3,1-step,1,159.0,175.556,Ridge + revenue
+Accenture,2025-02,fold3,1-step,1,183.0,194.811,Ridge + revenue
+Accenture,2025-03,fold3,1-step,1,179.0,225.295,Ridge + revenue
+Accenture,2025-04,fold3,1-step,1,441.0,322.864,Ridge + revenue
+Accenture,2025-05,fold3,1-step,1,413.0,332.638,Ridge + revenue
+Accenture,2025-06,fold3,1-step,1,289.0,308.52,Ridge + revenue
+Accenture,2025-07,fold3,1-step,1,218.0,269.518,Ridge + revenue
+Accenture,2025-08,fold3,1-step,1,154.0,235.657,Ridge + revenue
+Accenture,2025-09,fold3,1-step,1,171.0,176.841,Ridge + revenue
+Tech Mahindra,2024-10,fold3,1-step,1,110.0,78.857,Ridge + revenue
+Tech Mahindra,2024-11,fold3,1-step,1,61.0,74.033,Ridge + revenue
+Tech Mahindra,2024-12,fold3,1-step,1,68.0,69.753,Ridge + revenue
+Tech Mahindra,2025-01,fold3,1-step,1,59.0,80.95,Ridge + revenue
+Tech Mahindra,2025-02,fold3,1-step,1,53.0,85.375,Ridge + revenue
+Tech Mahindra,2025-03,fold3,1-step,1,69.0,98.745,Ridge + revenue
+Tech Mahindra,2025-04,fold3,1-step,1,86.0,115.75,Ridge + revenue
+Tech Mahindra,2025-05,fold3,1-step,1,90.0,155.462,Ridge + revenue
+Tech Mahindra,2025-06,fold3,1-step,1,337.0,126.341,Ridge + revenue
+Tech Mahindra,2025-07,fold3,1-step,1,78.0,140.801,Ridge + revenue
+Tech Mahindra,2025-08,fold3,1-step,1,70.0,96.259,Ridge + revenue
+Tech Mahindra,2025-09,fold3,1-step,1,69.0,93.104,Ridge + revenue
+Infosys,2024-11,fold3,12-step,2,335.0,497.307,Ridge + revenue
+Cognizant,2024-11,fold3,12-step,2,570.0,447.768,Ridge + revenue
+Wipro,2024-11,fold3,12-step,2,200.0,255.506,Ridge + revenue
+Mastech Digital,2024-11,fold3,12-step,2,234.0,190.337,Ridge + revenue
+HCL America,2024-11,fold3,12-step,2,171.0,171.949,Ridge + revenue
+Capgemini America,2024-11,fold3,12-step,2,133.0,140.893,Ridge + revenue
+Accenture,2024-11,fold3,12-step,2,107.0,146.531,Ridge + revenue
+Tech Mahindra,2024-11,fold3,12-step,2,61.0,63.816,Ridge + revenue
+Infosys,2024-12,fold3,12-step,3,399.0,527.249,Ridge + revenue
+Cognizant,2024-12,fold3,12-step,3,610.0,501.18,Ridge + revenue
+Wipro,2024-12,fold3,12-step,3,245.0,285.081,Ridge + revenue
+Mastech Digital,2024-12,fold3,12-step,3,186.0,223.458,Ridge + revenue
+HCL America,2024-12,fold3,12-step,3,117.0,181.355,Ridge + revenue
+Capgemini America,2024-12,fold3,12-step,3,170.0,169.622,Ridge + revenue
+Accenture,2024-12,fold3,12-step,3,165.0,176.961,Ridge + revenue
+Tech Mahindra,2024-12,fold3,12-step,3,68.0,72.912,Ridge + revenue
+Infosys,2025-01,fold3,12-step,4,258.0,600.138,Ridge + revenue
+Cognizant,2025-01,fold3,12-step,4,691.0,532.2,Ridge + revenue
+Wipro,2025-01,fold3,12-step,4,265.0,284.655,Ridge + revenue
+Mastech Digital,2025-01,fold3,12-step,4,156.0,231.877,Ridge + revenue
+HCL America,2025-01,fold3,12-step,4,119.0,198.43,Ridge + revenue
+Capgemini America,2025-01,fold3,12-step,4,132.0,168.31,Ridge + revenue
+Accenture,2025-01,fold3,12-step,4,159.0,188.225,Ridge + revenue
+Tech Mahindra,2025-01,fold3,12-step,4,59.0,81.542,Ridge + revenue
+Infosys,2025-02,fold3,12-step,5,382.0,631.862,Ridge + revenue
+Cognizant,2025-02,fold3,12-step,5,560.0,607.977,Ridge + revenue
+Wipro,2025-02,fold3,12-step,5,272.0,345.08,Ridge + revenue
+Mastech Digital,2025-02,fold3,12-step,5,168.0,263.329,Ridge + revenue
+HCL America,2025-02,fold3,12-step,5,153.0,207.746,Ridge + revenue
+Capgemini America,2025-02,fold3,12-step,5,146.0,197.716,Ridge + revenue
+Accenture,2025-02,fold3,12-step,5,183.0,210.229,Ridge + revenue
+Tech Mahindra,2025-02,fold3,12-step,5,53.0,87.642,Ridge + revenue
+Infosys,2025-03,fold3,12-step,6,697.0,708.676,Ridge + revenue
+Cognizant,2025-03,fold3,12-step,6,764.0,706.842,Ridge + revenue
+Wipro,2025-03,fold3,12-step,6,278.0,367.715,Ridge + revenue
+Mastech Digital,2025-03,fold3,12-step,6,168.0,262.046,Ridge + revenue
+HCL America,2025-03,fold3,12-step,6,165.0,244.676,Ridge + revenue
+Capgemini America,2025-03,fold3,12-step,6,184.0,184.241,Ridge + revenue
+Accenture,2025-03,fold3,12-step,6,179.0,225.689,Ridge + revenue
+Tech Mahindra,2025-03,fold3,12-step,6,69.0,98.435,Ridge + revenue
+Infosys,2025-04,fold3,12-step,7,774.0,979.047,Ridge + revenue
+Cognizant,2025-04,fold3,12-step,7,1193.0,832.615,Ridge + revenue
+Wipro,2025-04,fold3,12-step,7,985.0,528.185,Ridge + revenue
+Mastech Digital,2025-04,fold3,12-step,7,210.0,313.588,Ridge + revenue
+HCL America,2025-04,fold3,12-step,7,176.0,271.627,Ridge + revenue
+Capgemini America,2025-04,fold3,12-step,7,191.0,204.179,Ridge + revenue
+Accenture,2025-04,fold3,12-step,7,441.0,349.936,Ridge + revenue
+Tech Mahindra,2025-04,fold3,12-step,7,86.0,121.367,Ridge + revenue
+Infosys,2025-05,fold3,12-step,8,1381.0,1028.427,Ridge + revenue
+Cognizant,2025-05,fold3,12-step,8,1692.0,989.567,Ridge + revenue
+Wipro,2025-05,fold3,12-step,8,1177.0,465.944,Ridge + revenue
+Mastech Digital,2025-05,fold3,12-step,8,282.0,329.571,Ridge + revenue
+HCL America,2025-05,fold3,12-step,8,438.0,406.726,Ridge + revenue
+Capgemini America,2025-05,fold3,12-step,8,348.0,276.406,Ridge + revenue
+Accenture,2025-05,fold3,12-step,8,413.0,300.052,Ridge + revenue
+Tech Mahindra,2025-05,fold3,12-step,8,90.0,162.407,Ridge + revenue
+Infosys,2025-06,fold3,12-step,9,4414.0,790.165,Ridge + revenue
+Cognizant,2025-06,fold3,12-step,9,1667.0,883.098,Ridge + revenue
+Wipro,2025-06,fold3,12-step,9,408.0,410.828,Ridge + revenue
+Mastech Digital,2025-06,fold3,12-step,9,216.0,312.887,Ridge + revenue
+HCL America,2025-06,fold3,12-step,9,576.0,287.719,Ridge + revenue
+Capgemini America,2025-06,fold3,12-step,9,415.0,308.964,Ridge + revenue
+Accenture,2025-06,fold3,12-step,9,289.0,276.703,Ridge + revenue
+Tech Mahindra,2025-06,fold3,12-step,9,337.0,136.378,Ridge + revenue
+Infosys,2025-07,fold3,12-step,10,866.0,635.937,Ridge + revenue
+Cognizant,2025-07,fold3,12-step,10,961.0,755.393,Ridge + revenue
+Wipro,2025-07,fold3,12-step,10,400.0,399.245,Ridge + revenue
+Mastech Digital,2025-07,fold3,12-step,10,204.0,315.369,Ridge + revenue
+HCL America,2025-07,fold3,12-step,10,180.0,276.619,Ridge + revenue
+Capgemini America,2025-07,fold3,12-step,10,169.0,236.034,Ridge + revenue
+Accenture,2025-07,fold3,12-step,10,218.0,263.028,Ridge + revenue
+Tech Mahindra,2025-07,fold3,12-step,10,78.0,112.478,Ridge + revenue
+Infosys,2025-08,fold3,12-step,11,1198.0,569.475,Ridge + revenue
+Cognizant,2025-08,fold3,12-step,11,792.0,691.713,Ridge + revenue
+Wipro,2025-08,fold3,12-step,11,433.0,390.723,Ridge + revenue
+Mastech Digital,2025-08,fold3,12-step,11,102.0,307.705,Ridge + revenue
+HCL America,2025-08,fold3,12-step,11,203.0,253.06,Ridge + revenue
+Capgemini America,2025-08,fold3,12-step,11,185.0,240.097,Ridge + revenue
+Accenture,2025-08,fold3,12-step,11,154.0,254.428,Ridge + revenue
+Tech Mahindra,2025-08,fold3,12-step,11,70.0,105.556,Ridge + revenue
+Infosys,2025-09,fold3,12-step,12,2973.0,552.473,Ridge + revenue
+Cognizant,2025-09,fold3,12-step,12,675.0,600.984,Ridge + revenue
+Wipro,2025-09,fold3,12-step,12,319.0,322.959,Ridge + revenue
+Mastech Digital,2025-09,fold3,12-step,12,132.0,273.876,Ridge + revenue
+HCL America,2025-09,fold3,12-step,12,200.0,231.183,Ridge + revenue
+Capgemini America,2025-09,fold3,12-step,12,209.0,212.567,Ridge + revenue
+Accenture,2025-09,fold3,12-step,12,171.0,220.098,Ridge + revenue
+Tech Mahindra,2025-09,fold3,12-step,12,69.0,100.856,Ridge + revenue

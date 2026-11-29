@@ -1,0 +1,17 @@
+task,fold,model,MAE,sMAPE,WAPE
+1-step,fold1,Ridge (same companies),323.707,38.141,41.928
+1-step,fold1,Ridge + revenue,337.735,38.739,43.745
+1-step,fold2,Ridge (same companies),184.569,33.756,39.082
+1-step,fold2,Ridge + revenue,185.983,33.906,39.381
+1-step,fold3,Ridge (same companies),154.446,27.629,35.364
+1-step,fold3,Ridge + revenue,154.476,27.617,35.371
+12-step,fold1,Ridge (same companies),320.105,39.221,41.461
+12-step,fold1,Ridge + revenue,420.031,42.493,54.404
+12-step,fold2,Ridge (same companies),223.337,41.533,47.291
+12-step,fold2,Ridge + revenue,258.123,43.299,54.657
+12-step,fold3,Ridge (same companies),170.355,30.085,39.007
+12-step,fold3,Ridge + revenue,173.482,31.62,39.723
+1-step,all,Ridge (same companies),220.908,33.175,39.423
+1-step,all,Ridge + revenue,226.064,33.421,40.343
+12-step,all,Ridge (same companies),237.932,36.946,42.461
+12-step,all,Ridge + revenue,283.879,39.138,50.661

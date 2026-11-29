@@ -1,0 +1,601 @@
+fold,Company,stack,forecast,actual,last_year,model
+fold1,Infosys,Data-AI,145.62,61.0,322.0,Ridge
+fold1,Infosys,Data-Eng,0.0,0.0,0.0,Ridge
+fold1,Infosys,Dev-other,625.46,312.0,1383.0,Ridge
+fold1,Infosys,DevOps,4.52,0.0,10.0,Ridge
+fold1,Infosys,ERP-CRM,0.0,0.0,0.0,Ridge
+fold1,Infosys,IT-Analyst,7482.47,7669.0,16545.0,Ridge
+fold1,Infosys,IT-Ops,1405.14,1149.0,3107.0,Ridge
+fold1,Infosys,QA,213.46,2595.0,472.0,Ridge
+fold1,Infosys,Security,0.0,0.0,0.0,Ridge
+fold1,Infosys,Software-Other,34527.92,25325.0,76347.0,Ridge
+fold1,Cognizant,Data-AI,2.16,1.0,3.0,Ridge
+fold1,Cognizant,Data-Eng,30.19,91.0,42.0,Ridge
+fold1,Cognizant,Dev-other,0.0,0.0,0.0,Ridge
+fold1,Cognizant,DevOps,0.0,0.0,0.0,Ridge
+fold1,Cognizant,ERP-CRM,0.0,0.0,0.0,Ridge
+fold1,Cognizant,IT-Analyst,6987.0,7355.0,9719.0,Ridge
+fold1,Cognizant,IT-Ops,129.4,254.0,180.0,Ridge
+fold1,Cognizant,QA,15.82,526.0,22.0,Ridge
+fold1,Cognizant,Security,33.07,33.0,46.0,Ridge
+fold1,Cognizant,Software-Other,2152.39,4316.0,2994.0,Ridge
+fold1,Tata Consultancy Services,Data-AI,0.74,5.0,1.0,Ridge
+fold1,Tata Consultancy Services,Data-Eng,443.39,214.0,603.0,Ridge
+fold1,Tata Consultancy Services,Dev-other,838.98,525.0,1141.0,Ridge
+fold1,Tata Consultancy Services,DevOps,2.94,1.0,4.0,Ridge
+fold1,Tata Consultancy Services,ERP-CRM,0.0,0.0,0.0,Ridge
+fold1,Tata Consultancy Services,IT-Analyst,1313.25,1104.0,1786.0,Ridge
+fold1,Tata Consultancy Services,IT-Ops,265.44,367.0,361.0,Ridge
+fold1,Tata Consultancy Services,QA,69.12,407.0,94.0,Ridge
+fold1,Tata Consultancy Services,Security,15.44,17.0,21.0,Ridge
+fold1,Tata Consultancy Services,Software-Other,5688.29,5777.0,7736.0,Ridge
+fold1,Wipro,Data-AI,23.39,49.0,40.0,Ridge
+fold1,Wipro,Data-Eng,12.28,88.0,21.0,Ridge
+fold1,Wipro,Dev-other,11.11,20.0,19.0,Ridge
+fold1,Wipro,DevOps,31.58,83.0,54.0,Ridge
+fold1,Wipro,ERP-CRM,0.0,0.0,0.0,Ridge
+fold1,Wipro,IT-Analyst,841.59,1705.0,1439.0,Ridge
+fold1,Wipro,IT-Ops,352.66,649.0,603.0,Ridge
+fold1,Wipro,QA,240.96,663.0,412.0,Ridge
+fold1,Wipro,Security,2.34,308.0,4.0,Ridge
+fold1,Wipro,Software-Other,3583.92,6603.0,6128.0,Ridge
+fold1,Mastech Digital,Data-AI,0.0,6.0,0.0,Ridge
+fold1,Mastech Digital,Data-Eng,9.71,6.0,12.0,Ridge
+fold1,Mastech Digital,Dev-other,0.0,0.0,0.0,Ridge
+fold1,Mastech Digital,DevOps,4.85,6.0,6.0,Ridge
+fold1,Mastech Digital,ERP-CRM,0.0,0.0,0.0,Ridge
+fold1,Mastech Digital,IT-Analyst,0.0,0.0,0.0,Ridge
+fold1,Mastech Digital,IT-Ops,0.0,6.0,0.0,Ridge
+fold1,Mastech Digital,QA,33.97,12.0,42.0,Ridge
+fold1,Mastech Digital,Security,0.0,0.0,0.0,Ridge
+fold1,Mastech Digital,Software-Other,4683.62,3384.0,5790.0,Ridge
+fold1,HCL America,Data-AI,0.0,0.0,0.0,Ridge
+fold1,HCL America,Data-Eng,7.41,12.0,9.0,Ridge
+fold1,HCL America,Dev-other,0.0,1.0,0.0,Ridge
+fold1,HCL America,DevOps,0.0,0.0,0.0,Ridge
+fold1,HCL America,ERP-CRM,0.0,2.0,0.0,Ridge
+fold1,HCL America,IT-Analyst,473.44,576.0,575.0,Ridge
+fold1,HCL America,IT-Ops,153.97,144.0,187.0,Ridge
+fold1,HCL America,QA,16.47,236.0,20.0,Ridge
+fold1,HCL America,Security,35.4,23.0,43.0,Ridge
+fold1,HCL America,Software-Other,2227.22,2420.0,2705.0,Ridge
+fold1,Capgemini America,Data-AI,77.93,100.0,98.0,Ridge
+fold1,Capgemini America,Data-Eng,25.45,22.0,32.0,Ridge
+fold1,Capgemini America,Dev-other,3.98,1.0,5.0,Ridge
+fold1,Capgemini America,DevOps,5.57,2.0,7.0,Ridge
+fold1,Capgemini America,ERP-CRM,1.59,0.0,2.0,Ridge
+fold1,Capgemini America,IT-Analyst,291.06,364.0,366.0,Ridge
+fold1,Capgemini America,IT-Ops,29.42,19.0,37.0,Ridge
+fold1,Capgemini America,QA,76.34,567.0,96.0,Ridge
+fold1,Capgemini America,Security,1.59,0.0,2.0,Ridge
+fold1,Capgemini America,Software-Other,2796.85,2142.0,3517.0,Ridge
+fold1,Accenture,Data-AI,21.18,41.0,28.0,Ridge
+fold1,Accenture,Data-Eng,24.96,44.0,33.0,Ridge
+fold1,Accenture,Dev-other,0.0,1.0,0.0,Ridge
+fold1,Accenture,DevOps,0.0,1.0,0.0,Ridge
+fold1,Accenture,ERP-CRM,0.0,5.0,0.0,Ridge
+fold1,Accenture,IT-Analyst,861.45,1162.0,1139.0,Ridge
+fold1,Accenture,IT-Ops,27.23,121.0,36.0,Ridge
+fold1,Accenture,QA,29.5,303.0,39.0,Ridge
+fold1,Accenture,Security,2.27,13.0,3.0,Ridge
+fold1,Accenture,Software-Other,1252.46,1272.0,1656.0,Ridge
+fold1,Compunnel Software,Data-AI,36.51,49.0,37.0,Ridge
+fold1,Compunnel Software,Data-Eng,55.26,44.0,56.0,Ridge
+fold1,Compunnel Software,Dev-other,10.85,23.0,11.0,Ridge
+fold1,Compunnel Software,DevOps,5.92,3.0,6.0,Ridge
+fold1,Compunnel Software,ERP-CRM,1.97,2.0,2.0,Ridge
+fold1,Compunnel Software,IT-Analyst,309.86,320.0,314.0,Ridge
+fold1,Compunnel Software,IT-Ops,37.5,23.0,38.0,Ridge
+fold1,Compunnel Software,QA,167.76,201.0,170.0,Ridge
+fold1,Compunnel Software,Security,5.92,7.0,6.0,Ridge
+fold1,Compunnel Software,Software-Other,1608.5,1286.0,1630.0,Ridge
+fold1,Tech Mahindra,Data-AI,0.0,0.0,0.0,Ridge
+fold1,Tech Mahindra,Data-Eng,35.25,26.0,41.0,Ridge
+fold1,Tech Mahindra,Dev-other,0.0,0.0,0.0,Ridge
+fold1,Tech Mahindra,DevOps,0.0,0.0,0.0,Ridge
+fold1,Tech Mahindra,ERP-CRM,0.0,0.0,0.0,Ridge
+fold1,Tech Mahindra,IT-Analyst,237.31,255.0,276.0,Ridge
+fold1,Tech Mahindra,IT-Ops,82.54,101.0,96.0,Ridge
+fold1,Tech Mahindra,QA,131.55,142.0,153.0,Ridge
+fold1,Tech Mahindra,Security,9.46,12.0,11.0,Ridge
+fold1,Tech Mahindra,Software-Other,656.91,713.0,764.0,Ridge
+fold2,Infosys,Data-AI,32.46,53.0,61.0,Ridge
+fold2,Infosys,Data-Eng,0.0,0.0,0.0,Ridge
+fold2,Infosys,Dev-other,166.03,156.0,312.0,Ridge
+fold2,Infosys,DevOps,0.0,0.0,0.0,Ridge
+fold2,Infosys,ERP-CRM,0.0,0.0,0.0,Ridge
+fold2,Infosys,IT-Analyst,4080.99,2169.0,7669.0,Ridge
+fold2,Infosys,IT-Ops,611.43,532.0,1149.0,Ridge
+fold2,Infosys,QA,1380.91,990.0,2595.0,Ridge
+fold2,Infosys,Security,0.0,0.0,0.0,Ridge
+fold2,Infosys,Software-Other,13476.47,11482.0,25325.0,Ridge
+fold2,Cognizant,Data-AI,0.75,2.0,1.0,Ridge
+fold2,Cognizant,Data-Eng,67.89,91.0,91.0,Ridge
+fold2,Cognizant,Dev-other,0.0,0.0,0.0,Ridge
+fold2,Cognizant,DevOps,0.0,0.0,0.0,Ridge
+fold2,Cognizant,ERP-CRM,0.0,0.0,0.0,Ridge
+fold2,Cognizant,IT-Analyst,5487.3,1.0,7355.0,Ridge
+fold2,Cognizant,IT-Ops,189.5,305.0,254.0,Ridge
+fold2,Cognizant,QA,392.43,1540.0,526.0,Ridge
+fold2,Cognizant,Security,24.62,56.0,33.0,Ridge
+fold2,Cognizant,Software-Other,3220.01,8903.0,4316.0,Ridge
+fold2,Tata Consultancy Services,Data-AI,3.6,39.0,5.0,Ridge
+fold2,Tata Consultancy Services,Data-Eng,154.12,209.0,214.0,Ridge
+fold2,Tata Consultancy Services,Dev-other,378.11,403.0,525.0,Ridge
+fold2,Tata Consultancy Services,DevOps,0.72,4.0,1.0,Ridge
+fold2,Tata Consultancy Services,ERP-CRM,0.0,0.0,0.0,Ridge
+fold2,Tata Consultancy Services,IT-Analyst,795.11,1440.0,1104.0,Ridge
+fold2,Tata Consultancy Services,IT-Ops,264.32,500.0,367.0,Ridge
+fold2,Tata Consultancy Services,QA,293.12,535.0,407.0,Ridge
+fold2,Tata Consultancy Services,Security,12.24,16.0,17.0,Ridge
+fold2,Tata Consultancy Services,Software-Other,4160.63,6690.0,5777.0,Ridge
+fold2,Wipro,Data-AI,37.24,48.0,49.0,Ridge
+fold2,Wipro,Data-Eng,66.89,116.0,88.0,Ridge
+fold2,Wipro,Dev-other,15.2,1.0,20.0,Ridge
+fold2,Wipro,DevOps,63.09,61.0,83.0,Ridge
+fold2,Wipro,ERP-CRM,0.0,0.0,0.0,Ridge
+fold2,Wipro,IT-Analyst,1295.94,874.0,1705.0,Ridge
+fold2,Wipro,IT-Ops,493.29,266.0,649.0,Ridge
+fold2,Wipro,QA,503.93,339.0,663.0,Ridge
+fold2,Wipro,Security,234.11,58.0,308.0,Ridge
+fold2,Wipro,Software-Other,5018.82,3528.0,6603.0,Ridge
+fold2,Mastech Digital,Data-AI,5.64,30.0,6.0,Ridge
+fold2,Mastech Digital,Data-Eng,5.64,42.0,6.0,Ridge
+fold2,Mastech Digital,Dev-other,0.0,0.0,0.0,Ridge
+fold2,Mastech Digital,DevOps,5.64,0.0,6.0,Ridge
+fold2,Mastech Digital,ERP-CRM,0.0,0.0,0.0,Ridge
+fold2,Mastech Digital,IT-Analyst,0.0,0.0,0.0,Ridge
+fold2,Mastech Digital,IT-Ops,5.64,18.0,6.0,Ridge
+fold2,Mastech Digital,QA,11.27,48.0,12.0,Ridge
+fold2,Mastech Digital,Security,0.0,0.0,0.0,Ridge
+fold2,Mastech Digital,Software-Other,3178.19,2844.0,3384.0,Ridge
+fold2,HCL America,Data-AI,0.0,2.0,0.0,Ridge
+fold2,HCL America,Data-Eng,10.88,7.0,12.0,Ridge
+fold2,HCL America,Dev-other,0.91,2.0,1.0,Ridge
+fold2,HCL America,DevOps,0.0,0.0,0.0,Ridge
+fold2,HCL America,ERP-CRM,1.81,13.0,2.0,Ridge
+fold2,HCL America,IT-Analyst,522.32,418.0,576.0,Ridge
+fold2,HCL America,IT-Ops,130.58,225.0,144.0,Ridge
+fold2,HCL America,QA,214.0,271.0,236.0,Ridge
+fold2,HCL America,Security,20.86,24.0,23.0,Ridge
+fold2,HCL America,Software-Other,2194.45,2699.0,2420.0,Ridge
+fold2,Capgemini America,Data-AI,89.72,47.0,100.0,Ridge
+fold2,Capgemini America,Data-Eng,19.74,23.0,22.0,Ridge
+fold2,Capgemini America,Dev-other,0.9,0.0,1.0,Ridge
+fold2,Capgemini America,DevOps,1.79,0.0,2.0,Ridge
+fold2,Capgemini America,ERP-CRM,0.0,0.0,0.0,Ridge
+fold2,Capgemini America,IT-Analyst,326.59,292.0,364.0,Ridge
+fold2,Capgemini America,IT-Ops,17.05,19.0,19.0,Ridge
+fold2,Capgemini America,QA,508.72,393.0,567.0,Ridge
+fold2,Capgemini America,Security,0.0,2.0,0.0,Ridge
+fold2,Capgemini America,Software-Other,1921.84,1893.0,2142.0,Ridge
+fold2,Accenture,Data-AI,38.31,45.0,41.0,Ridge
+fold2,Accenture,Data-Eng,41.11,44.0,44.0,Ridge
+fold2,Accenture,Dev-other,0.93,7.0,1.0,Ridge
+fold2,Accenture,DevOps,0.93,0.0,1.0,Ridge
+fold2,Accenture,ERP-CRM,4.67,4.0,5.0,Ridge
+fold2,Accenture,IT-Analyst,1085.65,1161.0,1162.0,Ridge
+fold2,Accenture,IT-Ops,113.05,58.0,121.0,Ridge
+fold2,Accenture,QA,283.09,301.0,303.0,Ridge
+fold2,Accenture,Security,12.15,5.0,13.0,Ridge
+fold2,Accenture,Software-Other,1188.42,1520.0,1272.0,Ridge
+fold2,Compunnel Software,Data-AI,51.05,73.0,49.0,Ridge
+fold2,Compunnel Software,Data-Eng,45.84,71.0,44.0,Ridge
+fold2,Compunnel Software,Dev-other,23.96,22.0,23.0,Ridge
+fold2,Compunnel Software,DevOps,3.13,3.0,3.0,Ridge
+fold2,Compunnel Software,ERP-CRM,2.08,7.0,2.0,Ridge
+fold2,Compunnel Software,IT-Analyst,333.38,253.0,320.0,Ridge
+fold2,Compunnel Software,IT-Ops,23.96,33.0,23.0,Ridge
+fold2,Compunnel Software,QA,209.4,135.0,201.0,Ridge
+fold2,Compunnel Software,Security,7.29,9.0,7.0,Ridge
+fold2,Compunnel Software,Software-Other,1339.77,1059.0,1286.0,Ridge
+fold2,Tech Mahindra,Data-AI,0.0,0.0,0.0,Ridge
+fold2,Tech Mahindra,Data-Eng,29.42,37.0,26.0,Ridge
+fold2,Tech Mahindra,Dev-other,0.0,0.0,0.0,Ridge
+fold2,Tech Mahindra,DevOps,0.0,0.0,0.0,Ridge
+fold2,Tech Mahindra,ERP-CRM,0.0,0.0,0.0,Ridge
+fold2,Tech Mahindra,IT-Analyst,288.52,313.0,255.0,Ridge
+fold2,Tech Mahindra,IT-Ops,114.28,131.0,101.0,Ridge
+fold2,Tech Mahindra,QA,160.67,109.0,142.0,Ridge
+fold2,Tech Mahindra,Security,13.58,14.0,12.0,Ridge
+fold2,Tech Mahindra,Software-Other,806.73,705.0,713.0,Ridge
+fold3,Infosys,Data-AI,28.05,91.0,53.0,Ridge
+fold3,Infosys,Data-Eng,0.0,184.0,0.0,Ridge
+fold3,Infosys,Dev-other,82.55,40.0,156.0,Ridge
+fold3,Infosys,DevOps,0.0,0.0,0.0,Ridge
+fold3,Infosys,ERP-CRM,0.0,0.0,0.0,Ridge
+fold3,Infosys,IT-Analyst,1147.75,819.0,2169.0,Ridge
+fold3,Infosys,IT-Ops,281.51,841.0,532.0,Ridge
+fold3,Infosys,QA,523.87,511.0,990.0,Ridge
+fold3,Infosys,Security,0.0,0.0,0.0,Ridge
+fold3,Infosys,Software-Other,6075.82,11711.0,11482.0,Ridge
+fold3,Cognizant,Data-AI,1.47,38.0,2.0,Ridge
+fold3,Cognizant,Data-Eng,66.91,184.0,91.0,Ridge
+fold3,Cognizant,Dev-other,0.0,6.0,0.0,Ridge
+fold3,Cognizant,DevOps,0.0,0.0,0.0,Ridge
+fold3,Cognizant,ERP-CRM,0.0,0.0,0.0,Ridge
+fold3,Cognizant,IT-Analyst,0.74,2.0,1.0,Ridge
+fold3,Cognizant,IT-Ops,224.27,296.0,305.0,Ridge
+fold3,Cognizant,QA,1132.36,1775.0,1540.0,Ridge
+fold3,Cognizant,Security,41.18,69.0,56.0,Ridge
+fold3,Cognizant,Software-Other,6546.36,8663.0,8903.0,Ridge
+fold3,Tata Consultancy Services,Data-AI,25.88,27.0,39.0,Ridge
+fold3,Tata Consultancy Services,Data-Eng,138.71,186.0,209.0,Ridge
+fold3,Tata Consultancy Services,Dev-other,267.46,406.0,403.0,Ridge
+fold3,Tata Consultancy Services,DevOps,2.65,1.0,4.0,Ridge
+fold3,Tata Consultancy Services,ERP-CRM,0.0,0.0,0.0,Ridge
+fold3,Tata Consultancy Services,IT-Analyst,955.69,1085.0,1440.0,Ridge
+fold3,Tata Consultancy Services,IT-Ops,331.84,342.0,500.0,Ridge
+fold3,Tata Consultancy Services,QA,355.06,513.0,535.0,Ridge
+fold3,Tata Consultancy Services,Security,10.62,13.0,16.0,Ridge
+fold3,Tata Consultancy Services,Software-Other,4439.97,5495.0,6690.0,Ridge
+fold3,Wipro,Data-AI,37.64,42.0,48.0,Ridge
+fold3,Wipro,Data-Eng,90.96,85.0,116.0,Ridge
+fold3,Wipro,Dev-other,0.78,3.0,1.0,Ridge
+fold3,Wipro,DevOps,47.83,32.0,61.0,Ridge
+fold3,Wipro,ERP-CRM,0.0,0.0,0.0,Ridge
+fold3,Wipro,IT-Analyst,685.37,954.0,874.0,Ridge
+fold3,Wipro,IT-Ops,208.59,223.0,266.0,Ridge
+fold3,Wipro,QA,265.84,326.0,339.0,Ridge
+fold3,Wipro,Security,45.48,117.0,58.0,Ridge
+fold3,Wipro,Software-Other,2766.57,3471.0,3528.0,Ridge
+fold3,Mastech Digital,Data-AI,27.99,54.0,30.0,Ridge
+fold3,Mastech Digital,Data-Eng,39.18,120.0,42.0,Ridge
+fold3,Mastech Digital,Dev-other,0.0,0.0,0.0,Ridge
+fold3,Mastech Digital,DevOps,0.0,42.0,0.0,Ridge
+fold3,Mastech Digital,ERP-CRM,0.0,12.0,0.0,Ridge
+fold3,Mastech Digital,IT-Analyst,0.0,0.0,0.0,Ridge
+fold3,Mastech Digital,IT-Ops,16.79,30.0,18.0,Ridge
+fold3,Mastech Digital,QA,44.78,198.0,48.0,Ridge
+fold3,Mastech Digital,Security,0.0,12.0,0.0,Ridge
+fold3,Mastech Digital,Software-Other,2653.11,1932.0,2844.0,Ridge
+fold3,HCL America,Data-AI,1.66,6.0,2.0,Ridge
+fold3,HCL America,Data-Eng,5.83,7.0,7.0,Ridge
+fold3,HCL America,Dev-other,1.66,30.0,2.0,Ridge
+fold3,HCL America,DevOps,0.0,0.0,0.0,Ridge
+fold3,HCL America,ERP-CRM,10.82,33.0,13.0,Ridge
+fold3,HCL America,IT-Analyst,347.92,177.0,418.0,Ridge
+fold3,HCL America,IT-Ops,187.28,151.0,225.0,Ridge
+fold3,HCL America,QA,225.56,205.0,271.0,Ridge
+fold3,HCL America,Security,19.98,17.0,24.0,Ridge
+fold3,HCL America,Software-Other,2246.48,2052.0,2699.0,Ridge
+fold3,Capgemini America,Data-AI,42.7,69.0,47.0,Ridge
+fold3,Capgemini America,Data-Eng,20.89,55.0,23.0,Ridge
+fold3,Capgemini America,Dev-other,0.0,2.0,0.0,Ridge
+fold3,Capgemini America,DevOps,0.0,0.0,0.0,Ridge
+fold3,Capgemini America,ERP-CRM,0.0,0.0,0.0,Ridge
+fold3,Capgemini America,IT-Analyst,265.27,239.0,292.0,Ridge
+fold3,Capgemini America,IT-Ops,17.26,24.0,19.0,Ridge
+fold3,Capgemini America,QA,357.02,359.0,393.0,Ridge
+fold3,Capgemini America,Security,1.82,1.0,2.0,Ridge
+fold3,Capgemini America,Software-Other,1719.71,1770.0,1893.0,Ridge
+fold3,Accenture,Data-AI,39.34,50.0,45.0,Ridge
+fold3,Accenture,Data-Eng,38.47,87.0,44.0,Ridge
+fold3,Accenture,Dev-other,6.12,5.0,7.0,Ridge
+fold3,Accenture,DevOps,0.0,0.0,0.0,Ridge
+fold3,Accenture,ERP-CRM,3.5,1.0,4.0,Ridge
+fold3,Accenture,IT-Analyst,1015.07,1090.0,1161.0,Ridge
+fold3,Accenture,IT-Ops,50.71,104.0,58.0,Ridge
+fold3,Accenture,QA,263.17,327.0,301.0,Ridge
+fold3,Accenture,Security,4.37,4.0,5.0,Ridge
+fold3,Accenture,Software-Other,1328.95,1028.0,1520.0,Ridge
+fold3,Compunnel Software,Data-AI,78.17,93.0,73.0,Ridge
+fold3,Compunnel Software,Data-Eng,76.03,113.0,71.0,Ridge
+fold3,Compunnel Software,Dev-other,23.56,56.0,22.0,Ridge
+fold3,Compunnel Software,DevOps,3.21,21.0,3.0,Ridge
+fold3,Compunnel Software,ERP-CRM,7.5,7.0,7.0,Ridge
+fold3,Compunnel Software,IT-Analyst,270.92,373.0,253.0,Ridge
+fold3,Compunnel Software,IT-Ops,35.34,37.0,33.0,Ridge
+fold3,Compunnel Software,QA,144.56,205.0,135.0,Ridge
+fold3,Compunnel Software,Security,9.64,16.0,9.0,Ridge
+fold3,Compunnel Software,Software-Other,1134.03,1335.0,1059.0,Ridge
+fold3,Tech Mahindra,Data-AI,0.0,0.0,0.0,Ridge
+fold3,Tech Mahindra,Data-Eng,34.0,29.0,37.0,Ridge
+fold3,Tech Mahindra,Dev-other,0.0,0.0,0.0,Ridge
+fold3,Tech Mahindra,DevOps,0.0,0.0,0.0,Ridge
+fold3,Tech Mahindra,ERP-CRM,0.0,0.0,0.0,Ridge
+fold3,Tech Mahindra,IT-Analyst,287.65,274.0,313.0,Ridge
+fold3,Tech Mahindra,IT-Ops,120.39,142.0,131.0,Ridge
+fold3,Tech Mahindra,QA,100.17,104.0,109.0,Ridge
+fold3,Tech Mahindra,Security,12.87,10.0,14.0,Ridge
+fold3,Tech Mahindra,Software-Other,647.9,591.0,705.0,Ridge
+fold1,Infosys,Data-AI,162.77,61.0,322.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Infosys,Data-Eng,0.0,0.0,0.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Infosys,Dev-other,699.08,312.0,1383.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Infosys,DevOps,5.05,0.0,10.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Infosys,ERP-CRM,0.0,0.0,0.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Infosys,IT-Analyst,8363.19,7669.0,16545.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Infosys,IT-Ops,1570.53,1149.0,3107.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Infosys,QA,238.59,2595.0,472.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Infosys,Security,0.0,0.0,0.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Infosys,Software-Other,38592.01,25325.0,76347.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Cognizant,Data-AI,2.61,1.0,3.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Cognizant,Data-Eng,36.56,91.0,42.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Cognizant,Dev-other,0.0,0.0,0.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Cognizant,DevOps,0.0,0.0,0.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Cognizant,ERP-CRM,0.0,0.0,0.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Cognizant,IT-Analyst,8460.75,7355.0,9719.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Cognizant,IT-Ops,156.7,254.0,180.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Cognizant,QA,19.15,526.0,22.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Cognizant,Security,40.04,33.0,46.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Cognizant,Software-Other,2606.39,4316.0,2994.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Tata Consultancy Services,Data-AI,0.8,5.0,1.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Tata Consultancy Services,Data-Eng,479.68,214.0,603.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Tata Consultancy Services,Dev-other,907.64,525.0,1141.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Tata Consultancy Services,DevOps,3.18,1.0,4.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Tata Consultancy Services,ERP-CRM,0.0,0.0,0.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Tata Consultancy Services,IT-Analyst,1420.73,1104.0,1786.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Tata Consultancy Services,IT-Ops,287.17,367.0,361.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Tata Consultancy Services,QA,74.78,407.0,94.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Tata Consultancy Services,Security,16.71,17.0,21.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Tata Consultancy Services,Software-Other,6153.85,5777.0,7736.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Wipro,Data-AI,24.88,49.0,40.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Wipro,Data-Eng,13.06,88.0,21.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Wipro,Dev-other,11.82,20.0,19.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Wipro,DevOps,33.59,83.0,54.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Wipro,ERP-CRM,0.0,0.0,0.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Wipro,IT-Analyst,895.09,1705.0,1439.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Wipro,IT-Ops,375.08,649.0,603.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Wipro,QA,256.27,663.0,412.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Wipro,Security,2.49,308.0,4.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Wipro,Software-Other,3811.77,6603.0,6128.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Mastech Digital,Data-AI,0.0,6.0,0.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Mastech Digital,Data-Eng,10.47,6.0,12.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Mastech Digital,Dev-other,0.0,0.0,0.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Mastech Digital,DevOps,5.23,6.0,6.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Mastech Digital,ERP-CRM,0.0,0.0,0.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Mastech Digital,IT-Analyst,0.0,0.0,0.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Mastech Digital,IT-Ops,0.0,6.0,0.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Mastech Digital,QA,36.64,12.0,42.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Mastech Digital,Security,0.0,0.0,0.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Mastech Digital,Software-Other,5050.97,3384.0,5790.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,HCL America,Data-AI,0.0,0.0,0.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,HCL America,Data-Eng,8.73,12.0,9.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,HCL America,Dev-other,0.0,1.0,0.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,HCL America,DevOps,0.0,0.0,0.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,HCL America,ERP-CRM,0.0,2.0,0.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,HCL America,IT-Analyst,558.05,576.0,575.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,HCL America,IT-Ops,181.49,144.0,187.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,HCL America,QA,19.41,236.0,20.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,HCL America,Security,41.73,23.0,43.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,HCL America,Software-Other,2625.28,2420.0,2705.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Capgemini America,Data-AI,80.05,100.0,98.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Capgemini America,Data-Eng,26.14,22.0,32.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Capgemini America,Dev-other,4.08,1.0,5.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Capgemini America,DevOps,5.72,2.0,7.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Capgemini America,ERP-CRM,1.63,0.0,2.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Capgemini America,IT-Analyst,298.96,364.0,366.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Capgemini America,IT-Ops,30.22,19.0,37.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Capgemini America,QA,78.42,567.0,96.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Capgemini America,Security,1.63,0.0,2.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Capgemini America,Software-Other,2872.82,2142.0,3517.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Accenture,Data-AI,22.8,41.0,28.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Accenture,Data-Eng,26.87,44.0,33.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Accenture,Dev-other,0.0,1.0,0.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Accenture,DevOps,0.0,1.0,0.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Accenture,ERP-CRM,0.0,5.0,0.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Accenture,IT-Analyst,927.49,1162.0,1139.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Accenture,IT-Ops,29.32,121.0,36.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Accenture,QA,31.76,303.0,39.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Accenture,Security,2.44,13.0,3.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Accenture,Software-Other,1348.49,1272.0,1656.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Compunnel Software,Data-AI,35.38,49.0,37.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Compunnel Software,Data-Eng,53.55,44.0,56.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Compunnel Software,Dev-other,10.52,23.0,11.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Compunnel Software,DevOps,5.74,3.0,6.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Compunnel Software,ERP-CRM,1.91,2.0,2.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Compunnel Software,IT-Analyst,300.25,320.0,314.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Compunnel Software,IT-Ops,36.34,23.0,38.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Compunnel Software,QA,162.55,201.0,170.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Compunnel Software,Security,5.74,7.0,6.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Compunnel Software,Software-Other,1558.61,1286.0,1630.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Tech Mahindra,Data-AI,0.0,0.0,0.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Tech Mahindra,Data-Eng,35.96,26.0,41.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Tech Mahindra,Dev-other,0.0,0.0,0.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Tech Mahindra,DevOps,0.0,0.0,0.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Tech Mahindra,ERP-CRM,0.0,0.0,0.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Tech Mahindra,IT-Analyst,242.05,255.0,276.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Tech Mahindra,IT-Ops,84.19,101.0,96.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Tech Mahindra,QA,134.18,142.0,153.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Tech Mahindra,Security,9.65,12.0,11.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,Tech Mahindra,Software-Other,670.03,713.0,764.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Infosys,Data-AI,56.27,53.0,61.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Infosys,Data-Eng,0.0,0.0,0.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Infosys,Dev-other,287.82,156.0,312.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Infosys,DevOps,0.0,0.0,0.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Infosys,ERP-CRM,0.0,0.0,0.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Infosys,IT-Analyst,7074.59,2169.0,7669.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Infosys,IT-Ops,1059.94,532.0,1149.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Infosys,QA,2393.87,990.0,2595.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Infosys,Security,0.0,0.0,0.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Infosys,Software-Other,23362.11,11482.0,25325.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Cognizant,Data-AI,0.9,2.0,1.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Cognizant,Data-Eng,81.57,91.0,91.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Cognizant,Dev-other,0.0,0.0,0.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Cognizant,DevOps,0.0,0.0,0.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Cognizant,ERP-CRM,0.0,0.0,0.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Cognizant,IT-Analyst,6592.77,1.0,7355.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Cognizant,IT-Ops,227.68,305.0,254.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Cognizant,QA,471.49,1540.0,526.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Cognizant,Security,29.58,56.0,33.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Cognizant,Software-Other,3868.71,8903.0,4316.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Tata Consultancy Services,Data-AI,4.44,39.0,5.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Tata Consultancy Services,Data-Eng,190.03,209.0,214.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Tata Consultancy Services,Dev-other,466.19,403.0,525.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Tata Consultancy Services,DevOps,0.89,4.0,1.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Tata Consultancy Services,ERP-CRM,0.0,0.0,0.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Tata Consultancy Services,IT-Analyst,980.34,1440.0,1104.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Tata Consultancy Services,IT-Ops,325.89,500.0,367.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Tata Consultancy Services,QA,361.41,535.0,407.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Tata Consultancy Services,Security,15.1,16.0,17.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Tata Consultancy Services,Software-Other,5129.91,6690.0,5777.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Wipro,Data-AI,36.67,48.0,49.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Wipro,Data-Eng,65.86,116.0,88.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Wipro,Dev-other,14.97,1.0,20.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Wipro,DevOps,62.11,61.0,83.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Wipro,ERP-CRM,0.0,0.0,0.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Wipro,IT-Analyst,1275.96,874.0,1705.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Wipro,IT-Ops,485.69,266.0,649.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Wipro,QA,496.16,339.0,663.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Wipro,Security,230.5,58.0,308.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Wipro,Software-Other,4941.44,3528.0,6603.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Mastech Digital,Data-AI,6.04,30.0,6.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Mastech Digital,Data-Eng,6.04,42.0,6.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Mastech Digital,Dev-other,0.0,0.0,0.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Mastech Digital,DevOps,6.04,0.0,6.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Mastech Digital,ERP-CRM,0.0,0.0,0.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Mastech Digital,IT-Analyst,0.0,0.0,0.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Mastech Digital,IT-Ops,6.04,18.0,6.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Mastech Digital,QA,12.07,48.0,12.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Mastech Digital,Security,0.0,0.0,0.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Mastech Digital,Software-Other,3404.78,2844.0,3384.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,HCL America,Data-AI,0.0,2.0,0.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,HCL America,Data-Eng,11.59,7.0,12.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,HCL America,Dev-other,0.97,2.0,1.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,HCL America,DevOps,0.0,0.0,0.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,HCL America,ERP-CRM,1.93,13.0,2.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,HCL America,IT-Analyst,556.33,418.0,576.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,HCL America,IT-Ops,139.08,225.0,144.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,HCL America,QA,227.94,271.0,236.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,HCL America,Security,22.21,24.0,23.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,HCL America,Software-Other,2337.36,2699.0,2420.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Capgemini America,Data-AI,96.24,47.0,100.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Capgemini America,Data-Eng,21.17,23.0,22.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Capgemini America,Dev-other,0.96,0.0,1.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Capgemini America,DevOps,1.92,0.0,2.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Capgemini America,ERP-CRM,0.0,0.0,0.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Capgemini America,IT-Analyst,350.32,292.0,364.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Capgemini America,IT-Ops,18.29,19.0,19.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Capgemini America,QA,545.69,393.0,567.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Capgemini America,Security,0.0,2.0,0.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Capgemini America,Software-Other,2061.51,1893.0,2142.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Accenture,Data-AI,37.4,45.0,41.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Accenture,Data-Eng,40.14,44.0,44.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Accenture,Dev-other,0.91,7.0,1.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Accenture,DevOps,0.91,0.0,1.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Accenture,ERP-CRM,4.56,4.0,5.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Accenture,IT-Analyst,1060.03,1161.0,1162.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Accenture,IT-Ops,110.38,58.0,121.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Accenture,QA,276.41,301.0,303.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Accenture,Security,11.86,5.0,13.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Accenture,Software-Other,1160.38,1520.0,1272.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Compunnel Software,Data-AI,48.18,73.0,49.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Compunnel Software,Data-Eng,43.26,71.0,44.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Compunnel Software,Dev-other,22.62,22.0,23.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Compunnel Software,DevOps,2.95,3.0,3.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Compunnel Software,ERP-CRM,1.97,7.0,2.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Compunnel Software,IT-Analyst,314.64,253.0,320.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Compunnel Software,IT-Ops,22.62,33.0,23.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Compunnel Software,QA,197.64,135.0,201.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Compunnel Software,Security,6.88,9.0,7.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Compunnel Software,Software-Other,1264.48,1059.0,1286.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Tech Mahindra,Data-AI,0.0,0.0,0.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Tech Mahindra,Data-Eng,26.63,37.0,26.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Tech Mahindra,Dev-other,0.0,0.0,0.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Tech Mahindra,DevOps,0.0,0.0,0.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Tech Mahindra,ERP-CRM,0.0,0.0,0.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Tech Mahindra,IT-Analyst,261.19,313.0,255.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Tech Mahindra,IT-Ops,103.45,131.0,101.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Tech Mahindra,QA,145.45,109.0,142.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Tech Mahindra,Security,12.29,14.0,12.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,Tech Mahindra,Software-Other,730.3,705.0,713.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Infosys,Data-AI,40.6,91.0,53.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Infosys,Data-Eng,0.0,184.0,0.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Infosys,Dev-other,119.51,40.0,156.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Infosys,DevOps,0.0,0.0,0.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Infosys,ERP-CRM,0.0,0.0,0.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Infosys,IT-Analyst,1661.58,819.0,2169.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Infosys,IT-Ops,407.54,841.0,532.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Infosys,QA,758.4,511.0,990.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Infosys,Security,0.0,0.0,0.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Infosys,Software-Other,8795.9,11711.0,11482.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Cognizant,Data-AI,1.83,38.0,2.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Cognizant,Data-Eng,83.22,184.0,91.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Cognizant,Dev-other,0.0,6.0,0.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Cognizant,DevOps,0.0,0.0,0.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Cognizant,ERP-CRM,0.0,0.0,0.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Cognizant,IT-Analyst,0.91,2.0,1.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Cognizant,IT-Ops,278.92,296.0,305.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Cognizant,QA,1408.29,1775.0,1540.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Cognizant,Security,51.21,69.0,56.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Cognizant,Software-Other,8141.58,8663.0,8903.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Tata Consultancy Services,Data-AI,28.7,27.0,39.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Tata Consultancy Services,Data-Eng,153.8,186.0,209.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Tata Consultancy Services,Dev-other,296.56,406.0,403.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Tata Consultancy Services,DevOps,2.94,1.0,4.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Tata Consultancy Services,ERP-CRM,0.0,0.0,0.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Tata Consultancy Services,IT-Analyst,1059.66,1085.0,1440.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Tata Consultancy Services,IT-Ops,367.94,342.0,500.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Tata Consultancy Services,QA,393.69,513.0,535.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Tata Consultancy Services,Security,11.77,13.0,16.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Tata Consultancy Services,Software-Other,4922.99,5495.0,6690.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Wipro,Data-AI,43.1,42.0,48.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Wipro,Data-Eng,104.16,85.0,116.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Wipro,Dev-other,0.9,3.0,1.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Wipro,DevOps,54.77,32.0,61.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Wipro,ERP-CRM,0.0,0.0,0.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Wipro,IT-Analyst,784.81,954.0,874.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Wipro,IT-Ops,238.85,223.0,266.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Wipro,QA,304.4,326.0,339.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Wipro,Security,52.08,117.0,58.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Wipro,Software-Other,3167.96,3471.0,3528.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Mastech Digital,Data-AI,29.45,54.0,30.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Mastech Digital,Data-Eng,41.24,120.0,42.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Mastech Digital,Dev-other,0.0,0.0,0.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Mastech Digital,DevOps,0.0,42.0,0.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Mastech Digital,ERP-CRM,0.0,12.0,0.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Mastech Digital,IT-Analyst,0.0,0.0,0.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Mastech Digital,IT-Ops,17.67,30.0,18.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Mastech Digital,QA,47.13,198.0,48.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Mastech Digital,Security,0.0,12.0,0.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Mastech Digital,Software-Other,2792.3,1932.0,2844.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,HCL America,Data-AI,1.69,6.0,2.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,HCL America,Data-Eng,5.93,7.0,7.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,HCL America,Dev-other,1.69,30.0,2.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,HCL America,DevOps,0.0,0.0,0.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,HCL America,ERP-CRM,11.01,33.0,13.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,HCL America,IT-Analyst,353.92,177.0,418.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,HCL America,IT-Ops,190.51,151.0,225.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,HCL America,QA,229.45,205.0,271.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,HCL America,Security,20.32,17.0,24.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,HCL America,Software-Other,2285.23,2052.0,2699.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Capgemini America,Data-AI,43.68,69.0,47.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Capgemini America,Data-Eng,21.38,55.0,23.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Capgemini America,Dev-other,0.0,2.0,0.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Capgemini America,DevOps,0.0,0.0,0.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Capgemini America,ERP-CRM,0.0,0.0,0.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Capgemini America,IT-Analyst,271.38,239.0,292.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Capgemini America,IT-Ops,17.66,24.0,19.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Capgemini America,QA,365.24,359.0,393.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Capgemini America,Security,1.86,1.0,2.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Capgemini America,Software-Other,1759.29,1770.0,1893.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Accenture,Data-AI,39.18,50.0,45.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Accenture,Data-Eng,38.31,87.0,44.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Accenture,Dev-other,6.1,5.0,7.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Accenture,DevOps,0.0,0.0,0.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Accenture,ERP-CRM,3.48,1.0,4.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Accenture,IT-Analyst,1010.94,1090.0,1161.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Accenture,IT-Ops,50.5,104.0,58.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Accenture,QA,262.1,327.0,301.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Accenture,Security,4.35,4.0,5.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Accenture,Software-Other,1323.55,1028.0,1520.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Compunnel Software,Data-AI,75.69,93.0,73.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Compunnel Software,Data-Eng,73.62,113.0,71.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Compunnel Software,Dev-other,22.81,56.0,22.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Compunnel Software,DevOps,3.11,21.0,3.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Compunnel Software,ERP-CRM,7.26,7.0,7.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Compunnel Software,IT-Analyst,262.33,373.0,253.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Compunnel Software,IT-Ops,34.22,37.0,33.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Compunnel Software,QA,139.98,205.0,135.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Compunnel Software,Security,9.33,16.0,9.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Compunnel Software,Software-Other,1098.04,1335.0,1059.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Tech Mahindra,Data-AI,0.0,0.0,0.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Tech Mahindra,Data-Eng,33.41,29.0,37.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Tech Mahindra,Dev-other,0.0,0.0,0.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Tech Mahindra,DevOps,0.0,0.0,0.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Tech Mahindra,ERP-CRM,0.0,0.0,0.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Tech Mahindra,IT-Analyst,282.66,274.0,313.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Tech Mahindra,IT-Ops,118.3,142.0,131.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Tech Mahindra,QA,98.43,104.0,109.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Tech Mahindra,Security,12.64,10.0,14.0,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,Tech Mahindra,Software-Other,636.66,591.0,705.0,"Average of Ridge, GBM, ETS, SARIMA"

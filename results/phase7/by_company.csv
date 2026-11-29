@@ -1,0 +1,17 @@
+task,Company,Ridge (same companies),Ridge + revenue,change_%
+1-step,Accenture,82.166,80.949,-1.482
+1-step,Capgemini America,74.867,73.871,-1.33
+1-step,Cognizant,242.338,243.505,0.482
+1-step,HCL America,96.667,96.273,-0.408
+1-step,Infosys,893.093,924.874,3.559
+1-step,Mastech Digital,79.74,90.288,13.229
+1-step,Tech Mahindra,42.818,40.571,-5.246
+1-step,Wipro,255.572,258.184,1.022
+12-step,Accenture,79.928,84.304,5.474
+12-step,Capgemini America,77.95,80.755,3.597
+12-step,Cognizant,289.677,291.331,0.571
+12-step,HCL America,98.812,101.04,2.255
+12-step,Infosys,925.102,1228.058,32.748
+12-step,Mastech Digital,102.283,155.966,52.486
+12-step,Tech Mahindra,47.138,45.58,-3.306
+12-step,Wipro,282.57,283.997,0.505

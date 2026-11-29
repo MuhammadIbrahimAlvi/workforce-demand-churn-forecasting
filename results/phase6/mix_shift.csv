@@ -1,0 +1,31 @@
+fold,Company,mix_shift
+fold1,Infosys,0.1033
+fold1,Cognizant,0.1635
+fold1,Tata Consultancy Services,0.0818
+fold1,Wipro,0.0589
+fold1,Mastech Digital,0.0042
+fold1,HCL America,0.0716
+fold1,Capgemini America,0.1859
+fold1,Accenture,0.1351
+fold1,Compunnel Software,0.0696
+fold1,Tech Mahindra,0.0118
+fold2,Infosys,0.0712
+fold2,Cognizant,0.5848
+fold2,Tata Consultancy Services,0.0322
+fold2,Wipro,0.0383
+fold2,Mastech Digital,0.0375
+fold2,HCL America,0.0563
+fold2,Capgemini America,0.0472
+fold2,Accenture,0.0564
+fold2,Compunnel Software,0.0538
+fold2,Tech Mahindra,0.0627
+fold3,Infosys,0.119
+fold3,Cognizant,0.0329
+fold3,Tata Consultancy Services,0.0213
+fold3,Wipro,0.0281
+fold3,Mastech Digital,0.1487
+fold3,HCL America,0.0534
+fold3,Capgemini America,0.0262
+fold3,Accenture,0.1034
+fold3,Compunnel Software,0.0514
+fold3,Tech Mahindra,0.0306

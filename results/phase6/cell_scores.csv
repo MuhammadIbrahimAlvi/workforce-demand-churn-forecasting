@@ -1,0 +1,13 @@
+fold,level,WAPE_split,WAPE_last_year,model
+fold1,company x stack (90 cells),37.8312,96.2518,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,"stack, top-10 total (9 cells)",22.4137,90.0761,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,company x stack (90 cells),69.44,77.5062,"Average of Ridge, GBM, ETS, SARIMA"
+fold2,"stack, top-10 total (9 cells)",35.0806,49.1309,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,company x stack (90 cells),19.8066,18.1703,"Average of Ridge, GBM, ETS, SARIMA"
+fold3,"stack, top-10 total (9 cells)",10.922,11.7512,"Average of Ridge, GBM, ETS, SARIMA"
+fold1,company x stack (90 cells),31.2937,96.2518,Ridge
+fold1,"stack, top-10 total (9 cells)",16.24,90.0761,Ridge
+fold2,company x stack (90 cells),45.5629,77.5062,Ridge
+fold2,"stack, top-10 total (9 cells)",23.553,49.1309,Ridge
+fold3,company x stack (90 cells),29.3983,18.1703,Ridge
+fold3,"stack, top-10 total (9 cells)",21.8773,11.7512,Ridge
