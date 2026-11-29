@@ -39,6 +39,11 @@ public class H1BCombiner {
 
     // ====================================================================================== CLI
     public static void main(String[] args) throws Exception {
+        // Large DOL sheets contain cells over the JDK default XML entity limit (100,000 chars).
+        // Lift the limits before any XML parser is created, so no -D flags are needed on the command line.
+        System.setProperty("jdk.xml.maxGeneralEntitySizeLimit", "0");
+        System.setProperty("jdk.xml.totalEntitySizeLimit", "0");
+        System.setProperty("jdk.xml.entityExpansionLimit", "0");
         List<String> pos = new ArrayList<>();
         Map<String, String> opt = new HashMap<>();
         for (String a : args) {
@@ -145,7 +150,7 @@ public class H1BCombiner {
                 line(traceW, "case_number", "employer", "job_title", "soc_code", "pw_level", "date", "positions", "level", "level_source",
                         "stack", "stack_source", "stack_rule", "annual_wage_usd", "included_in_output");
             }
-            log.section("STEP 2 - Read files (newest first, so cumulative Q4 files win over earlier quarterly files)");
+            log.section("STEP 2 - Read files (newest first; each quarterly file holds only its own quarter, duplicates removed by CASE_NUMBER)");
             int used = 0;
             for (Path f : files) {
                 try { if (processFile(f)) used++; }
