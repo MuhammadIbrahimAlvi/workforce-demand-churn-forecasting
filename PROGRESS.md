@@ -9,7 +9,7 @@ Read this first, then `PROJECT_PLAN.md` (v3) and `README.md`.
 |---|---|
 | Data source chosen (US DOL H-1B LCA disclosure data) | Done. Kaggle LinkedIn postings were tried first and dropped (kept in `data/processed/kaggle_linkedin_attempt/`) |
 | Combiner (`combiner/H1BCombiner.java`) | Done and tested (synthetic-data test in `combiner/tests/`) |
-| Combined dataset FY2020 - FY2026 | Done, but **FY2020 and FY2022 have 9 of 12 months** (see section 3) |
+| Combined dataset FY2020 - FY2026 | Done. FY2020-FY2025 complete (12/12 months) after the two damaged files were replaced on 2026-11-29; FY2026 has Jul-Sep only |
 | EDA notebook (`notebooks/00_eda.ipynb`) | Done: 13 sections, runs top to bottom with no errors |
 | EDA findings (`results/EDA_FINDINGS.md`), feature profile (`results/raw_feature_profile.csv`) | Done |
 | README as project report | First full version written; results sections still "to be filled" |
@@ -31,15 +31,15 @@ Read this first, then `PROJECT_PLAN.md` (v3) and `README.md`.
 - Raw quarterly xlsx files are not committed (GitHub 100 MB per-file limit); outputs are split or gzipped.
 
 ## 3. Known data problems and pending data work
-1. **FY2020 Q3 and FY2022 Q2 raw files are truncated** ("File is not a zip file"). Re-download both as single `.xlsx` from https://www.dol.gov/agencies/eta/foreign-labor/performance, put them in `archive/h1b_data/`, re-run the combiner, refresh `data/processed/h1b/`, re-run the notebook.
+1. ~~FY2020 Q3 and FY2022 Q2 truncated~~ **Fixed 2026-11-29:** both re-downloaded and verified against the DOL server file sizes; combiner re-run, FY2020-FY2025 all 12/12 months.
 2. Oct 2025 - Jun 2026 is not in the DOL files we have; FY2026 has Jul-Sep only.
-3. `combine_report.txt` Step 2 heading still says "newest first, so cumulative Q4 files win". That text is **outdated** (each quarterly file holds only its own quarter). Fix the string in the Java file and re-run when the two files are replaced.
+3. ~~Outdated Step 2 heading~~ **Fixed** in `H1BCombiner.java`. Also: the JDK XML entity limits are now lifted inside the combiner (six large files failed to parse without this).
 4. Nov 2020 low (15,946 positions) is unexplained: a broad drop, no single company. Apr 2022 spike is mostly Infosys (39,894 of 100,599).
 5. Stack and level come from keyword rules; `title_stack_audit.csv` should be reviewed with the advisor. 59-70% of positions are the generic `Software-Other`.
 
 ## 4. Key facts from the EDA (details in `results/EDA_FINDINGS.md`)
-- Monthly table: 785,250 rows, 59,845 employers, 6 levels, 13 stacks. No missing values.
-- Complete fiscal years: FY2021, FY2023, FY2024, FY2025.
+- Monthly table: 860,229 rows, 62,314 employers, 6 levels, 13 stacks. No missing values.
+- Complete fiscal years: FY2020 to FY2025. (Other figures in this section predate the 2026-11-29 rebuild; refresh them from the notebook.)
 - Seasonal: Mar-Jun holds about 42% of a year; the peak month moves (Apr FY2021, Jan FY2023, May FY2024, Jun FY2025).
 - Concentrated: top 10 clients = 26-40% of positions per year; median client has 2 positions.
 - Rising stacks: Data-AI 4.5% to 11.0% (FY2020 to FY2025), Data-Eng 2.9% to 5.0%; falling: IT-Analyst 11.2% to 2.7%.
@@ -47,7 +47,7 @@ Read this first, then `PROJECT_PLAN.md` (v3) and `README.md`.
 - Big filers submit in bursts, so company series are lumpy.
 
 ## 5. Next steps (in order)
-1. Re-download the two damaged files and rebuild the data (section 3, item 1).
+1. ~~Re-download the two damaged files~~ Done. Open: FY2026 Q1-Q3 files exist on the DOL page but are not downloaded; they would extend the 2026 stress test. **Also re-check the top-10 list** on the now-complete FY2020-22 data (with name merging) before Phase 1.
 2. **Phase 1:** build the two panels from `data/processed/h1b/workforce_demand_monthly.csv.gz`:
    - market panel: stack x month, all IT employers;
    - company panel: top-10 company x stack group x month;

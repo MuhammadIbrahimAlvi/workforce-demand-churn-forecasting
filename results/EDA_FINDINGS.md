@@ -5,9 +5,9 @@ Feature-by-feature profile of the raw data (meaning, missing values, cleaning ru
 Notebook: `notebooks/00_eda.ipynb` | Figures: `results/eda/` | Data: `data/processed/h1b/` (DOL H-1B LCA data, FY2020 to FY2026, FY = Oct to Sep)
 
 ## 1. What the data looks like
-- Monthly file: **785,250 rows**, **59,845 clients**, 6 designation levels, 13 stacks, Oct 2019 to Sep 2026. No missing values.
+- Monthly file: **860,229 rows**, **62,314 clients**, 6 designation levels, 13 stacks, Oct 2019 to Sep 2026. No missing values.
 - Row grain: client x month x level x stack. Typical row is tiny: median 1 position, 75th percentile 2, maximum 15,232.
-- **Coverage gaps (real, not zeros):** Apr-Jun 2020 and Jan-Mar 2022 are missing (two damaged input files); Oct 2025 to Jun 2026 is not in the data; FY2026 has only Jul-Sep. Complete fiscal years: **FY2021, FY2023, FY2024, FY2025**.
+- **Coverage gaps (real, not zeros):** Oct 2025 to Jun 2026 is not in the data; FY2026 has only Jul-Sep. Complete fiscal years: **FY2020 to FY2025** (all 12 of 12 months, after the two damaged input files were replaced on 29 Nov 2026). Note: the other figures in this file were written before that rebuild and still need refreshing from `notebooks/00_eda.ipynb`.
 
 ## 2. Findings
 | # | Finding | Evidence | What it means for modelling |

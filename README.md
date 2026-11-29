@@ -22,8 +22,8 @@ Scope is IT only. Full plan, phases and decisions: [`PROJECT_PLAN.md`](PROJECT_P
 - **Source:** US Department of Labor, H-1B Labor Condition Application (LCA) disclosure data, FY2020 - FY2026 (fiscal year = Oct to Sep). https://www.dol.gov/agencies/eta/foreign-labor/performance
 - **Why this source:** the Kaggle LinkedIn postings dataset was tried first and was not suitable (no company-level, time-consistent counts). The attempt is kept in `data/processed/kaggle_linkedin_attempt/`.
 - **Target table format:** `Client | Yearly Revenue | Year | Resource Count | Designation Level | Stack`. Yearly Revenue is `NA` (not in DOL data).
-- **Final modelling table:** `data/processed/h1b/workforce_demand_monthly.csv.gz`, one row per **client x month x level x stack**: 785,250 rows, 59,845 employers, 6 levels, 13 stacks.
-- **Coverage:** FY2021, FY2023, FY2024 and FY2025 are complete. FY2020 and FY2022 have 9 of 12 months (two damaged downloads, to be re-downloaded). FY2026 has Jul-Sep only and is used as a policy-shift stress test.
+- **Final modelling table:** `data/processed/h1b/workforce_demand_monthly.csv.gz`, one row per **client x month x level x stack**: 860,229 rows, 62,314 employers, 6 levels, 13 stacks.
+- **Coverage:** FY2020 to FY2025 are complete (12 of 12 months each; two damaged downloads were replaced on 29 Nov 2026). FY2026 has Jul-Sep only and is used as a policy-shift stress test.
 - **Raw files** (about 2.5 GB) are not in the repo (GitHub 100 MB file limit). Download links and steps: `combiner/README_H1B.md`.
 
 ## 3. Methodology
