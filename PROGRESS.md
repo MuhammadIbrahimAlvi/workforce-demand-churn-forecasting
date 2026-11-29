@@ -14,7 +14,8 @@ Read this first, then `PROJECT_PLAN.md` (v3) and `README.md`.
 | EDA findings (`results/EDA_FINDINGS.md`), feature profile (`results/raw_feature_profile.csv`) | Done |
 | README as project report | First full version written; results sections still "to be filled" |
 | Project plan | v3 (`PROJECT_PLAN.md`) |
-| **Modelling (Phases 1-9)** | **Not started** |
+| Phase 1: panels and features (`config.yaml`, `src/panels.py`, `notebooks/01_build_panel.ipynb`, `tests/test_panels.py`) | Done 2026-11-29: `data/processed/panels/`, 8 tests pass |
+| **Modelling (Phases 2-9)** | **Not started** |
 | GitHub repo | Not created or pushed yet (team lead creates it; repo name: `workforce-demand-churn-forecasting`) |
 | Contribution documents (one per member, named by roll number) | Not written |
 
@@ -48,11 +49,8 @@ Read this first, then `PROJECT_PLAN.md` (v3) and `README.md`.
 
 ## 5. Next steps (in order)
 1. ~~Re-download the two damaged files~~ Done. Open: FY2026 Q1-Q3 files exist on the DOL page but are not downloaded; they would extend the 2026 stress test. **Also re-check the top-10 list** on the now-complete FY2020-22 data (with name merging) before Phase 1.
-2. **Phase 1:** build the two panels from `data/processed/h1b/workforce_demand_monthly.csv.gz`:
-   - market panel: stack x month, all IT employers;
-   - company panel: top-10 company x stack group x month;
-   - features: lag 1, 3, 12, rolling mean, month of year, level and stack mix, `post_sep_2025` flag; drop the form-text client names.
-3. **Phases 2-6:** baselines (naive, seasonal naive, moving average), models (Ridge/Lasso, ETS/SARIMA, Gradient Boosting; classifier for Target B), walk-forward evaluation, 2026 stress test.
+2. ~~Phase 1: panels and features~~ Done (see `notebooks/01_build_panel.ipynb`). Panels: `data/processed/panels/market_panel.csv`, `company_panel.csv`. Settings in `config.yaml`.
+3. **Phase 2 next:** baselines on three walk-forward folds (naive, seasonal naive, 3-month moving average). **Phases 3-6:** baselines (naive, seasonal naive, moving average), models (Ridge/Lasso, ETS/SARIMA, Gradient Boosting; classifier for Target B), walk-forward evaluation, 2026 stress test.
 4. Later: optional revenue (Phase 7), stakeholder dashboard (Phase 8), final README and submission (Phase 9).
 5. Fill the README "Key results" and "Challenges" tables as results arrive.
 

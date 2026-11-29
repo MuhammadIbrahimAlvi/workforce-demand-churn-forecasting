@@ -3,3 +3,6 @@
 __pycache__/
 *.class
 data/raw/
+
+# Local-only study guide (never push)
+.github/PROJECT_KNOWLEDGE_BASE.md

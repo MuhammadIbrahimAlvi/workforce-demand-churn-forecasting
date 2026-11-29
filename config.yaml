@@ -1,0 +1,54 @@
+# Central settings for the whole pipeline (Phase 1 onward). Change here, not in code.
+
+data:
+  monthly_file: data/processed/h1b/workforce_demand_monthly.csv.gz
+  panel_dir: data/processed/panels
+
+# Fiscal year = Oct to Sep. Months inside the complete window are used for training and scoring.
+# Oct 2025 - Jun 2026 is not in the DOL files we have: those months are GAPS (never zeros).
+windows:
+  complete_start: "2019-10"
+  complete_end: "2025-09"
+  stress_start: "2026-07"      # FY2026 Q4 only: policy-shift stress test, kept out of walk-forward folds
+  stress_end: "2026-09"
+  policy_flag_from: "2025-10"  # post_sep_2025 = 1 from this month (2025 H-1B fee policy)
+
+# Walk-forward folds (expanding window), test years always later than train years.
+folds:
+  - {name: fold1, train_fy: [2020, 2022], test_fy: 2023}
+  - {name: fold2, train_fy: [2020, 2023], test_fy: 2024}
+  - {name: fold3, train_fy: [2020, 2024], test_fy: 2025}
+
+# Top 10 IT consultancies, chosen on FY2020-FY2022 positions only (no leakage).
+# Regexes are matched against the normalised Client Key to merge name variants.
+top10:
+  - {name: Infosys,                   pattern: '^INFOSYS$'}
+  - {name: Cognizant,                 pattern: '^COGNIZANT TECHNOLOGY SOLUTIONS$'}
+  - {name: Tata Consultancy Services, pattern: '^TATA CONSULTANCY SERVICES$'}
+  - {name: Wipro,                     pattern: '^WIPRO$'}
+  - {name: Mastech Digital,           pattern: '^MASTECH DIGITAL'}
+  - {name: HCL America,               pattern: '^HCL AMERICA'}
+  - {name: Capgemini America,         pattern: '^CAPGEMINI AMERICA'}
+  - {name: Accenture,                 pattern: '^ACCENTURE$'}
+  - {name: Compunnel Software,        pattern: '^COMPUNNEL SOFTWARE$'}
+  - {name: Tech Mahindra,             pattern: '^TECH MAHINDRA (AMERICAS|TECHNOLOGIES)'}
+reserves:
+  - {name: Larsen & Toubro Infotech,  pattern: '^LARSEN TOUBRO INFOTECH$'}
+  - {name: Mphasis,                   pattern: '^MPHASIS$'}
+# Open question for the advisor: CGI and Zensar rank above Compunnel / Tech Mahindra on FY2020-22 positions.
+to_confirm:
+  - {name: CGI Technologies and Solutions, pattern: '^CGI TECHNOLOGIES AND SOLUTIONS'}
+  - {name: Zensar Technologies,            pattern: '^ZENSAR TECHNOLOGIES'}
+
+# Small stacks (each under 1% of positions) are grouped so the series are forecastable. Default; open decision.
+stack_groups:
+  Dev-other: [BE, FE, FullStack, Mobile]
+
+features:
+  lags: [1, 3, 12]
+  roll_windows: [3, 12]
+  level_mix_window: 12
+  level_mix_min_months: 9      # trailing 12 months need at least 9 observed months, else NaN
+
+target: positions              # Resource Count (worker positions), predicted one month ahead
+seed: 42

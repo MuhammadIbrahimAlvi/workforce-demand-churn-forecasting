@@ -4,7 +4,7 @@
 
 This README is the project report. It is updated as the work progresses: methodology, process, results and challenges.
 
-> **Status:** data collection, cleaning and EDA are done. Modelling (Phases 1-9 in `PROJECT_PLAN.md`) has not started. Sections marked *(to be filled)* are completed as results arrive.
+> **Status:** data collection, cleaning, EDA and the modelling panels are done. Phase 1 (modelling panels and features) is done; modelling (Phases 2-9 in `PROJECT_PLAN.md`) has not started. Sections marked *(to be filled)* are completed as results arrive.
 
 ---
 
@@ -74,10 +74,15 @@ Conventions: features are understood before cleaning, and each cleaning rule poi
 ## 4. Key results at a glance
 EDA (see `results/EDA_FINDINGS.md`):
 - Demand is strongly seasonal; the peak month moves between years (Apr FY2021, Jan FY2023, May FY2024, Jun FY2025).
-- Top 10 clients hold 26-40% of positions each year; the median client files 2 positions.
-- Data-AI share grew from 4.5% (FY2020) to 11.0% (FY2025); IT-Analyst fell from 11.2% to 2.7%.
-- Junior share rose from 4.8% to 10.4%; Senior fell from 43.6% to 34.7%.
+- Top 10 clients (any employer) hold 26-41% of positions each year; the median client files 2 positions.
+- Data-AI share grew from 4.3% (FY2020) to 11.0% (FY2025); IT-Analyst fell from 10.7% to 2.7%.
+- Junior share rose from 6.1% to 10.4%; Senior fell from 40.7% to 34.7%.
 - Top consultancies file nearly every month, so their series are clean enough to forecast, but big filers submit in bursts (Infosys alone is 40% of Apr 2022), so series are lumpy.
+
+Modelling panels (Phase 1, `notebooks/01_build_panel.ipynb`):
+- The 10 target consultancies filed 17.9% of all IT positions in FY2020, 22.8% in FY2021 and 9.6% in FY2025, so Target A describes these consultancies, not the whole market.
+- Company series are lumpy (variation relative to the mean: Compunnel 0.2, Infosys 1.5, HCL America 2.8); about 38% of company-by-stack rows are zero, so Target A is judged on company totals.
+- Gap months (Oct 2025 to Jun 2026) are left out, never filled with zeros; 8 integrity and leakage tests pass (`tests/test_panels.py`).
 
 Model results: *(to be filled)*
 
@@ -100,8 +105,12 @@ Model results: *(to be filled)*
 ```
 combiner/            Java combiner, how-to, synthetic tests
 data/processed/h1b/  clean tables + combine_report.txt (audit trail)
-notebooks/           00_eda.ipynb
-results/             EDA_FINDINGS.md, raw_feature_profile.csv, eda/ charts
+data/processed/panels/ market_panel.csv, company_panel.csv (Phase 1)
+config.yaml          settings for the whole pipeline (top 10, folds, features)
+src/                 panel and feature code (panels.py)
+tests/               integrity and leakage tests
+notebooks/           00_eda.ipynb, 01_build_panel.ipynb
+results/             EDA_FINDINGS.md, raw_feature_profile.csv, eda/ and phase1/ charts
 PROJECT_PLAN.md      full plan, phases, decisions
 requirements.txt     Python dependencies
 ```
