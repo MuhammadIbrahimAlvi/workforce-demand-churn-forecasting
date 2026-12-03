@@ -26,6 +26,7 @@ def run(save=True, seed=42):
     mk = pd.read_csv(ROOT / "data/processed/panels/market_panel.csv")
     cp = pd.read_csv(ROOT / "data/processed/panels/company_panel.csv")
     p3 = pd.read_csv(ROOT / "results/phase3/predictions.csv")
+    M.FALLBACKS.clear()          # route (a) and the FY2026 call fit ETS / SARIMA on stack series; failures are checked below
     R = {}
 
     # ---- Target B
@@ -86,6 +87,7 @@ def run(save=True, seed=42):
     R["churn_top10"] = pd.concat([latest[latest["Client Key"].str.contains(p, regex=True, na=False)].assign(Company=n)
                                   for n, p in key.items()])[["Company", "Client Key", "pos", "growth_log", "risk"]]
     R["rules"] = RULES
+    assert not M.FALLBACKS, f"time-series fits failed: {M.FALLBACKS[:3]}"
     if save:
         OUT.mkdir(parents=True, exist_ok=True)
         for k in ("balance", "scores_b", "sensitivity", "fy2026_call", "cell_scores", "mix_shift", "exposure", "churn_balance", "churn_scores", "rules"):

@@ -27,11 +27,18 @@ def test_training_stops_in_september_2025_and_months_are_right():
 
 
 def test_forecasts_do_not_depend_on_2026_actuals():
-    # 2026 actuals are not an input of stress_forecasts at all: same forecasts whatever the 2026 values are
-    a = S.stress_forecasts(Y, COMPS)
-    b = S.stress_forecasts({c: v.copy() for c, v in Y.items()}, COMPS)
-    assert np.allclose(a.yhat.values, b.yhat.values)
-    assert not set(a.Month) - set(S.stress_forecasts(Y, COMPS, full_year=True).Month)
+    # Change the Jul-Sep 2026 actuals in the panel: the training series and every forecast must stay the same.
+    ct2 = CT.copy()
+    ct2.loc[ct2.role == "stress_2026", "positions"] *= 7
+    _, _, Y2 = M.get_series(ct2, CFG)
+    assert all(np.array_equal(Y[c], Y2[c]) for c in COMPS)
+    key = ["Company", "Month", "model"]
+    a = FC[key + ["yhat"]].sort_values(key).reset_index(drop=True)
+    b = S.stress_forecasts(Y2, COMPS, seed=CFG["seed"])[key + ["yhat"]].sort_values(key).reset_index(drop=True)
+    assert a[key].equals(b[key]) and np.allclose(a.yhat.values, b.yhat.values)
+    # ... while the actuals used for scoring do change
+    assert not np.allclose(S.get_actuals_2026(ct2, COMPS)["Wipro"], ACT["Wipro"])
+    assert not set(FC.Month) - set(FULL.Month)
 
 
 def test_seasonal_naive_is_july_to_september_2025():

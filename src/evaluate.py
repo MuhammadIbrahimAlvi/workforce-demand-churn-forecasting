@@ -26,13 +26,17 @@ def smape(y, p):
 
 
 def wape(y, p):
-    return float(np.abs(y - p).sum() / np.abs(y).sum() * 100)
+    """Weighted absolute % error; NaN when the actuals add up to 0 (undefined, not infinite)."""
+    den = np.abs(y).sum()
+    return float(np.abs(y - p).sum() / den * 100) if den > 0 else np.nan
 
 
 def mase_scale(train_y):
-    """Mean absolute one-step naive error on the training months (consecutive months only)."""
+    """Mean absolute one-step naive error on the training months (consecutive months only).
+    NaN when the series never changes (scale 0), so MASE is NaN instead of infinite."""
     d = np.abs(np.diff(train_y))
-    return float(np.mean(d)) if len(d) else np.nan
+    s = float(np.mean(d)) if len(d) else np.nan
+    return s if s > 0 else np.nan
 
 
 def fold_masks(df, fold):

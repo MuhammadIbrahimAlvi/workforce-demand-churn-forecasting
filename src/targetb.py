@@ -51,6 +51,11 @@ def next_sum(y, o):
     return y[o + 1:o + 13].sum()
 
 
+def growth(new, base):
+    """new / base - 1, with the base floored at 1 position (same rule as feats_b) so an empty base never divides by 0."""
+    return new / max(base, 1.0) - 1.0
+
+
 def growth_labels(Y, groups, origins=ORIGINS, th=TH):
     """Actual Target B labels at each origin, plus the 'last year's trend' label (trailing 12 vs the 12 before)."""
     rows = []
@@ -58,7 +63,7 @@ def growth_labels(Y, groups, origins=ORIGINS, th=TH):
         for g in groups:
             y = Y[g]
             tr, nx, pv = trailing_sum(y, o), next_sum(y, o), trailing_sum(y, o - 12)
-            rows.append((fold, o, g, tr, nx, nx / tr - 1, tr / pv - 1))
+            rows.append((fold, o, g, tr, nx, growth(nx, tr), growth(tr, pv)))
     d = pd.DataFrame(rows, columns=["fold", "origin", "stack", "trailing12", "next12", "growth", "prev_growth"])
     d["label"] = d.growth.map(lambda v: label(v, th)); d["prev_label"] = d.prev_growth.map(lambda v: label(v, th))
     return d
@@ -86,7 +91,7 @@ def route_a(Y, groups, months, cfg, seed=42):
 
 def score_route_a(labels, nx, th=TH):
     d = labels.merge(nx, on=["fold", "stack"])
-    d["pred_growth"] = d.pred_next12 / d.trailing12 - 1
+    d["pred_growth"] = d.pred_next12 / d.trailing12.clip(lower=1.0) - 1
     d["pred_label"] = d.pred_growth.map(lambda v: label(v, th))
     return d
 
@@ -110,7 +115,7 @@ def build_b_train(Y, groups, total, o_test, th=TH):
         assert o + 12 <= o_test
         Xo = feats_b(Y, groups, total, o)
         for i, g in enumerate(groups):
-            X.append(Xo[i]); lab.append(label(next_sum(Y[g], o) / trailing_sum(Y[g], o) - 1, th))
+            X.append(Xo[i]); lab.append(label(growth(next_sum(Y[g], o), trailing_sum(Y[g], o)), th))
     return np.array(X), np.array(lab)
 
 
@@ -178,7 +183,7 @@ def fy2026_call(Y, groups, total, months, seed=42, th=TH):
     fc = S.stress_forecasts(Y, groups, seed=seed, full_year=True)
     tr = {g: trailing_sum(Y[g], o) for g in groups}
     a = fc[fc.model.isin(ROUTE_A_MODELS)].groupby(["Company", "model"]).yhat.sum().reset_index().rename(columns={"Company": "stack"})
-    a["trailing12"] = a["stack"].map(tr); a["pred_growth"] = a.yhat / a.trailing12 - 1; a["pred_label"] = a.pred_growth.map(lambda v: label(v, th))
+    a["trailing12"] = a["stack"].map(tr); a["pred_growth"] = a.yhat / a.trailing12.clip(lower=1.0) - 1; a["pred_label"] = a.pred_growth.map(lambda v: label(v, th))
     X, lab = build_b_train(Y, groups, total, o, th)
     sc = StandardScaler().fit(X); Xte = sc.transform(feats_b(Y, groups, total, o))
     bb = []

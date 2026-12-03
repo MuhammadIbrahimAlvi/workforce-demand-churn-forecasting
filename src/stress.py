@@ -41,7 +41,11 @@ def stress_forecasts(Y, comps, seed=42, full_year=False):
                 rows.append((c, mon(h), h, kind, p))
     for kind, fn in (("ETS", M.ets_forecasts), ("SARIMA", M.sarima_forecasts)):
         for c in comps:
-            f12, _ = fn(np.log1p(Y[c]), T_END, [])
+            try:
+                f12, _ = fn(np.log1p(Y[c]), T_END, [])
+            except Exception as e:  # same rule as Phase 3: record it (callers assert M.FALLBACKS is empty), use naive
+                M.FALLBACKS.append((c, "stress", kind, repr(e)))
+                f12 = np.repeat(Y[c][ORIGIN], 12)
             for h in hs:
                 rows.append((c, mon(h), h, kind, f12[h - 1]))
     df = pd.DataFrame(rows, columns=["Company", "Month", "h", "model", "yhat"])
@@ -80,13 +84,14 @@ def scenarios(fy_forecast, stress_fc, actual, model="Ridge"):
     for c, y in actual.items():
         F = fy_forecast[(fy_forecast.Company == c) & (fy_forecast.model == model)].yhat.sum()
         f3 = stress_fc[(stress_fc.Company == c) & (stress_fc.model == model)].yhat.sum()
-        ratio = y.sum() / f3
+        ratio = y.sum() / max(f3, 1.0)
         rows.append({"Company": c, "model": model, "FY2026 forecast, no policy break (hiring recovers)": F,
                      "Jul-Sep 2026 actual / forecast": ratio, "FY2026 if drop persists": F * min(ratio, 1.0)})
     return pd.DataFrame(rows)
 
 
 def run_stress(cfg, company_total, phase3_preds, out_dir=None):
+    M.FALLBACKS.clear()
     comps, months, Y = M.get_series(company_total, cfg)
     actual = get_actuals_2026(company_total, comps)
     fc = add_intervals(stress_forecasts(Y, comps, seed=cfg["seed"]), interval_offsets(phase3_preds))
@@ -95,6 +100,7 @@ def run_stress(cfg, company_total, phase3_preds, out_dir=None):
     scores = score_stress(fc, actual)
     full = stress_forecasts(Y, comps, seed=cfg["seed"], full_year=True)
     scen = scenarios(full, fc, actual)
+    assert not M.FALLBACKS, f"time-series fits failed: {M.FALLBACKS[:3]}"
     if out_dir is not None:
         from pathlib import Path
         out = Path(out_dir); out.mkdir(parents=True, exist_ok=True)

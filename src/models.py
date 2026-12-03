@@ -239,11 +239,11 @@ def run_all(cfg, company_total, out_dir=None, seed=42):
                        for f in cfg["folds"]], ignore_index=True)
     scores, yearly, port = score_preds(preds, Y, cfg), yearly_scores(preds), portfolio_scores(preds)
     importance = pd.DataFrame(imp, columns=["fold", "model", "feature", "value"])
+    assert not FALLBACKS, f"time-series fits failed: {FALLBACKS[:3]}"   # check before anything is written to disk
     if out_dir is not None:
         from pathlib import Path
         out = Path(out_dir); out.mkdir(parents=True, exist_ok=True)
         preds.round(3).to_csv(out / "predictions.csv", index=False); scores.round(4).to_csv(out / "scores.csv", index=False)
         yearly.round(3).to_csv(out / "yearly_totals.csv", index=False); port.round(4).to_csv(out / "portfolio_scores.csv", index=False)
         importance.round(5).to_csv(out / "feature_importance.csv", index=False)
-    assert not FALLBACKS, f"time-series fits failed: {FALLBACKS[:3]}"
     return preds, scores, yearly, port, importance

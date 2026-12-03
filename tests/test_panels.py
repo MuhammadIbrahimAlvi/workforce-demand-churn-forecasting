@@ -5,12 +5,12 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
+import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from src import panels as P  # noqa: E402
 
 CFG = P.load_config(str(Path(__file__).resolve().parents[1] / "config.yaml"))
-Path.cwd()
 M, COMP, MS, MT, CS, CT = P.build_all(CFG)
 FEATURES = [c for c in MT.columns if c.startswith(("lag", "roll", "lvl_", "new_share", "filings_lag"))]
 
@@ -76,7 +76,21 @@ def test_top10_ranking_uses_training_years_only():
         assert allm[allm["Client Key"].isin(keys)]["pos"].sum() < tr[tr.Company == CFG["top10"][-1]["name"]]["pos"].sum()
 
 
+def _fy20_22_positions(pattern):
+    allm = M[M["Month"].between(pd.Period("2019-10", "M"), pd.Period("2022-09", "M"))]
+    keys = [k for k in allm["Client Key"].unique() if re.search(pattern, k)]
+    return allm[allm["Client Key"].isin(keys)]["pos"].sum()
+
+
+@pytest.mark.xfail(strict=False, reason="Open advisor decision (config.yaml 'to_confirm'): CGI and Zensar outrank "
+                                       "Compunnel / Tech Mahindra on FY2020-22. Remove this mark once the list is settled.")
+def test_no_candidate_outside_the_top10_ranks_above_the_tenth():
+    tenth = _fy20_22_positions(CFG["top10"][-1]["pattern"])
+    for r in CFG.get("to_confirm", []):
+        assert _fy20_22_positions(r["pattern"]) < tenth, r["name"]
+
+
 if __name__ == "__main__":
-    fns = [v for k, v in dict(globals()).items() if k.startswith("test_")]
+    fns = [v for k, v in dict(globals()).items() if k.startswith("test_") and not hasattr(v, "pytestmark")]
     for fn in fns:
         fn(); print("PASS", fn.__name__)

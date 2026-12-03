@@ -25,10 +25,15 @@ def company_stack_series(company_panel, cfg):
     return comps, stacks, months, Z
 
 
+def _normalise(v):
+    """Shares that add up to 1; equal shares when there were no positions at all (keeps the company total intact)."""
+    v = np.asarray(v, float)
+    return v / v.sum() if v.sum() > 0 else np.full(len(v), 1.0 / len(v))
+
+
 def shares_at(Z, c, stacks, o):
     """Trailing-12-month stack shares of company c at origin o (they add up to 1)."""
-    v = np.array([Z[c][s][o - 11:o + 1].sum() for s in stacks])
-    return v / v.sum()
+    return _normalise([Z[c][s][o - 11:o + 1].sum() for s in stacks])
 
 
 def topdown(Z, comps, stacks, p3, model, origins=ORIGINS):
@@ -61,7 +66,7 @@ def mix_shift(Z, comps, stacks, origins=ORIGINS):
     for fold, o in origins.items():
         for c in comps:
             a = shares_at(Z, c, stacks, o)
-            v = np.array([Z[c][s][o + 1:o + 13].sum() for s in stacks]); b = v / v.sum()
+            b = _normalise([Z[c][s][o + 1:o + 13].sum() for s in stacks])
             rows.append((fold, c, 0.5 * np.abs(a - b).sum()))
     return pd.DataFrame(rows, columns=["fold", "Company", "mix_shift"])
 
