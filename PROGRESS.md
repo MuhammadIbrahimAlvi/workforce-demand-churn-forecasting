@@ -12,7 +12,7 @@ Read this first, then `PROJECT_PLAN.md` (v3) and `README.md`.
 | Combined dataset FY2020 - FY2026 | Done. FY2020-FY2025 complete (12/12 months) after the two damaged files were replaced on 2026-11-29; FY2026 has Jul-Sep only |
 | EDA notebook (`notebooks/00_eda.ipynb`) | Done: 13 sections, runs top to bottom with no errors |
 | EDA findings (`results/EDA_FINDINGS.md`), feature profile (`results/raw_feature_profile.csv`) | Done |
-| README as project report | First full version written; results sections still "to be filled" |
+| README as project report | Section 4 (Key results) and section 5 (Challenges) filled in for Phases 1-8; Phase 9 final pass still pending |
 | Project plan | v3 (`PROJECT_PLAN.md`) |
 | Phase 1: panels and features (`config.yaml`, `src/panels.py`, `notebooks/01_build_panel.ipynb`, `tests/test_panels.py`) | Done 2026-11-29: `data/processed/panels/`, 8 tests pass |
 | Phase 2: baselines (`src/evaluate.py`, `notebooks/02_baselines.ipynb`, `results/phase2/`) | Done 2026-11-29: naive, seasonal naive, 3-month average on 3 walk-forward folds; best baseline sMAPE 36% |
@@ -62,7 +62,7 @@ Read this first, then `PROJECT_PLAN.md` (v3) and `README.md`.
 6. ~~Phase 8: dashboard~~ Done: `streamlit run dashboard/app.py`.
    **Phase 9 next:** final README (fill results and process log), submission checklist, contribution documents.
 7. Later: final README and submission (Phase 9), contribution documents.
-8. Fill the README "Key results" and "Challenges" tables as results arrive.
+8. ~~Fill the README "Key results" and "Challenges" tables~~ Done for Phases 1-8.
 
 ## 6. Open decisions (need an answer from the team or advisor)
 - Revenue: tested, no gain (Phase 7); keep it out? (Compunnel and TCS have no usable series.)
